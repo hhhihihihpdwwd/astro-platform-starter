@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-28T17:48:04.775476Z",
-  "last_successful_at": "2026-11-28T17:48:04.775476Z",
+  "checked_at": "2026-11-28T23:37:58.112480Z",
+  "last_successful_at": "2026-11-28T23:37:58.112480Z",
   "articles": [
+    {
+      "id": "02125676d83f57fc3362",
+      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
+      "date": "2026-11-28T14:18:33Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-uk.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "bee8c0a8cd0d31992cc0",
       "title": "Europe's exotic pet trade: New EU studies reveal scale - International Fund for Animal Welfare | IFAW",
@@ -19,25 +38,6 @@
       "market": "International · IFAW",
       "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "02125676d83f57fc3362",
-      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
-      "date": "2026-11-27T08:09:02Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://give-uk.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
     },

@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T17:47:48.108304Z",
+  "generated_at": "2026-11-28T23:37:47.559422Z",
   "articles": [
+    {
+      "id": "c37e01e500b624fdd4ac",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T21:24:22Z",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "e5fd2bb024817742b61f",
+      "title": "DRI busts two illicit wildlife trafficking networks, arrests six - Social News XYZ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwctIBpAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwcg?oc=5",
+      "date": "2026-11-28T21:18:32Z",
+      "summary": "DRI busts two illicit wildlife trafficking networks, arrests six Social News XYZ",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "8f52d7229ace42f15f9d",
       "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
@@ -21,11 +39,20 @@
       "kind": "media"
     },
     {
-      "id": "6f1d791e072b528ceac5",
+      "id": "3f4b9215386659fa3f4f",
       "title": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested - Daijiworld",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tREFzWmxpSWg2Y3JxdVhpRFR6MWgyZWZ4Z1VwUVVKeVh0Z0ZvT0Nsek1GSGNidVBKalJiVUZlemRyb2VmWXlQZVYydUlpUDRETUlNUkF6UmxrMHMzNFpmYjJmT1VzWjEtenZKVm1MVUpGUVk4YUNB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwcHBnYmJXcjdZdkVCZXFzTTQ4MEpXWHJNOW42SExvZHI4WWlreGZaamRXZnNESUNDRnlsRS1mMllwRklKR1NJLXJRX08ySk9wT0ktdHR2dFFqSVM5SndjMlFadU0xa3pSUHc?oc=5",
       "date": "2026-11-28T15:28:21Z",
       "summary": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested Daijiworld",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "49b87cc57d9f1dd12369",
+      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
+      "date": "2026-11-28T14:18:20Z",
+      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -44,6 +71,15 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ3laRldpc1NlbkVId1dIZ0xkSHUxaC00dUs2T2RsaUVpRTZUOVhBXzA0SWJ3M3pjRVJrT2VyUEVmTFVTanNpTy1OWmZxZml6RVlnXzNlMUphVzlXTFJoMURwbmRXTkUweDdTSlpiQnRURmtCNG5lSnVNUWNxMmhidGdjNGZTSW5tbmJmQlI2bGtBbUx5VU10Z2pUMUs0Q3Ntdi00N1RueHdKVzlXQkxibTZyOTl4VDV5RDZhUG05eEpYTTJPc1RVZld3MEJvMFEwWjlOaDhxYTV4NDE1RDJubG1yZGp1T2Y2elN2TTlRem9QZGdiYUZHYmlLUHrSAYICQVVfeXFMTVpKeDEta1RsTnZoUnN0TnhqZzRBRTBwNVVQb0VaS0x3T2c3LUdxVjN0VjJDT29sVnl1ZldIdWlwZzNrMFZ2bGJkVmdJaG5IN2JaUHcwNGFfRW45X28xV25VeDFobnE5YTZPS0wzYnFnREZIdDN6aHNKNm5DdVF4R2ZabElTOWItcFZKaGNUZVo3WlVKVUl4all5QTUxQS1ZcTN3VHh6NGUzUEx1M2NRU253c3loS1R3NE1lem5pdl9maExESlRUUlZBWmc3eGZMWkFaSC1UNmJzczczc2U0bXFWQllGU0V0R2prX0Vhb01rRGZLRFpneG1hQWxBNXpQMmtn?oc=5",
       "date": "2026-11-28T12:04:07Z",
       "summary": "Maharashtra: Six held for wildlife trafficking; 2 litres of King Cobra venom, 3 big cat skins seized | Mumbai news Hindustan Times",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "28334d1d2a8e3fe5eef1",
+      "title": "Operation Venom Shield & Feline Vigil: DRI Dismantles 2 Western Ghats Poaching Networks, Arrests 6 - Pragativadi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDlSc1FfTDNpalVyN0pIeGVwRlVGWEU5RENON0JJT1lQekN3bjBuY2dQa0RXZGcwX1lSbVdiNTc4TndHemlmVXVLdXJiYW9RSkVLa1hSSzQwWU1rY1lpNzEzTzYtYlcxTWRWc1E5ZmhPNHBwbDczY1BvQ1V5MGYwVU1YM2FRdTRPc2VfUXhiRGszeVRYYXBXV3lGaS1nclJFVklFZnk3N0pUQVhXX0VHMlpNMy1ReDZXbTR3?oc=5",
+      "date": "2026-11-28T11:49:55Z",
+      "summary": "Operation Venom Shield & Feline Vigil: DRI Dismantles 2 Western Ghats Poaching Networks, Arrests 6 Pragativadi",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -277,15 +313,6 @@
       "kind": "media"
     },
     {
-      "id": "49b87cc57d9f1dd12369",
-      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
-      "date": "2026-11-26T14:18:47Z",
-      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "a24c3c01f306b5efa833",
       "title": "Ministers have ‘failed to make the case’ for Heathrow third runway, MPs says",
       "url": "https://www.theguardian.com/environment/2026/nov/26/ministers-fail-to-make-case-for-heathrow-third-runway-mps-report-says",
@@ -395,7 +422,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Large-mammal carcasses create spatially concentrated nutrient pulses that increase environmental heterogeneity and promote biodiversity. Both predators and humans can alter the rate of large-animal carcass availability through mortality events or offsite removal. However, it is not well understood how these processes interact with wildlife population dynamics to influence nutrient heterogeneity across scales. Here, we compiled data on the difference in concentration of nitrogen (N) and 15 N-isotopes in plants growing on and off 201 large-mammal carcass sites as a proxy for how long nutrient signals persist after carcass de",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Large-mammal carcasses create spatially concentrated nutrient pulses that increase environmental heterogeneity and promote biodiversity. Both predators and humans can alter the rate of large-animal carcass availability through mortality events or offsite removal. However, it is not well understood how these processes interact with wildlife population dynamics to influence nutrient heterogeneity across scales. Here, we compiled data on the difference in concentration of nitrogen (N) and 15N-isotopes in plants growing on and off 201 large-mammal carcass sites as a proxy for how long nutrient signals persist after carcass deposition for different-sized animals. Our dataset was derived from four continents, spanned body masses 10-4000 kg and extended from 0 to 12 years after the carcass was deposited. We used Generalised Additive Mixed Models and integrated the resulting predictions of carcass-derived nutrient elevation and persistence into an agent-based model (ABM) that simulates the population turnover of large-herbivore species. Our empirical results reveal that both %N and δ15N signals in plants peaked after 2 years before declining to background levels within 4-8 years. While the absence of long-term measurements for the largest-bodied carcasses precluded us from assessing the expectation that elevated nutrient signals persisted for longer at these sites, our results confirm that the magnitude of the nutrient peak increases with body mass. ABM simulations revealed that predation and wildlife management interacted dynamically with ungulate density-dependent processes to determine carcass deposition rates. Maximum carcass deposition rates peaked at mid-levels of predation or culling and were lower at high mortality (due to lower ungulate density) and low mortality (due to slower population turnover). Carcass deposition rate and size were positively related to increased plant nutrient heterogeneity at the local scale but did not significantly alter plant heterogeneity at the landscape scale. Synthesis: Carcass-mediated nutrient heterogeneity emerges from the interaction between individual carcass characteristics and population-level mortality processes. Predators and wildlife management can therefore indirectly shape nutrient redistribution by altering both herbivore population dynamics and the rate at which carcasses enter ecosystems. Wildlife managers should engage with carcass deposition processes holistically to promote fine-scale nutrient heterogeneity and associated biodiversity.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "c2ccae4ed9472f0228ee",
@@ -408,7 +437,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Forest monocultures have contributed substantially to timber production and simplified forest management, but their ecological limitations may become increasingly important under accelerating environmental change. This review examines how ecological simplification associated with forest monocultures can influence biodiversity, ecosystem functioning, and forest resilience, with particular emphasis on the interacting effects of climate change and disturbance. Homogeneous stands may support a narrower range of species, functional traits, and ecological responses than more diverse and structurally heterogeneous forests, potent",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Forest monocultures have contributed substantially to timber production and simplified forest management, but their ecological limitations may become increasingly important under accelerating environmental change. This review examines how ecological simplification associated with forest monocultures can influence biodiversity, ecosystem functioning, and forest resilience, with particular emphasis on the interacting effects of climate change and disturbance. Homogeneous stands may support a narrower range of species, functional traits, and ecological responses than more diverse and structurally heterogeneous forests, potent",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "75f02f24dacc3a10fd81",
@@ -3516,7 +3547,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 7,
+      "count": 8,
       "ok": true
     },
     {
@@ -3546,7 +3577,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
@@ -3570,8 +3601,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -3600,6 +3631,10 @@
   ],
   "failures": [
     {
+      "source": "Crossref: marine mammal conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -3611,7 +3646,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-11-28",
-    "id": "20069f096ece4b12a143"
+    "date": "2026-11-29",
+    "id": "4bd3a391f91c694dd114"
   }
 }

@@ -1,7 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T09:27:16.646321Z",
+  "generated_at": "2026-11-28T17:47:48.108304Z",
   "articles": [
+    {
+      "id": "8f52d7229ace42f15f9d",
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "date": "2026-11-28T16:00:44Z",
+      "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0e14379d9e66fc66108a",
+      "title": "DRI Busts Two Illicit Wildlife Trafficking Networks, Arrests Six - Ommcom News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1dBMk9ZR000QWpIMTllRDUwNzEyQ2dkSWxMZ1c3REp0NTQ5ZGxDMzF1TS0wVG5hRXoyQlFWakc1YUNlVFVZbGoxVXhuamcwLWpEZXVmUzg4eUQ3SWdXODAzc0Y0WGxoVmlFZUw4MGdlRWZHR3NlT0JQdjZyUjFnMkJqS2dkY0FMSlVCc1M4SlhtQnVkTzNJYnRsVlJVWk0?oc=5",
+      "date": "2026-11-28T15:36:04Z",
+      "summary": "DRI Busts Two Illicit Wildlife Trafficking Networks, Arrests Six Ommcom News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "6f1d791e072b528ceac5",
+      "title": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested - Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tREFzWmxpSWg2Y3JxdVhpRFR6MWgyZWZ4Z1VwUVVKeVh0Z0ZvT0Nsek1GSGNidVBKalJiVUZlemRyb2VmWXlQZVYydUlpUDRETUlNUkF6UmxrMHMzNFpmYjJmT1VzWjEtenZKVm1MVUpGUVk4YUNB?oc=5",
+      "date": "2026-11-28T15:28:21Z",
+      "summary": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested Daijiworld",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "d782a05c4df2d237bdb4",
+      "title": "DRI Busts Two Wildlife Trafficking Networks In Maharashtra, Seizes Suspected King Cobra Venom And Big Cat - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeV9VbnpfS3p5bG9lY0RwOHVBLWt4eDBtNkZYYk9tLWQ3Y1pMUkp6U1AxNGUtamFJSXYtM3lNb01lcHNYbjJqbXAydE1jWV9jNFZSUzhLM1luS0laQ2hqdG5lSnFHRlRyNWcxalpybHplaHpTME9xNE9DR2Z0Q05tYVNuRmJQaEk1MFVUYVU4cFpqR1kxNHhLMS1GR1pXS2VBeWJIeG54ZUkzcFBoMDNQbUJOelR5QlJWZG9VcVdKczg5YkYzbUE5dmZpcjlxd2lOUUZVS3lBS1hjNHBzalV5YU8xMWg4clVpaWVLUS1PWdIB9AFBVV95cUxNZHltQnBCd0tzaG1KNF9FeDFuSDczQWxIUWZkc0ZNQVcyR0s2b1FSNGloMUJCNzgxamJVeHYyRlp5T3ZhTlZXdzdBc3BSdnVZakZWSWdSYTFwdTZzTWZQdmhKSWhteHYtNTJMeEVaX2VKanZZaG85ZzMtSm12UUQ4Y0hvbHRvQUtwam40d1hGYlN4am5yMDBBaGo0RlVUTDhVQUlIei1xcENadmZPbFdoUWtkendqZTkySHpJQ3o0UTc5cl83OS15c3hkZG5IcnhScmpQdjFoNXVONktHR1Zpcl9CempMUVJLVG41ZWtPdmQtNll4?oc=5",
+      "date": "2026-11-28T12:27:25Z",
+      "summary": "DRI Busts Two Wildlife Trafficking Networks In Maharashtra, Seizes Suspected King Cobra Venom And Big Cat Free Press Journal",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "72be4f25dc9401728f6e",
+      "title": "Maharashtra: Six held for wildlife trafficking; 2 litres of King Cobra venom, 3 big cat skins seized | Mumbai news - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ3laRldpc1NlbkVId1dIZ0xkSHUxaC00dUs2T2RsaUVpRTZUOVhBXzA0SWJ3M3pjRVJrT2VyUEVmTFVTanNpTy1OWmZxZml6RVlnXzNlMUphVzlXTFJoMURwbmRXTkUweDdTSlpiQnRURmtCNG5lSnVNUWNxMmhidGdjNGZTSW5tbmJmQlI2bGtBbUx5VU10Z2pUMUs0Q3Ntdi00N1RueHdKVzlXQkxibTZyOTl4VDV5RDZhUG05eEpYTTJPc1RVZld3MEJvMFEwWjlOaDhxYTV4NDE1RDJubG1yZGp1T2Y2elN2TTlRem9QZGdiYUZHYmlLUHrSAYICQVVfeXFMTVpKeDEta1RsTnZoUnN0TnhqZzRBRTBwNVVQb0VaS0x3T2c3LUdxVjN0VjJDT29sVnl1ZldIdWlwZzNrMFZ2bGJkVmdJaG5IN2JaUHcwNGFfRW45X28xV25VeDFobnE5YTZPS0wzYnFnREZIdDN6aHNKNm5DdVF4R2ZabElTOWItcFZKaGNUZVo3WlVKVUl4all5QTUxQS1ZcTN3VHh6NGUzUEx1M2NRU253c3loS1R3NE1lem5pdl9maExESlRUUlZBWmc3eGZMWkFaSC1UNmJzczczc2U0bXFWQllGU0V0R2prX0Vhb01rRGZLRFpneG1hQWxBNXpQMmtn?oc=5",
+      "date": "2026-11-28T12:04:07Z",
+      "summary": "Maharashtra: Six held for wildlife trafficking; 2 litres of King Cobra venom, 3 big cat skins seized | Mumbai news Hindustan Times",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "5ebb5380e72e336b7070",
+      "title": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXFxOUwzNnBYMnEyMmhkb0lfaTV6NENvdHZaaUxrTXBQTjQtMmt5el9ENHRMT2FJSWdJN3VTOThHN19pX2VoZk95NjFZU3VfNzVJeGRWLURfRHROLXdIbml3YXNNVUR6dWNRMzJ6U0ZNX1BXbktlZjBOc1VsY3RNN0VpRkZGV2xuXzVHRG04b0Y0WjZsOHpOY3Q2QjRtbFVyZGdQSGFpajhPUDVXMGRRcW9EOA?oc=5",
+      "date": "2026-11-28T11:37:33Z",
+      "summary": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region News On AIR",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "8ee2c656bf215967d121",
+      "title": "DRI seizes suspected two litres of King Cobra venom and 3 big cat skins, firearms in Maharashtra; six poachers apprehended - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWk83T3BLNjdVd0pfSDNkenRvY29FOGpqaDd4NU9pWWZEVGZpVktONGRqMl9GdFVUeDM4MTFyTlJfS2ZZNVVObmUzc3N5bUpiT3N6aDJ3LXIxVmYzMnh2aHlNT0RObEQ2OXVPNjBzTVZuN2pfWVhBUzRtbw?oc=5",
+      "date": "2026-11-28T09:53:00Z",
+      "summary": "DRI seizes suspected two litres of King Cobra venom and 3 big cat skins, firearms in Maharashtra; six poachers apprehended www.pib.gov.in",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "493931f5e207928030ca",
       "title": "Play about 12-year-old ecojustice influencer wins Shakespeare’s Globe prize",
@@ -211,6 +274,15 @@
       "date": "2026-11-26T15:00:37Z",
       "summary": "Approval would be celebrated by the oil giants, but it wouldn’t help our constituents who worry about the climate crisis, and their bills Catherine Fookes is Labour MP for Monmouthshire Labour split over Rosebank oilfield exposed by letter from…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "49b87cc57d9f1dd12369",
+      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
+      "date": "2026-11-26T14:18:47Z",
+      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -592,7 +664,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "The global spread of H5 high pathogenicity avian influenza virus (HPAIV) severely threatens wildlife, posing a critical challenge for conservation medicine. Although immunochromatographic (IC) kits are commonly used for on-site diagnosis of wildlife samples, their low sensitivity often results in false negatives. Highly sensitive molecular methods, such as reverse transcription quantitative polymerase chain reaction (RT-qPCR), are often impractical for field use because of the need for sophisticated equipment. Therefore, a sensitive and affordable on-site diagnostic tool is essential for early detection of HPAIV in wildlif",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The global spread of H5 high pathogenicity avian influenza virus (HPAIV) severely threatens wildlife, posing a critical challenge for conservation medicine. Although immunochromatographic (IC) kits are commonly used for on-site diagnosis of wildlife samples, their low sensitivity often results in false negatives. Highly sensitive molecular methods, such as reverse transcription quantitative polymerase chain reaction (RT-qPCR), are often impractical for field use because of the need for sophisticated equipment. Therefore, a sensitive and affordable on-site diagnostic tool is essential for early detection of HPAIV in wildlife samples collected in the field. In this study, a reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay targeting M gene for the on-site detection of avian influenza virus (AIV) was developed and evaluated. Initially, the assay using liquid reagents was validated in terms of specificity and sensitivity to confirm the appropriateness of the reaction mixture composition. This assay exhibited high specificity and exclusively detected AIVs without cross-reactivity. Sensitivity analysis using swabs from HPAIV-infected ducks demonstrated that the assay was comparable to RT-qPCR but substantially superior to IC kits. The reaction reagents were lyophilized to minimize the testing procedure for practical field use. This simplified protocol using lyophilized reagents and a portable incubator yielded results that were highly concordant with those of RT-qPCR. These findings indicate that the RT-LAMP assay serves as a robust diagnostic resource, supporting wildlife conservation strategies by enabling rapid, sensitive, and early detection of AIV infection in the field.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "8420e4a03c98bd6b6fd1",
@@ -605,7 +679,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "9413abe928abf2377d9c",
@@ -719,6 +795,15 @@
       "date": "2026-11-24T14:00:47Z",
       "summary": "Chancellor’s decision to exempt plots up to 1.5 hectares allows developers to dodge rules aiming to reverse wildlife declines An outcry is growing over the UK chancellor’s removal of most brownfield housing plots from a legal requirement for…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "fed462937f0b9e226527",
+      "title": "Wer klärt wirklich auf? Artenschutz, Katzen & Werbung - zoosmedia -",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmY3YzlTWmFfWmJCbkFZTVRFZ2IxM0c4Z241aWZHdEJaTWRGYkpZdDcySTR3NEhUUmJLUjVlOTZ2V3NQTEMtdllSOVVOY2hZUWlDdmVFcXF5Z1FqRS1Jc3BWWkJyNVdEdW1BVFlMZmYtZjh6QU5IcUVYOHhyVEdPc19qSWxUNFA5Y0E?oc=5",
+      "date": "2026-11-24T13:38:45Z",
+      "summary": "Wer klärt wirklich auf? Artenschutz, Katzen & Werbung zoosmedia -",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3431,7 +3516,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 9,
+      "count": 7,
       "ok": true
     },
     {
@@ -3461,7 +3546,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 31,
+      "count": 18,
       "ok": true
     },
     {
@@ -3491,30 +3576,36 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 7,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
+    },
+    {
+      "name": "Europe PMC – Studien & Abstracts",
+      "kind": "study",
+      "count": 30,
+      "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: illegal wildlife trade",
+      "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Europe PMC",
-      "error": "The read operation timed out"
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],

@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T13:15:05.460916Z",
+  "generated_at": "2026-11-29T21:27:15.862745Z",
   "articles": [
+    {
+      "id": "0c45c1e73784f8faf168",
+      "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+      "date": "2026-11-29T17:25:14Z",
+      "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness, drawing on research…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "5062d62dfa876af5e1fa",
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "date": "2026-11-29T15:00:12Z",
+      "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "4ffc985e3e8ef6a1d54f",
       "title": "Blue Planet III shows thriving bluefin tuna",
@@ -30,21 +48,21 @@
       "kind": "media"
     },
     {
+      "id": "dbb9c73dec8ebc0da593",
+      "title": "Online wildlife trafficking: How AI could help - Getaway Magazine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RR3M3U3d1Q2xyVXBSbFpzUEFtNUhtbU5VcWptV2M1bHN4eTZHVXRQUWpraXg0YWR2ekJNNjFFVWRlaDczVE1Qemd3WmJWcnYxTmFlNEhvRlY2X3RSd0c2dFp3cnBPRGMya1dZSVYyTmpEWTBtYWk0R1FPWVNuVTg?oc=5",
+      "date": "2026-11-29T08:41:36Z",
+      "summary": "Online wildlife trafficking: How AI could help Getaway Magazine",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "cf160b1db53db306a8c7",
       "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
       "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
       "date": "2026-11-29T08:00:04Z",
       "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pollution shocked the UK appears to be facing a £200m cut, the Guardian…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "dbb9c73dec8ebc0da593",
-      "title": "Online wildlife trafficking: How AI could help - Getaway Magazine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RR3M3U3d1Q2xyVXBSbFpzUEFtNUhtbU5VcWptV2M1bHN4eTZHVXRQUWpraXg0YWR2ekJNNjFFVWRlaDczVE1Qemd3WmJWcnYxTmFlNEhvRlY2X3RSd0c2dFp3cnBPRGMya1dZSVYyTmpEWTBtYWk0R1FPWVNuVTg?oc=5",
-      "date": "2026-11-29T07:11:10Z",
-      "summary": "Online wildlife trafficking: How AI could help Getaway Magazine",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2897,11 +2915,11 @@
       "kind": "media"
     },
     {
-      "id": "096c7fdf17a1d39c368c",
-      "title": "SLOTHS Act aims to protect sloths from wildlife trade - International Fund for Animal Welfare | IFAW",
+      "id": "034b56f9cdc224497694",
+      "title": "SLOTHS Act aims to protect sloths from wildlife trade | IFAW - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qOHlyM1lWMEk2a0J6RkktdUxUWlpDN2Q2SHZfQUV3ZzhKa0RMcTRBazJJY055aGk4X0pJS0hvZEFCOGxQZjVuZlpPTWNqSlN2ZWtsU3ZLdlI2RUZFeWlaVkVhckxqSGhBTWo2MlgydUlVT2xi?oc=5",
       "date": "2026-10-20T07:00:00Z",
-      "summary": "SLOTHS Act aims to protect sloths from wildlife trade International Fund for Animal Welfare | IFAW",
+      "summary": "SLOTHS Act aims to protect sloths from wildlife trade | IFAW International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
@@ -3591,8 +3609,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -3633,13 +3651,13 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 6,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 24,
+      "count": 26,
       "ok": true
     },
     {
@@ -3657,8 +3675,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -3669,8 +3687,8 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -3681,13 +3699,23 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 2,
+      "count": 0,
+      "ok": false
+    },
+    {
+      "name": "Europe PMC – Studien & Abstracts",
+      "kind": "study",
+      "count": 30,
       "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: elephant conservation",
+      "source": "EU-Kommission – Nachrichten",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: human wildlife conflict",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -3695,8 +3723,8 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Europe PMC",
-      "error": "The read operation timed out"
+      "source": "Crossref: illegal wildlife trade",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],

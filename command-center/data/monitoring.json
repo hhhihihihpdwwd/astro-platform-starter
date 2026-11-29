@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T13:15:34.673784Z",
-  "last_successful_at": "2026-11-29T13:15:34.673784Z",
+  "checked_at": "2026-11-29T21:27:33.001399Z",
+  "last_successful_at": "2026-11-29T21:27:33.001399Z",
   "articles": [
     {
       "id": "02125676d83f57fc3362",
@@ -204,10 +204,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "7576fedcce180f7fbb73",
+      "id": "210f41481466ed069d2b",
       "title": "25 countries put wildlife on the global climate agenda at COP31 - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnNMUlIxRkJIWlNLX0cxamo5N0Zlem9QOHZWMHlfQVM4OVhCaUJpSnBZY21KNFk3dXhDRk9NX184VVBVUGJ0dHFxR0Z0REtxTHpKa1FnUHlGQVhJRHBQQ0dfZEhRVDk2MEZLaTk1UmRiVUNOeDM5QlVzN1VHejdFV2FmV0JNdw?oc=5",
-      "date": "2026-11-19T04:01:10Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmhlZnBoV05vNkx5NlE0ZkJzQjRVUGdSVi00dzdoVHFYZFMzQ2JYRHVnSGgtUFl1TU5GVjdFM0xnWXNpcTh0TnZFVXJrWkNsVHNETWg0T202N1JNUW5aU1NVcVBINEd0VjIwTXlUejhITjg2VFZUS19ISHJXREFWcHRPbWVYcTBiblE?oc=5",
+      "date": "2026-11-19T08:00:00Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -217,6 +217,7 @@
       ],
       "origin": "IFAW-eigene Meldung",
       "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"

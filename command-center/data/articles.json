@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:37:47.559422Z",
+  "generated_at": "2026-11-29T03:55:27.121457Z",
   "articles": [
     {
       "id": "c37e01e500b624fdd4ac",
@@ -452,7 +452,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Metabolic energy links individual physiology to population-level dynamics, making wildlife body condition a cornerstone of conservation science. Emerging technologies, including unoccupied aircraft systems, make remote assessment of animal condition possible at unprecedented scales, and physiologically grounded validation is essential for strong inference. Here we examine the strengths and challenges of traditional and remote methods, using a comparative perspective that emphasizes both lipid and lean mass dynamics in evaluating wildlife health. We provide a framework that integrates complementary approaches to assess wild",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Metabolic energy links individual physiology to population-level dynamics, making wildlife body condition a cornerstone of conservation science. Emerging technologies, including unoccupied aircraft systems, make remote assessment of animal condition possible at unprecedented scales, and physiologically grounded validation is essential for strong inference. Here we examine the strengths and challenges of traditional and remote methods, using a comparative perspective that emphasizes both lipid and lean mass dynamics in evaluating wildlife health. We provide a framework that integrates complementary approaches to assess wildlife condition across diverse systems, matching emerging methods with the required physiological resolution, species characteristics, and temporal and spatial scales, while enhancing research ethics. Expanding capacity to track wildlife energetics from individuals to populations requires novel approaches and is vital for conservation in a changing world.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "f96b5617d75ab0456273",
@@ -465,7 +467,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Harvest maturity is a key driver of tropical grass silage quality, but few studies connect harvest management directly with animal performance. This study evaluated whether harvest height of BRS Capiaçu elephant grass could optimize silage conservation, nutritive value, and the biological performance of replacement dairy heifers. In Trial 1, forage was harvested at 1, 2, 3, or 4 m and ensiled for 60 d. Increasing harvest height reduced total dry matter losses from 6.41 to 2.48% (P = 0.008) and increased dry matter recovery from 93.59 to 97.52% (P = 0.008). Greater harvest height increased neutral detergent fiber from 593.8",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Harvest maturity is a key driver of tropical grass silage quality, but few studies connect harvest management directly with animal performance. This study evaluated whether harvest height of BRS Capiaçu elephant grass could optimize silage conservation, nutritive value, and the biological performance of replacement dairy heifers. In Trial 1, forage was harvested at 1, 2, 3, or 4 m and ensiled for 60 d. Increasing harvest height reduced total dry matter losses from 6.41 to 2.48% (P = 0.008) and increased dry matter recovery from 93.59 to 97.52% (P = 0.008). Greater harvest height increased neutral detergent fiber from 593.8 to 679.2 g/kg DM, acid detergent fiber from 338.0 to 464.6 g/kg DM, and lignin from 55.3 to 123.0 g/kg DM (all P < 0.001), while reducing total digestible nutrients from 502.4 to 341.7 g/kg DM and NDF digestibility at 48 h from 682.0 to 406.2 g/kg NDF (both P < 0.001). Fermentation was most favorable at intermediate heights, with lactic acid showing a quadratic response (P < 0.001) and reaching 6.05-6.16% DM at 2-3 m. Regression analyses indicated an optimum harvest height of approximately 2.75-2.90 m. In Trial 2, heifers receiving the optimized silage achieved greater final body weight than pasture-based heifers (361.0 vs. 343.9 kg) and showed greater average daily gain (P = 0.001), improved feed conversion (P = 0.002) and gain-to-feed ratio (P < 0.001), and lower residual feed intake (P < 0.001), despite similar dry matter intake (P = 0.421). Blood metabolites were largely unaffected, except for glucose, which showed a production system × time interaction (P = 0.013). These findings show that harvest height is a practical management tool linking plant maturity, silage quality, feed efficiency, and heifer growth in tropical dairy systems.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "624297a0720d06b19a83",
@@ -3571,19 +3575,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 5,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 17,
+      "count": 34,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 45,
+      "count": 4,
       "ok": true
     },
     {
@@ -3607,8 +3611,8 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -3619,8 +3623,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -3635,11 +3639,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: elephant conservation",
+      "source": "Crossref: wildlife rescue",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: wildlife rescue",
+      "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

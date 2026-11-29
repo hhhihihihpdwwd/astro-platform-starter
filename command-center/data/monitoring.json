@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T03:55:37.498815Z",
-  "last_successful_at": "2026-11-29T03:55:37.498815Z",
+  "checked_at": "2026-11-29T13:15:34.673784Z",
+  "last_successful_at": "2026-11-29T13:15:34.673784Z",
   "articles": [
     {
       "id": "02125676d83f57fc3362",
@@ -384,6 +384,25 @@
       "collected_via": "Google News RSS"
     },
     {
+      "id": "4e198d1cf757c657abba",
+      "title": "What is Giving Tuesday? | IFAW - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aSGtSQ2R0YVJwbndlbG5obmJPNXppUERka0FVd1hmeWR6NGJ5a0VwbGgxY0dZTEM4VHRQOHdrbVY4bEhJZVBWc1ZjclNnbEJPcjYwX2F6enNsNlRkbHNPYVlTNEg?oc=5",
+      "date": "2026-11-17T08:00:00Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
       "id": "305adfc3939d24c8795a",
       "title": "The conservation trilemma across Africa's landscapes - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qa1NDUGVCU3RrTERERzh6aWtRU2RXdjZhTnFDQi1hMzI4Nm1WTU9JQUtqRVBYQllINWtFajZiYmozT0s2VFBRczhtbFpEYnYwZjlJeUhMZzRxaG50RUdyMGdpQllKX0pnLW9JYkVwemhDR1pLLXNwX2piOA?oc=5",
@@ -723,7 +742,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 25
+      "count": 23
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T03:55:27.121457Z",
+  "generated_at": "2026-11-29T13:15:05.460916Z",
   "articles": [
+    {
+      "id": "4ffc985e3e8ef6a1d54f",
+      "title": "Blue Planet III shows thriving bluefin tuna",
+      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T12:31:23Z",
+      "summary": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "49fb287cdeb3f4666a18",
+      "title": "Wildlife Trafficking Foiled: Man Held With 20 Protected Turtle Hatchlings - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOW9hWVg4azh0QWdVQVdPc1gweUlMS3RrQk9vc3FiR2pQR0JQX3NVYjlrcWtseDNINlZKNHhkeFVZaU1JMTJBcHNUTHF5ajJRMXB2b2MwUExZbjNMRmlraGNIOWk4U0dTajVDTng3STBVN0ZwTjRuQk4wMkc0aVBSU3BLbnJJSk9LN282cHlSVkR0Uml5WWNxamNYR3ZwQjBDNDZqQtIBpwFBVV95cUxPWWs3Mm5Tb1VDXzVaLXB0ZHBhdUZiQjFzVTcwaWZ0M2VZZ0pERXRYVUx4M0tKUEhZd2VrUHdCLVAzNDNuWGRQTDF3OG44WGhhOFdZQS1IMnVHMzdtelRGUDY3QVVnS1RlNkhwZFVURFZxX1MwUEJldzJCQjcyOEZma3VWNEtKTU1lN2FfNV9SOE9iMUt5WUJrUjF4NVNTVXllM29ESVBnUQ?oc=5",
+      "date": "2026-11-29T11:07:03Z",
+      "summary": "Wildlife Trafficking Foiled: Man Held With 20 Protected Turtle Hatchlings Rediff.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "9cf12768731fd292cedd",
+      "title": "DRI Busts Wildlife Trafficking Gangs In Maharashtra, Seizes Cobra Venom, Suspected Cheetah Skin - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVdFY2Q0LTZyRnRCSW5ZQzlZWlZZM3FIRkVESElBb2lTSXhKVk1lVVdleXk0TmJpYU5tMGFuX0tjQUJJbjhrVENIMWNyU3lJRi1fTzVpZm1lU213UTJra3Q1UWJScUlJQ21kaUJhMW5DM0VYZGZSbGVkbHFEU19XRnNtQ1BrSzk4bUk5eFpoYTNCM1pKRi1zQXFFZzBzbDJsdkpfTjhvR1lvM0hINjVXWUtuTzFTOFROa25yQkF1aDRhbkk1UUVEeGFsSDPSAdIBQVVfeXFMUGZyTnlHSG1nWUZBNEg3emg4OWROQm9pUGdKRlUwM3p4cUVJUmtEcjBONGk1d2dodFJHcGRsV1RHdml5RXRpU1dWVkdFMjdsLTVLYW5idk9fdG9rV2Q2a1ptSHVQUlVSdHVNQW5ETnFFdVZDeWM5YlNETnJSaTJ5NGk0bjZqeG1uSjRpQVhtUmRYZGx3OWhpdkg5RG1sbTUzZ20tWURCRVpuUUNhTE10d2ttb1Z0VTdseG1kUEFlT29hTnRraUd2eWpnMDVjX2NyQzF3?oc=5",
+      "date": "2026-11-29T10:46:45Z",
+      "summary": "DRI Busts Wildlife Trafficking Gangs In Maharashtra, Seizes Cobra Venom, Suspected Cheetah Skin Free Press Journal",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "cf160b1db53db306a8c7",
+      "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+      "date": "2026-11-29T08:00:04Z",
+      "summary": "Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030 A fund set up after Sir David Attenborough’s revelations of marine pollution shocked the UK appears to be facing a £200m cut, the Guardian…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "dbb9c73dec8ebc0da593",
+      "title": "Online wildlife trafficking: How AI could help - Getaway Magazine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RR3M3U3d1Q2xyVXBSbFpzUEFtNUhtbU5VcWptV2M1bHN4eTZHVXRQUWpraXg0YWR2ekJNNjFFVWRlaDczVE1Qemd3WmJWcnYxTmFlNEhvRlY2X3RSd0c2dFp3cnBPRGMya1dZSVYyTmpEWTBtYWk0R1FPWVNuVTg?oc=5",
+      "date": "2026-11-29T07:11:10Z",
+      "summary": "Online wildlife trafficking: How AI could help Getaway Magazine",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1f2579fe1c5daf774dab",
+      "title": "Two wildlife trafficking networks busted in Maharashtra; DRI seizes cobra venom, big cat skins - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQVJZb3ZSUDl1c3J1VlRTZTY4QzRkLXp4M0I1ZDE5Yjg4QnlIdGJBd2FFZ2NSWS1CQ0dyLTk3b3dUc2VkUlRXXzNkandpaVlHTmt1UU5hUUJnSk5PQWRrdUxDZFBpaGV2WDRlTVJiWjZ5MFpNUUhwRTRvVzVoYk9JdFA5RWE4bUVHU3QyQ9IBmgFBVV95cUxQZUFWejQ2Vm45R1VCT2UxalotWHRBdmlnalJqUmxadUlMcFRqQnBGcVBaSkVBYVlTMldUU1FSNnhNOHRTYmtHMEJZc3pYckItYXNYSm9yNnFCZWZHQzZyV3Z2V29tU1VhUURRanBBSGRVUEpKb0JHeVFuXzNRRVZqM2xrakZ2RlFNTGU4c0tfa05fb1pUeU50c0Jn?oc=5",
+      "date": "2026-11-29T05:35:07Z",
+      "summary": "Two wildlife trafficking networks busted in Maharashtra; DRI seizes cobra venom, big cat skins The Pioneer",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "c37e01e500b624fdd4ac",
       "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
@@ -9,15 +63,6 @@
       "date": "2026-11-28T21:24:22Z",
       "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
       "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "e5fd2bb024817742b61f",
-      "title": "DRI busts two illicit wildlife trafficking networks, arrests six - Social News XYZ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwctIBpAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwcg?oc=5",
-      "date": "2026-11-28T21:18:32Z",
-      "summary": "DRI busts two illicit wildlife trafficking networks, arrests six Social News XYZ",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -39,20 +84,20 @@
       "kind": "media"
     },
     {
+      "id": "e5fd2bb024817742b61f",
+      "title": "DRI busts two illicit wildlife trafficking networks, arrests six - Social News XYZ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwctIBpAFBVV95cUxPTjlBUFVlaG5PZFNodlhaWUM2d0lBci1ZVjVSclBKdFVPVnBOazQ5Q2ltQXN6UTB0YW0zOTdLTm8tbmtNOXpMYmc3YmtqWDVfbE5sTlRhOTVXRVQtSTdBV1RBUVRJTVVORVY5WHZVeHBkTWY5ckFid2tLckZBVURaaDNWOHNqcUhqbkx4c0VnZjZUY29RWTZjRkRUN2F3OVdQeXRwcg?oc=5",
+      "date": "2026-11-28T15:34:06Z",
+      "summary": "DRI busts two illicit wildlife trafficking networks, arrests six Social News XYZ",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "3f4b9215386659fa3f4f",
       "title": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested - Daijiworld",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwcHBnYmJXcjdZdkVCZXFzTTQ4MEpXWHJNOW42SExvZHI4WWlreGZaamRXZnNESUNDRnlsRS1mMllwRklKR1NJLXJRX08ySk9wT0ktdHR2dFFqSVM5SndjMlFadU0xa3pSUHc?oc=5",
       "date": "2026-11-28T15:28:21Z",
       "summary": "DRI busts two wildlife trafficking networks in Maharashtra, six arrested Daijiworld",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "49b87cc57d9f1dd12369",
-      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
-      "date": "2026-11-28T14:18:20Z",
-      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -147,9 +192,9 @@
       "kind": "media"
     },
     {
-      "id": "fe746c7c83c25fbfff79",
+      "id": "faba88e29c05e29c4f97",
       "title": "Online-Vortrag „Spechtlochsanierung und Artenschutz“ - muenchen.de",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1o3bkNTUDFZNENyVzF6WHhFVkVBRWxOSnFaSGRxU2hBVGNLeE9RSGVOZnF0emdkYmUybHQ0VkhQS3lIQjRfaHpEMzNlcmVvSnRZSFVmREtkMWlTd0lueDRDSlZWS3huX3ZReFJDalpaTWs5TUdBVDRsOUJhcjhkWU0ySEZRNWdPakNma2hKbTYwQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmtrY2E2ZGx5eDJLRzFYR2ktTTFZWGpKdHA4eVRXT1V3Z1lUWldtb1JROGJfMXFGZE90QUE0alJUaE5PVWd3X0hBVjdXalRGZVQwVUZlNnFQeWg0Y1NLOXlCYjdnRDdLeDV5YkxzbkJFWkpNSW1HOXkzWUFIRkFyYV94MVN4V3ZoV0tJeXVjanR0WUU?oc=5",
       "date": "2026-11-27T11:48:26Z",
       "summary": "Online-Vortrag „Spechtlochsanierung und Artenschutz“ muenchen.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
@@ -220,7 +265,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "The insidious accumulation of persistent heavy metals in global agricultural soils represents a significant environmental challenge threatening both ecosystem integrity and food safety. Conventional physicochemical metrics have historically served as the exclusive evaluation criteria for soil remediation success. Relying strictly on chemical compliance, therefore, frequently generates an incomplete assessment of recovery, leaving agroecosystems fundamentally degraded and biologically impoverished. Bridging the gap between superficial chemical mitigation and true ecological rehabilitation demands a methodological advancemen",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The insidious accumulation of persistent heavy metals in global agricultural soils represents a significant environmental challenge threatening both ecosystem integrity and food safety. Conventional physicochemical metrics have historically served as the exclusive evaluation criteria for soil remediation success. Relying strictly on chemical compliance, therefore, frequently generates an incomplete assessment of recovery, leaving agroecosystems fundamentally degraded and biologically impoverished. Bridging the gap between superficial chemical mitigation and true ecological rehabilitation demands a methodological advancemen",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "d9919b8b663dd8fc6bf5",
@@ -310,6 +357,15 @@
       "date": "2026-11-26T15:00:37Z",
       "summary": "Approval would be celebrated by the oil giants, but it wouldn’t help our constituents who worry about the climate crisis, and their bills Catherine Fookes is Labour MP for Monmouthshire Labour split over Rosebank oilfield exposed by letter from…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "49b87cc57d9f1dd12369",
+      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
+      "date": "2026-11-26T14:43:13Z",
+      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -482,7 +538,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Shifting global economic forces have led Canada-the world's 2nd-largest country and 11th-biggest economy-to expedite development of natural resources and lessen dependence on the USA. This seismic shift in policy comes with new legislation that eases current regulations to allow faster development. We briefly highlight a body of research showing that current policies do not adequately protect biodiversity, thus fail to meet legal mandates for biodiversity conservation and legal treaty with Indigenous peoples. Diluting safeguards against environmental damage that are already demonstrably insufficient is likely to produce po",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Shifting global economic forces have led Canada-the world's 2nd-largest country and 11th-biggest economy-to expedite development of natural resources and lessen dependence on the USA. This seismic shift in policy comes with new legislation that eases current regulations to allow faster development. We briefly highlight a body of research showing that current policies do not adequately protect biodiversity, thus fail to meet legal mandates for biodiversity conservation and legal treaty with Indigenous peoples. Diluting safeguards against environmental damage that are already demonstrably insufficient is likely to produce poor outcomes for wildlife. Instead of sidestepping regulations, investment in development can be accompanied by investment in nature and people. Planning informed by science and by Indigenous knowledge can strengthen Canada not only economically but also conserve its biotic communities while improving aspects of cultural life for Indigenous communities.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "b0f284de649364f37f00",
@@ -2704,9 +2762,9 @@
       "kind": "media"
     },
     {
-      "id": "3e583fb6ca8179fa7119",
+      "id": "f6fd3bfee60c8455bd11",
       "title": "Malawi and IFAW renew partnership to protect wildlife and support communities - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXVManpFenU4MUhvcWpnOEJ6Q1k0WGZLRFNoTUFCZWMzSllkZXRZak8yTmpITnpxVy04MHB2ZEhzbV96X3NEMW1GNF9HLVFKWlpoTjV6TndDZXdlU0tyRm9KWnZVV3lHSDR6QkN6ZnphUDVkbkJOWXd5M3NQZkc2SHl3WnViQmZGNV85cDViRVJuTVhiSmJpME5MVThBbUlpLTdCUGRuQ3BwMWhXaDA0cjB6cnE2UmM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHVtaUNLa2RkTkNXXzFuVXlIMnhIbXU3TktWT3pzbjRGbFd2QldjQUdzMmJveHhQQUl5aFNxUEJ4SmJYeExHcXBsclFsV3BUU3FJMmZvXzNNOFlHa2ZpQVREdjV6akVSQjRjUlBaYlRwak92UWw4dlBOY2Z2djRIcGNRX01nQ05nUWtSa2JUdnVkNHpzcXk2Ul9VRXg1Y3JiMzFhNw?oc=5",
       "date": "2026-10-27T07:00:00Z",
       "summary": "Malawi and IFAW renew partnership to protect wildlife and support communities International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
@@ -3557,7 +3615,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 16,
       "ok": true
     },
     {
@@ -3575,19 +3633,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 6,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 34,
+      "count": 24,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 4,
+      "count": 6,
       "ok": true
     },
     {
@@ -3605,14 +3663,14 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -3623,19 +3681,13 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
+      "count": 2,
       "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: marine mammal conservation",
+      "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -3643,8 +3695,8 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],

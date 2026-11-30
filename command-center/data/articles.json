@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T21:27:15.862745Z",
+  "generated_at": "2026-11-30T02:55:43.657157Z",
   "articles": [
+    {
+      "id": "8ec7e953be79a4f6111b",
+      "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
+      "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+      "date": "2026-11-30T02:01:32Z",
+      "summary": "Tigers are breeding in Salak Phra Wildlife Sanctuary in western Thailand, 10 years after conservationists began restoring local prey populations, a recent study has found. Camera traps set up in the reserve in 2025 photographed five Indochinese…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "0c45c1e73784f8faf168",
       "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
@@ -338,7 +347,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnlwcERpQ2RlY3pvMFBEc3FoRlhnb2hTNC1FVmNUR3ptR2JXZ1Ztc1lOb3lJaE5odFVFcEJEaWE2RGZ3X19zLWtBMG9JemxBYVp3MEJwTFdDeWRJMlRCY0VfazE2Qlk5VTQtdDRPYmVxNDhaMTh1bTZ1dTdPSHpRWWQ5dE5wcDAydFlsWnQ5ZG9QWUk?oc=5",
       "date": "2026-11-26T16:10:55Z",
       "summary": "A new AI tool could help fight online wildlife trafficking Earth.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3609,8 +3618,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -3633,7 +3642,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -3651,19 +3660,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 6,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 26,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 6,
+      "count": 4,
       "ok": true
     },
     {
@@ -3681,8 +3690,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -3711,11 +3720,15 @@
   ],
   "failures": [
     {
-      "source": "EU-Kommission – Nachrichten",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -3730,7 +3743,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-11-29",
-    "id": "4bd3a391f91c694dd114"
+    "date": "2026-11-30",
+    "id": "8420e4a03c98bd6b6fd1"
   }
 }

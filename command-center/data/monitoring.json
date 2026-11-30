@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T21:27:33.001399Z",
-  "last_successful_at": "2026-11-29T21:27:33.001399Z",
+  "checked_at": "2026-11-30T02:55:55.791680Z",
+  "last_successful_at": "2026-11-30T02:55:55.791680Z",
   "articles": [
     {
       "id": "02125676d83f57fc3362",
@@ -475,10 +475,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "7841f7f7593c8a915191",
+      "id": "5ca049f20e2cb8632451",
       "title": "Who gets to be a conservationist? - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelFKNmxQWjlsQzI2V0ZreExwVmlrOF9lTURDZVBhQzFIS3ZIVEVoWHMtVk5tczZxUk5LdjExN2lBSHY4VENwYjJWOFVheUh0RmtsWW5uOGFDNVNOUEdtUnFRMFVsNUtiM25Bb0dkeGs1elBvQUVCS2NMMjhGeWQwRw?oc=5",
-      "date": "2026-11-12T18:00:13Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoVjZsYXd3dUtfV1U4OENUa2pSaWNGcjZhWXA3ZGQ2WGdIbjAwRmhGX0tQczdNd1hEcDlMcmJiaUZ2OWFuV3ltdVM2M1hhWEtTUTg4eU1yMFpZQkdKWWZQOWZzRWQySXdGdWN5SkxGYVdBUQ?oc=5",
+      "date": "2026-11-12T19:23:46Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -487,15 +487,36 @@
         "full"
       ],
       "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
       "summary": "",
-      "collected_via": "Google News RSS",
-      "market": "International · IFAW"
+      "collected_via": "Google News RSS"
     },
     {
       "id": "b87b1409c7feb3e0da28",
       "title": "How Makona Ranger Station protects wildlife in Zimbabwe - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXk5Z2M5RzQ4azMzN2pRQTlucUVBV1lsQUt0VlBJQnFLT3Z4cTNQUUNnS0phRmNYMnQ4MGY4U09SU1MxWnluenRIbTVyN09TYjR6bERWSG5rNlRQRFFMVW94TWVFVk54VVlrcFF4R0ozSnNjZ05qWGhlVTNHVXJSUnp0RkZxSHk3M1E?oc=5",
       "date": "2026-11-10T23:07:27Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "74ac3ace36c930c9054d",
+      "title": "Zimbabwe: 25 years of protecting wildlife and communities - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1lWczQ0TTFnVjFLX2VkTkNHd1lPVUpzbjFRVVRna2xZNTYxWXY1UXFfTlBTYjZNWUx0OGw1UEtWRmwyNl9KNXVfdVdHRWY3N0IxOGkwclFYTkNNYjhFcHV5U09rdkNaSHUzSjNDYllZVDkyTDJQd0xKajJoZ0FWUmR4NTZ1bVQ4dUNHa2ZLWXE3TlU?oc=5",
+      "date": "2026-11-09T19:28:22Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -524,25 +545,6 @@
       ],
       "origin": "IFAW-eigene Meldung",
       "market": "International · IFAW",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "2d307fd0d2958ca9423b",
-      "title": "Zimbabwe: 25 years of protecting wildlife and communities - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXNhOUVXY1piMmY4ZmVhdEh5czVqYzVOTTA1RGNZWVYwVUpteTNIQkJ0RmZBLUVCd0JFdDJORko2cVA2UUZrdVYxNUFfUWsyNGIxZng2MTNxMmNJelF4UUVfRklrNmRMVk1BdWRTX21HaGJDY0ZHQng3N0tmc211MDVhV1REODlIOTdSczBoNDZLNFk3YXpyc2p1Y001NjNaQ0E?oc=5",
-      "date": "2026-11-09T08:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"

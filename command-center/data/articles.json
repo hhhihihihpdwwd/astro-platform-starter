@@ -1,7 +1,82 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T13:25:13.883136Z",
+  "generated_at": "2026-12-01T04:11:24.674388Z",
   "articles": [
+    {
+      "id": "3f23279a601bd925d359",
+      "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+      "date": "2026-12-01T03:47:18Z",
+      "summary": "In Australia, nearly a thousand Indigenous rangers are helping restore millions of acres of the continent’s desert through “cultural burning”. This is the world’s largest Indigenous-led conservation initiative, says Samantha Murray, chief executive…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ee0f987e3044c4cc6f06",
+      "title": "Emerging Protoparvovirus in Pigs and Wildlife, Denmark.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.3201/eid3212.261184",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "We detected a protoparvovirus recently associated with an outbreak in pigs in the Netherlands in pigs with exophthalmos and in fox feces and spleens in Denmark. Pig viruses were phylogenetically closer to each other than to viruses found among wildlife of their respective countries, suggesting a link between the farm cases.",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "We detected a protoparvovirus recently associated with an outbreak in pigs in the Netherlands in pigs with exophthalmos and in fox feces and spleens in Denmark. Pig viruses were phylogenetically closer to each other than to viruses found among wildlife of their respective countries, suggesting a link between the farm cases.",
+      "abstract_origin": "Europe PMC abstract excerpt"
+    },
+    {
+      "id": "3b378e6ed0eede26a6df",
+      "title": "Stable Isotope Analysis (δ<sup>13</sup>C, δ<sup>15</sup>N and δ<sup>18</sup>O) of Killer Whale Dentine: Evaluating Treatment Methods and Establishing Best Practices.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1002/rcm.70176",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Rationale Stable isotope measurements in odontocete teeth can be used to reconstruct lifetime ecology, but some pre-treatments may introduce bias. Isolating dentine collagen with HCl decalcification, removing the organic matrix or drying dentine prior to the analysis of structural carbonates can introduce unintended variability, limiting comparability among studies and populations. This study tested pre-treatment methods to quantify their effects. Methods Killer whale teeth were sectioned, annual growth layers microdrilled, and powder allocated to treatments. For collagen δ 13 C and δ 15 N, 75 samples were analysed via EA-",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "RATIONALE: Stable isotope measurements in odontocete teeth can be used to reconstruct lifetime ecology, but some pre-treatments may introduce bias. Isolating dentine collagen with HCl decalcification, removing the organic matrix or drying dentine prior to the analysis of structural carbonates can introduce unintended variability, limiting comparability among studies and populations. This study tested pre-treatment methods to quantify their effects. METHODS: Killer whale teeth were sectioned, annual growth layers microdrilled, and powder allocated to treatments. For collagen δ13C and δ15N, 75 samples were analysed via EA-IRMS as untreated bulk dentine and after 0.25 N HCl decalcification. For structural carbonate δ13C and δ18O, treatment with 30% H2O2 was compared with plasma-ashing and with no treatment (n = 16); and we examined the removal of residual water by comparing samples oven-dried at 80°C or 100°C with untreated samples (n = 10). All samples for carbonate analysis were injected with 104% orthophosphoric acid to generate CO2, which was analysed using continuous-flow IRMS. RESULTS: HCl decalcification caused mass loss (96.6% ± 2.0%) but yielded collagen of an acceptable quality (C:N = 3.3 ± 0.2). Compared with untreated dentine, collagen δ13C decreased (Δmedian = -0.34‰) while δ15N did not differ significantly. Organic-matrix removal treatments altered both isotopes: plasma-ashed samples showed large negative shifts compared with untreated samples in δ13C (Δmedian = -9.04‰) and δ18O (Δmean = -13.48‰) and reduced measurable carbon. H2O2 treatments lowered δ13C relative to untreated samples (Δmean = -0.93‰) but showed no consistent δ18O effect. Drying at 80°C minimised δ13C and δ18O variability. CONCLUSIONS: HCl decalcification is recommended before δ13C and δ15N collagen analysis of killer whale dentine, or a δ13C correction factor (here -0.34‰) should be applied. Treatments were unsuitable when undertaking structural carbonate analyses of hydroxyapatite: we suggest that untreated powder oven-dried overnight at 80°C should be used, and we emphasise the importance of pre-treatment tests prior to any new study.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "2414eb0dba81fb89a632",
+      "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
+      "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
+      "date": "2026-11-30T23:55:01Z",
+      "summary": "In July of this year, Min Htin caught a red panda at a rare earth mining site near the town of Pangwa, in Myanmar’s northern Kachin state. He and other workers at the site killed the animal, cooked it over a fire and ate it. “We felt pity for it…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "7bf4240cc2dd97c24cb3",
+      "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+      "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+      "date": "2026-11-30T21:57:19Z",
+      "summary": "There’s a reason they’re called “cryptic.” While visibly indistinguishable from known and named animals, mysterious cryptic species have unique genomes that set them apart from their doppelganger relatives. This means that millions of species have…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5329583fc0999127e0f7",
+      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "date": "2026-11-30T19:48:14Z",
+      "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "02ee7860c864100b4dcc",
+      "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+      "date": "2026-11-30T17:00:01Z",
+      "summary": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth The largest rollback of US environmental laws in a generation will, proponents argue, unleash a barrage of new clean power that has…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "0777e1189600857098e4",
       "title": "Wilhelma Ecuador Regenwald: Landkauf für Artenschutz - Freizeitparkinfos",
@@ -459,12 +534,21 @@
       "kind": "media"
     },
     {
+      "id": "d7fc8921971ff474c2ae",
+      "title": "A new AI tool could help fight online wildlife trafficking - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXMjRCOTdTeTVzM2dFS2VfWndBNHlrTzhmQVM0dzV6V1FqYXBxcFpQU0MxaDBva0NUaDJlWlJRLTh2aXJjUWFPYzlMRHFIWFdqaDM3RGtleEVIdFhENlBSR2diTlRNYW9EYkp0alU0ajZGUXJwdDdaTHF3?oc=5",
+      "date": "2026-11-26T16:37:51Z",
+      "summary": "A new AI tool could help fight online wildlife trafficking AOL.co.uk",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "1897ef40b5ecc771bdb4",
       "title": "A new AI tool could help fight online wildlife trafficking - Earth.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnlwcERpQ2RlY3pvMFBEc3FoRlhnb2hTNC1FVmNUR3ptR2JXZ1Ztc1lOb3lJaE5odFVFcEJEaWE2RGZ3X19zLWtBMG9JemxBYVp3MEJwTFdDeWRJMlRCY0VfazE2Qlk5VTQtdDRPYmVxNDhaMTh1bTZ1dTdPSHpRWWQ5dE5wcDAydFlsWnQ5ZG9QWUk?oc=5",
       "date": "2026-11-26T16:10:55Z",
       "summary": "A new AI tool could help fight online wildlife trafficking Earth.com",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -687,6 +771,21 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "8420e4a03c98bd6b6fd1",
+      "title": "Toxoplasma gondii and Neospora caninum in wild boars: evaluating diagnostic tools for parasitic wildlife surveillance.",
+      "date": "2026-11-26T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.parint.2026.103417",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
+      "abstract_origin": "Europe PMC abstract excerpt"
+    },
+    {
       "id": "b0f284de649364f37f00",
       "title": "Wildlife Trafficking Persists Across West and Central Africa - Wisevoter",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTh3UFVrdmE3RW5Talp0MUo3NjNjV0RrVmpvdktuUUJUb0oxVElKejZKcUZ2R1ZMbTFOTGh4eDM4MTRRZC1fcEtuM3RZbVgtVXVGTWFYeUQzSmsweURNVmNsblg5X21kWElqem13Z2pDODI5VEFReVEtakxNVExSUDg2Q3BDay14N1UtWDdUSXo3dw?oc=5",
@@ -800,8 +899,8 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDA5S0pDaTQ5Q0RNTDBvVmpHbF9jLXJzdm1jYnk0QmtDZ0JwTnBlOHp0Z0dHR1FuMGtJMHhkYTRHLWZHdHpMX3hpUUJCeHVVWngxLTZWSTZ6MmZBUjhZUTFFVnVyM191OHJSZGFKdEthM3BqWERjajd6MEplNGxzLQ?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "summary": "Pangolins & other wildlife reveal wider toll of Indonesia’s fires International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "kind": "ifaw"
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
     },
     {
       "id": "ff7bd2ede325f3e2b04c",
@@ -904,21 +1003,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "The global spread of H5 high pathogenicity avian influenza virus (HPAIV) severely threatens wildlife, posing a critical challenge for conservation medicine. Although immunochromatographic (IC) kits are commonly used for on-site diagnosis of wildlife samples, their low sensitivity often results in false negatives. Highly sensitive molecular methods, such as reverse transcription quantitative polymerase chain reaction (RT-qPCR), are often impractical for field use because of the need for sophisticated equipment. Therefore, a sensitive and affordable on-site diagnostic tool is essential for early detection of HPAIV in wildlife samples collected in the field. In this study, a reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay targeting M gene for the on-site detection of avian influenza virus (AIV) was developed and evaluated. Initially, the assay using liquid reagents was validated in terms of specificity and sensitivity to confirm the appropriateness of the reaction mixture composition. This assay exhibited high specificity and exclusively detected AIVs without cross-reactivity. Sensitivity analysis using swabs from HPAIV-infected ducks demonstrated that the assay was comparable to RT-qPCR but substantially superior to IC kits. The reaction reagents were lyophilized to minimize the testing procedure for practical field use. This simplified protocol using lyophilized reagents and a portable incubator yielded results that were highly concordant with those of RT-qPCR. These findings indicate that the RT-LAMP assay serves as a robust diagnostic resource, supporting wildlife conservation strategies by enabling rapid, sensitive, and early detection of AIV infection in the field.",
       "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "8420e4a03c98bd6b6fd1",
-      "title": "Toxoplasma gondii and Neospora caninum in wild boars: evaluating diagnostic tools for parasitic wildlife surveillance.",
-      "date": "2026-11-25T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.parint.2026.103417",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
-      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "9413abe928abf2377d9c",
@@ -2924,11 +3008,11 @@
       "kind": "media"
     },
     {
-      "id": "f036fb77d0fad9893d68",
-      "title": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo - Aurora Sentinel",
+      "id": "337f7ca55805bcbb6a7e",
+      "title": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo - Sentinel Colorado",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZkdNRGZzSS05cEdDTkNkbUVEX3NQZE9IZ3BWMkZjR1l2OTBRdjBvLWRaRTR0S0wxNl9UZWdpQU83cm96eWFVWFNqMUJFcFZJdGhIZ213OVhyTll2OWE2OXR1TTdoLTJqckdlQWlCaC05emt3dWJHalBRQ1JldE55eUNnVVZiVmVtMlhSc3puVGpYR1FDMVNlLVVTdjQ4a05wM1hEUm9qVGh5aGZHNUp6VTZRZjYyZTNTT0ZCZUMzWkhpbmlkaERPam9NMkRvZXVHWEhr?oc=5",
       "date": "2026-10-27T07:00:00Z",
-      "summary": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo Aurora Sentinel",
+      "summary": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo Sentinel Colorado",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -3106,6 +3190,15 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGU4dWRXY284S1Q5QVA1TFZOSnl6WTUxVG8ydTJNakQ1T0FDWTRKQk9LRzJSNW5zX18yWVdzTmctczZ4TG85TGpCcmNLYnUteW9ENUNWXzJmT2htYTBSZTk0bnFMcHFWN2JBbExRSHU5TUFxLTZmT3FQcU83dTB6NGt0QXBudkJIZ3ZKS0FGUGNBX0JKODZ0d2gyQ0hDTzB6QUREbzUyWkxTMzQ?oc=5",
       "date": "2026-10-19T07:00:00Z",
       "summary": "Weltnaturkonferenz: Was tut Gastgeber Armenien für Artenschutz? SWR",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "0915d46b6f2a5045ec57",
+      "title": "Vor Weltnaturkonferenz - Umweltminister Schneider unzufrieden mit Natur- und Artenschutz - Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUpJOW1CMzVFNzBHZjFvUGltazd0ZVE1Rm9iTFVSRE5TOHlyUzZzTTVHVm9jUm9Td09XcUNZbzRHc0xVR2hnYXh3MnZjbE51am9rbm9UdXBjX3pQRE9nVDdhTGN3TF9Va2l3MmdwbU94bV9Nc3hhVmRoQVdLSjdZNGdfcXhOd2M3NWM0WV9GV0FuNTVRSXhzWGxwMlNIQ1RhcWNUNA?oc=5",
+      "date": "2026-10-19T07:00:00Z",
+      "summary": "Vor Weltnaturkonferenz - Umweltminister Schneider unzufrieden mit Natur- und Artenschutz Deutschlandfunk",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -3365,6 +3458,15 @@
       "kind": "media"
     },
     {
+      "id": "4229cec14f221e076d91",
+      "title": "Artenschutz im Fokus: Aktionstage im Safariland Stukenbrock - Radio Gütersloh",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGlpOWVibjBiQXktek9TRk1jTl96cHpSVWlfaVdUdWlVeXJiWmNIYkJlYzdhN3BmWk9QeUxuS2lyT2ZFbXhtNzRyUFN5a1ZLMUNJcHZ4RGpQeFBXd2hWREZua1BpQjFnVUtFZjZnWEM4YVNMQUlrTGRYUkN5Vl9qVDA4MndVMzVPeFFzNFoxZ2NleXJkS2c1U0VJN1ZCTWhyTXNYdklKRDRxLXhvd1ZJN0tkY20xcGEteHR6dHlNYTE?oc=5",
+      "date": "2026-09-25T07:00:00Z",
+      "summary": "Artenschutz im Fokus: Aktionstage im Safariland Stukenbrock Radio Gütersloh",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "e2b19fd9d6ef9010fee9",
       "title": "NABU Projekt Mensch.Natur: Kirchenquartiere für den Artenschutz - EKIBA | Evangelische Landeskirche in Baden",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblBaZ3NBbUFDSlBIRTYtUVFQdXRlSXJXc3RWMGpXaFlUc0c5eFNVYlNHeHkyeTlvc003WVNWLWNkU2VkcHBvN3drM3pwNFVSQnZEa25uSkU1RE4yc21kNHVDMGdDWFNkaFBYWTJCWERKaDlra29walVVbTJLeHFUeHY0SXJ2a3Q5NTlTdWNQZDFzaVBqbGw1WENlaFhlT1ZHc2phMlZxbWxhMVBTVFVtZDNweW5kdG85YkxsMHAwQWZFUQ?oc=5",
@@ -3464,13 +3566,13 @@
       "kind": "media"
     },
     {
-      "id": "bec8dce7d93e5859fe84",
+      "id": "b7f23ee48e1927c56781",
       "title": "IFAW expands support as wildlife rescue centers remain under pressure in France - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1dGbEZHMmk1WnlGMDF6aGdsZW5MaWlteXVpbUFfcVktc1lIVXU1OE82dmpOYnAydHM1TVJYaHI0YktXeWczSmRQVm1ZU3dyTXFiQTlzZExOY3FCYW56X2ZPRWhnVm5vd0RWd21FRk5TMGVMa0hWcDRONHlURHlGaHFsRzl0a3JVbTJhNnZ6dFNCTU5xamY3MjRZS1FQbnhMRWtzaldPbTc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWY1ZjNDVUd3VG9aazIzeVVxaENzZ2tEZXA4bTlsUE05d1JaZ3FOTi1Cd1ZOWEhPQkJkTDdhUkVTdnVJVE5uOXRaQXNCU2xIakFwQlFUd3FNQjJYUWt4eDdIaW96WjlVLTRZUzJWdU51REZDRkF6SWkwc2xaX0pHMWtVZEZjYjNHWHNxTVpqeGdrWVZ0SGc?oc=5",
       "date": "2026-09-15T07:00:00Z",
       "summary": "IFAW expands support as wildlife rescue centers remain under pressure in France International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "kind": "ifaw"
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
     },
     {
       "id": "8bd5007690a16c19e4d0",
@@ -3506,6 +3608,15 @@
       "date": "2026-09-11T07:00:00Z",
       "summary": "Urban demand is reorganising the global wildlife trafficking network The Hindu",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "d6895e23bccf0c4bda53",
+      "title": "40 Jahre Papageien-Kongress: Artenschutz-Zentrum - zoosmedia -",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT3g5M2xlRF9Vc0N1YjBkeEFzbjdqQW0tbG15b2VVNWpNLWJVTVdPZ0FBcDNwNU5TQlo5dDZaSC1pNW9mYVVaNHExTWVic3phOWhrYWQySkVfbHBZQ0VRX1hSazZKVlBvdTFpTV9qXzNTVVo0VlN1eG1XN0dYcnRRQldDTGh2X3plMlQyUUhXT043TDhKNEE?oc=5",
+      "date": "2026-09-11T07:00:00Z",
+      "summary": "40 Jahre Papageien-Kongress: Artenschutz-Zentrum zoosmedia -",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3578,6 +3689,15 @@
       "date": "2026-09-08T23:11:52Z",
       "summary": "A curious online row over this summer's heatwaves points to a wider - and worrying - shift in climate science.",
       "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "3981afd139acf68b1fc7",
+      "title": "Tödliche Klicks: Soziale Medien befeuern illegalen Wildtierhandel - HNA",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWlMeERXZVJISlMtM0VhT0doQWV1cWVIcFNHeXBQbEVpRGlRZHBBLWVCcFlfLUt3WENWRUdwal9teXBZT1ZyVHp1cWE3Q2J2SGJ5LVhhbXk4Vk5xT2djWlhoVlhmV2tZaXYtYWQyNVczTUJnV1QxT2VoWGE3Z0MxQU81TkJCNEFTLWFJN3hfd0VxTUNEaEpZcnBOUF9HRzJkVmtFdGxPeW9pdw?oc=5",
+      "date": "2026-09-06T07:00:00Z",
+      "summary": "Tödliche Klicks: Soziale Medien befeuern illegalen Wildtierhandel HNA",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3726,8 +3846,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -3744,19 +3864,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 10,
+      "count": 8,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 17,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 17,
+      "count": 18,
       "ok": true
     },
     {
@@ -3768,56 +3888,56 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
+      "count": 5,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
+      "count": 31,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 3,
+      "count": 46,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
-      "kind": "study",
-      "count": 0,
-      "ok": false
-    },
-    {
-      "name": "Crossref: elephant conservation",
       "kind": "study",
       "count": 12,
       "ok": true
     },
     {
+      "name": "Crossref: elephant conservation",
+      "kind": "study",
+      "count": 0,
+      "ok": false
+    },
+    {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 7,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -3828,22 +3948,22 @@
   ],
   "failures": [
     {
-      "source": "EU-Kommission – Nachrichten",
+      "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: human wildlife conflict",
+      "source": "Crossref: wildlife rescue",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: marine mammal conservation",
+      "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-11-30",
-    "id": "8420e4a03c98bd6b6fd1"
+    "date": "2026-12-01",
+    "id": "20069f096ece4b12a143"
   }
 }

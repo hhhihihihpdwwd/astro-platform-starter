@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T13:25:32.004493Z",
-  "last_successful_at": "2026-11-30T13:25:32.004493Z",
+  "checked_at": "2026-12-01T04:11:41.634008Z",
+  "last_successful_at": "2026-12-01T04:11:41.634008Z",
   "articles": [
+    {
+      "id": "50a1cf80bcbc70787ad8",
+      "title": "One Health and wildlife conservation - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGhLS0ctbW04RGJDNnpVVnpfS3FVazZhMDRMSjRJQ25OcWFFOWJGUThfT01nLUgxTGplS210bDZIV1NZRlVlcEZHeV9Ub0lyYmlCcnhkdDNyVUdGTEg3ZzFIeURFSGVPWWhJT1ZHcEpKT1JNY292VDVlblZwTUNvUkoyemI1MXM1X3RCZmdRenE?oc=5",
+      "date": "2026-11-30T17:50:26Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "31e29868c41f24b19ead",
+      "title": "Protecting whales from ship strikes in South Africa - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVDJYaUNTXzVQckJOT2NkeVptbjMwYXg4bWVDSGx6Zk9jdkxPOFVaSDFPWkY4dmNJX1lERWVBaWZkZDNMNENVdEZtNUFfbnJzaTNaZThabWhDX05UQXg0MFNYaFB0dTVuc2xiLU5pUWV5V3otR092bWJnRHMzMlJLQmNB?oc=5",
+      "date": "2026-11-30T17:08:10Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "02125676d83f57fc3362",
       "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
@@ -745,7 +783,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 22
+      "count": 23
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

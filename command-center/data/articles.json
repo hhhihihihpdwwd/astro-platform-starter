@@ -1,13 +1,193 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T04:11:24.674388Z",
+  "generated_at": "2026-12-01T23:07:24.929982Z",
   "articles": [
+    {
+      "id": "1d489e4b396c4d25d3a1",
+      "title": "Broken corridors, shrinking forests leave India’s elephants under pressure",
+      "url": "https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/",
+      "date": "2026-12-01T21:44:05Z",
+      "summary": "DEHRADUN, Uttarakhand, India — One monsoon evening in northeast India, as dusk fell over rice fields near a village, a group of around 90 elephants gathered just below a railway track, readying to cross. Elephants know these tracks represent danger.…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "26a29865935e83aceb5c",
+      "title": "Artenschutz statt Flächenpauschale - Pnp.de",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXJBcnpjR0Jpd3pGODZtQkNDcjI0V3VXQzZPNnFuUmFRTS1RLXJERGhzVVZsaHp2ay02eHpBTEFDM2hMaEFFTEZfTi1xZjVMNHN5OXpuZTYtLUJPMkdMdDRqN0J3MzkxeTZIdmJoZkZmcGc3OUNuQ0lBX0N0YVNXMXYtS0lWTDlGeEJLN1hZRkxrNTBrWGx1WjBFN0stS2Zm?oc=5",
+      "date": "2026-12-01T21:21:01Z",
+      "summary": "Artenschutz statt Flächenpauschale Pnp.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1521378b6b3d76d43793",
+      "title": "Peak El Niño is coming. Is Australia doing enough to protect the Great Barrier Reef?",
+      "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/",
+      "date": "2026-12-01T18:58:24Z",
+      "summary": "Starting in 2024, the Australian federal government engaged in extensive lobbying of UNESCO to keep the Great Barrier Reef, a UNESCO World Heritage site, off the body’s “in danger” list. The current environment minister, Murray Watt, visited Paris…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "80787e037b0a9eed10c3",
+      "title": "Climate protesters block Hakeem Jeffries’ office over fossil fuel bill: ‘No New Data Centers’",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
+      "date": "2026-12-01T18:36:25Z",
+      "summary": "Bill would roll back environmental protections and make greenlighting datacenters easier, protesters say Dozens of protesters blockaded the office of the House minority leader, Hakeem Jeffries, in Brooklyn on Monday in an effort to kill a bill they…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0dfd5c392d44bbebf545",
+      "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
+      "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+      "date": "2026-12-01T17:42:45Z",
+      "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to process. She also knows that the mangroves around her village of…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ea6eebaea84175ebd976",
+      "title": "What to know about the US permitting bill, from datacenters to Trump’s arch",
+      "url": "https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed",
+      "date": "2026-12-01T17:39:02Z",
+      "summary": "Environmental groups are aghast, but supporters say Baaja might be only chance to speed up clean energy projects The US House of Representatives is poised to vote on a controversial bill to fast-track energy and datacenter projects by removing…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0975b48f258a80ea3972",
+      "title": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts",
+      "url": "https://news.mongabay.com/2026/12/ol-pejeta-ceo-arrested-by-kenyan-authorities-following-seizure-of-undeclared-wildlife-parts/",
+      "date": "2026-12-01T16:55:06Z",
+      "summary": "NAIROBI, Kenya – Kenyan police have arrested Justin Heath, the chief executive officer of Ol Pejeta Conservancy, following the discovery of two elephant tusks, a dried lion skin, seven firearms and hundreds of rounds of ammunition during a search at…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "58bc6ba0d987150efffb",
+      "title": "From whale deaths to national security, misinformation buffets offshore wind development",
+      "url": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/",
+      "date": "2026-12-01T16:19:20Z",
+      "summary": "Recent efforts to ramp up offshore wind as a clean energy source have faced growing opposition, driven largely by the spread of misinformation, analysts say. In a 2026 report, WindEurope, an industry body, stated that wind energy misinformation and…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b4288548d823130967cd",
+      "title": "Bauwirtschaft kritisiert langwierige Prüfverfahren im Artenschutz - bau.bi",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcUFjOWxoZlN4TFhjQ0JmdEdZMDRQWEtDWXBmUGcwRDRZQXFFMFBCMUVIeVlWbDNWdXJ1Rmt0NFctMVM4T0kwMGhkc2x3ZkxkdXV5ZV90a1RNek9rZjlNSHNlX1pjQ3IwNDZtTUlaaU5ETVBNOF9McHktdklGZllaZE1RZjFLYmJjd1hMcEtPdTZ1WTlmQXp6UkhfejB3aXFDNkpxb1YzQ29HSklnMDNVOHJFeTVSbkhnbDZubjhCQTNSNWJjSWN1TnhB?oc=5",
+      "date": "2026-12-01T14:25:21Z",
+      "summary": "Bauwirtschaft kritisiert langwierige Prüfverfahren im Artenschutz bau.bi",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "6ac26191172d69c12e57",
+      "title": "Nepal seeks better lives for captive elephants and tigers through new partnerships",
+      "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/",
+      "date": "2026-12-01T13:46:37Z",
+      "summary": "KATHMANDU — In southern Nepal’s key tiger habitats, conservation officials rely on working elephants for a range of functions, including capturing tigers that have repeatedly come into conflict with neighboring human communities. For both elephants…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6ca56d73468882789671",
+      "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+      "date": "2026-12-01T13:01:01Z",
+      "summary": "Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher The climate crisis has made the current El Niño six times more likely to have occurred and…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "3ac0a0b674bb3243ea11",
+      "title": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen - Presseportal",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoZ3VNTzlrOUR3TXZ1Tkl6cTVjTTNEY2Eyc1FJclhRb3hROFFveFEyeEhtUW44czREZkcyb2ZZOUVxelp1RnFPclRLb0RKcU5KNnVSbWQzMA?oc=5",
+      "date": "2026-12-01T13:00:12Z",
+      "summary": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen Presseportal",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "fb3da47e85a80f2924ae",
+      "title": "New grant backs local management of six key Southern African conservation areas",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
+      "date": "2026-12-01T10:21:57Z",
+      "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to strengthen local management of six critical protected areas in the region. The funding from the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "59e7a8a5fcba5a495865",
+      "title": "Antarctica Day 2026: Celebrating a wild place with many conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/antarctica-day-2026-celebrating-a-wild-place-with-many-conservation-challenges/",
+      "date": "2026-12-01T09:58:46Z",
+      "summary": "Antarctica Day on Dec. 1 is a celebration of the 1959 Antarctic Treaty which seeks to protect Antarctica as a natural reserve managed by the nations of the world. Today, Antarctica’s polar ecosystems face several threats, from the changing climate…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "60e4dd926e184ebd6403",
+      "title": "Panda-Gehege für 18 Millionen Euro: Spatenstich trotz Millionenverlusten in Hellabrunn - Pro Wildlife",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTE45b2FXdmpEckp3d1JTNWNRTzU2UW12NndzcXo2bjRwWnBocFFNYjMxQnUtMVk4R3pLa1pmRnRfRno1eUtMcEtLWTVrMEgyWFFYY0FzdHZpNnoyQ0JmNzlEbnJfYzl6Si1HNXZPZk5qVmJIYks2R2x0bW51cW1DZUE0RzQ1Yzc2OVJXdHNEcktfbXByZmkwMjFqb2JueXlJSG9SSzR1akVsNUZQWVdMc2FLS0FPcnhubzJaYnpJX0c0bTIwT24yb2VFYXpiYUpEemxSV21XVE4?oc=5",
+      "date": "2026-12-01T09:03:47Z",
+      "summary": "Panda-Gehege für 18 Millionen Euro: Spatenstich trotz Millionenverlusten in Hellabrunn Pro Wildlife",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "a376e05f01814426c87b",
+      "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
+      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+      "date": "2026-12-01T08:41:24Z",
+      "summary": "A women-led conservation team successfully reintroduced more than a dozen Darwin’s rheas, Chile’s iconic flightless birds, into the country’s Patagonia National Park this year. This marked the latest milestone in South America’s largest rewilding…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "7ef120673e41991e1e53",
+      "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+      "date": "2026-12-01T08:00:17Z",
+      "summary": "Once again, developing countries were being asked to take climate action without the means to do so. The UK, uniquely, could break that deadlock The failure of the UN climate summit should prompt soul-searching in the Labour party. After two weeks…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "55eef95ace375f1e3c85",
+      "title": "We met a Vodun priestess while reporting in Benin",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+      "date": "2026-12-01T07:23:29Z",
+      "summary": "In Benin, environmental activists are turning to West Africa’s Vodun religion to help protect the region’s fragile mangrove forests. Practitioners in the coastal town of Dado are using a deity known as Zangbéto to help protect the forests from being…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "eb19da02dbfe354779b2",
+      "title": "The habitat haven that risks becoming a wildlife island",
+      "url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T06:09:59Z",
+      "summary": "A new report finds the New Forest national park is the most biodiverse place in the UK.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "b41582a1f23c738e303d",
+      "title": "Lost Place dient Artenschutz : Im Stolzenfelser Naturbad haben Frösche das Sagen - Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVZPeXRQMno0V3BvdlBNczdMTlRBN3RhZGZSdXRYbTBuTk1penhyZEg0YW14b3NjQVpmSlViMU4tRWRzaGdxQXFnLS00bnB1c3FZYzlOSTExUnNablUzTWtyeXIxUWRHSFNvQXBuVHd1V1BmWV92QmxLMkw1RTJYNHo5TDBFei00aV9lT19Jc1BCUVV1Ry13Yy1mSTc1dXZPNXgzWHBZTmdaRW8xWDliRzRiYW5IZ01UU2RkcQ?oc=5",
+      "date": "2026-12-01T06:00:00Z",
+      "summary": "Lost Place dient Artenschutz : Im Stolzenfelser Naturbad haben Frösche das Sagen Rhein-Zeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "3f23279a601bd925d359",
       "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
       "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
       "date": "2026-12-01T03:47:18Z",
-      "summary": "In Australia, nearly a thousand Indigenous rangers are helping restore millions of acres of the continent’s desert through “cultural burning”. This is the world’s largest Indigenous-led conservation initiative, says Samantha Murray, chief executive…",
+      "summary": "In Australia, nearly a thousand Indigenous rangers are helping restore millions of acres of desert through “cultural burning” — the world’s largest Indigenous-led conservation initiative, says Samantha Murray, chief executive officer of the…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
     },
@@ -1656,15 +1836,6 @@
       "kind": "media"
     },
     {
-      "id": "ea6eebaea84175ebd976",
-      "title": "What to know about the US permitting bill, from datacenters to Trump’s arch",
-      "url": "https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed",
-      "date": "2026-11-20T18:26:08Z",
-      "summary": "Environmental groups are aghast, but supporters say bill might be only chance to speed up clean energy projects The US Senate has passed a bill to fast-track energy and datacenter projects by removing environmental and legal guardrails. The…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
       "id": "5ff66ea091226c9cb8a6",
       "title": "Where family foundations can help marine conservation",
       "url": "https://news.mongabay.com/2026/11/where-family-foundations-can-help-marine-conservation/",
@@ -3254,6 +3425,15 @@
       "kind": "media"
     },
     {
+      "id": "2f572ded8a01bf876d41",
+      "title": "Artenschutz: Schlangen in Shampoo-Flaschen - Tier-Schmuggler gefasst - DIE ZEIT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnBmRG02Vl9QLVVWRUd5SUNMM0tpcHNuOHVPZlZLaUJkN2VlMkU0RzNPWnVoS0tiNFRCazZMM2JXS25pNkx1QnlxRld6cjdtZ1dKNHRxUWtUWldsNjQ5ZXN1bUF3Z3NPNXpJRnI1U1k5WWJHYlc5U3o5ZGowdWVleHhXSEdjaXZyWHZ4bDlPTXlCYjg?oc=5",
+      "date": "2026-10-15T07:00:00Z",
+      "summary": "Artenschutz: Schlangen in Shampoo-Flaschen - Tier-Schmuggler gefasst DIE ZEIT",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "05fd40c64be2a7697eeb",
       "title": "Beschleunigungspakt: Bundeskabinett beschließt Artenschutz-Vereinfachung für den Schienenausbau",
       "url": "https://www.bundesumweltministerium.de/pressemitteilung/beschleunigungspakt-bundeskabinett-beschliesst-artenschutz-vereinfachung-fuer-den-schienenausbau",
@@ -3404,6 +3584,24 @@
       "kind": "media"
     },
     {
+      "id": "f274de75b7dffc9ec275",
+      "title": "Von Tigern bis Schildkröten: Artenschutz-Erfolge geben Hoffnung für die Tierwelt - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNko1TGM2MjJpbllPS3dJZ3o5WktsbVRZRUpiUTYwTWxObnpwcUJPNV9sR2tKYjRZOGFDX0hXSE9jNHUzX2dlR1poX0JERXlEeWRKNFEtWTVEWjZMNUpzOEU2V1B4V3BPSEotZmJuUWYxUVlEcEEtSFhWS2x2SnF2X2x6RzhpNlE3ejgtUGEyZWZ1bVdDTy0wcEIxVU5vRnhVVEQ1QTQwT1hjVndFd3RfM3lKSGc?oc=5",
+      "date": "2026-10-08T07:00:00Z",
+      "summary": "Von Tigern bis Schildkröten: Artenschutz-Erfolge geben Hoffnung für die Tierwelt Euronews.com",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "4844d3df107daaa2d09f",
+      "title": "Artenschutz: Wildtierbestände nehmen laut WWF weiter dramatisch ab - RND.de",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTm5nU2hEUEMyZ0NXaFVEMFpMRUJfRUtzS2RRM1NhdGVLb2RSOHJ5NUR3QURuXzI0OG90bHBuWV9QUy1aeFZ0WnVWRmNSMzlPZTh3Zm1tVERfdE9aZzVYSlB6ZVZDZjlDTUNOdGVyazlVTEtZdk91VGNFZldTWjAyTksybF9EZDdVdzZucHN5d3lyN3U4QWEyY0s4N3ZVT2lqbUxOSE0xZVFuQVBWTDhzcHFpckFwcmI1U0ZZcGxXNWFfQQ?oc=5",
+      "date": "2026-10-08T07:00:00Z",
+      "summary": "Artenschutz: Wildtierbestände nehmen laut WWF weiter dramatisch ab RND.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "381856517a18a7a537be",
       "title": "12 animals that help people and the planet - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QUFlUd0VoWGNpdkh4NmxiMkRXWUZ4eVFpQmk0dlVtRm9pVW1sRi1ZYXJnc0hXdUh3cUk3SVU5aUlhd2l1QWZiRkdOd2JBem9BWm9iY2RjNWtyc0E4bnh2WFRhUzFyY25OaHdR?oc=5",
@@ -3428,6 +3626,15 @@
       "date": "2026-10-02T00:01:58Z",
       "summary": "Keep an eye out for the illegal wildlife trade Legal 500",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "9d5e5691083c28c1b7c2",
+      "title": "Welttierschutztag: Das Futterhaus spendet 50.000 Euro für Tier-, Natur- und Artenschutz - Presseportal",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtZVI5Y1FSeWRqa0dwVTd4SkdMTGRmTmdfN3c1MGxRV0RYUjBOVjFKNXpySThueldFMWk3cEFKc2dMMGU2Y0ppcnZnTm1BdTdGbXR1V0UyRTM?oc=5",
+      "date": "2026-10-01T07:00:00Z",
+      "summary": "Welttierschutztag: Das Futterhaus spendet 50.000 Euro für Tier-, Natur- und Artenschutz Presseportal",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3864,19 +4071,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 8,
+      "count": 6,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 17,
+      "count": 15,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 23,
       "ok": true
     },
     {
@@ -3888,19 +4095,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 5,
+      "count": 4,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 31,
+      "count": 3,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 46,
+      "count": 56,
       "ok": true
     },
     {
@@ -3963,7 +4170,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-01",
-    "id": "20069f096ece4b12a143"
+    "date": "2026-12-02",
+    "id": "4bd3a391f91c694dd114"
   }
 }

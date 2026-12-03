@@ -1,8 +1,84 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T18:11:30.541889Z",
-  "last_successful_at": "2026-12-02T18:11:30.541889Z",
+  "checked_at": "2026-12-03T19:31:33.964483Z",
+  "last_successful_at": "2026-12-03T19:31:33.964483Z",
   "articles": [
+    {
+      "id": "38bf19d962b102e1c3fb",
+      "title": "DOUBLE your impact for animals this Christmas: 2X match starts now >> - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZS1dWNTdXcHFOa2Ryb1RwYXRzWkxtR1RBdFMzU0NwYW82ano0MjRsNFhaU29ZRW1hdE1VN256NUlPc2RRSUEwLS1BdWY?oc=5",
+      "date": "2026-12-03T12:22:28Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-uk.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "319047e7d771667ca120",
+      "title": "How El Niño could affect Africa's wildlife - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PRDdKbHBTLTRha2FTd3QzTmtoUDNPTmVaYV9ndml6UEVWNkdWbmNBUExSVGFNSWo1VmV2NmpudTJ3LTlLMExaSzhCNmFvNmd0eGhqMTNBM1dyYTdkdHJTV0JNalpDQQ?oc=5",
+      "date": "2026-12-03T08:01:50Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "02125676d83f57fc3362",
+      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
+      "date": "2026-12-03T05:14:47Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-uk.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "5b76cf8ef1fb1f4cfd94",
+      "title": "Double your impact for animals in crisis: 2X match live now - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yWXYwbG5hQzlsNWN4MS1oaFJZUnYxdVpyY05PbzBBWkFJNHg1c3l1QU81MTBjVTRuek1IWlowUC04QndGYnJ4amdJaUo?oc=5",
+      "date": "2026-12-02T15:36:05Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-ca.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "4e198d1cf757c657abba",
       "title": "What is Giving Tuesday? | IFAW - International Fund for Animal Welfare | IFAW",
@@ -46,6 +122,25 @@
       "title": "Top animal rescue stories and victories of 2026 - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5aHRUMnh3SzRTQmNnaEF3TE1rM3hESnQwdlNCTlZoU2xiQkRweWFhN3FCVVdMSk9veXB6WU1Sam11UzNOWTIzNU1HNlBIc2VBY0J5UUpsVWlHaWNIZng3OUNRRS1yOTdUSF9jSGRQdko5VTNPX3V3Vw?oc=5",
       "date": "2026-12-01T17:09:14Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "0ab68d27a1ce47c1d004",
+      "title": "Tierisch gute Erfolge 2026 - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QbmxsZllEM21wSk9aMzhuXzZyLXhOUkNvRFBkcFo1NnVOSkhSOE5MbGV6a2o3QVFSeFU3OGltbG0wVHBPZmFaUmRSQXp5cVhwa2hhR2pSNlo3Yk1tMTZ2SkhLSkpnQjF3VkE?oc=5",
+      "date": "2026-12-01T08:00:00Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -133,25 +228,6 @@
       "market": "International · IFAW",
       "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "02125676d83f57fc3362",
-      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
-      "date": "2026-11-28T14:18:33Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://give-uk.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
     },
@@ -726,7 +802,7 @@
       "id": "086c647585591a3e06fe",
       "title": "Proposed Endangered Species Act changes threaten wildlife - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2x5bllJVUM5WGdpUXhma3luVEJZd0pZeThRZEUwb0QtejFZTHBUVHlPbmROSTFINE1SbXRrZkxaQUR0dFFqVGNhMTA1bUtyc01IMVBFUlViZDY5ZmhFcGtIVWgxTWV2d1hCY2drQS1pS3RVdTRTbWk0aC14a0VhekI3Yw?oc=5",
-      "date": "2026-11-06T08:00:00Z",
+      "date": "2026-11-06T21:10:26Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -736,6 +812,7 @@
       ],
       "origin": "IFAW-eigene Meldung",
       "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
@@ -919,7 +996,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -939,7 +1016,7 @@
     {
       "name": "IFAW · internationales Team in deutschen Medien",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ],
   "failures": [],

@@ -1,7 +1,205 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:11:03.807648Z",
+  "generated_at": "2026-12-03T19:31:05.891563Z",
   "articles": [
+    {
+      "id": "e319934c20ef9ac59385",
+      "title": "How is El Niño impacting global weather?",
+      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T18:02:08Z",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "5d9d49dd6b8b9658b7c6",
+      "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists",
+      "date": "2026-12-03T17:00:20Z",
+      "summary": "Grapevines have very long roots, so understanding the rock underneath and its capacity to hold water is invaluable during our climate crisis Tell us: do you have a special new year food tradition? Download Feast, with more than 8,000 global recipes…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "1f6f6bf44ab30b5e5670",
+      "title": "Snow leopards remain vulnerable to extinction, experts say",
+      "url": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/",
+      "date": "2026-12-03T16:18:12Z",
+      "summary": "Snow leopards remain vulnerable to extinction, according to an updated assessment from the IUCN Red List of Threatened Species released on Thursday. It’s the first time in a decade that the status of this charismatic big cat, which lives in the High…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4e6a4f76a208cbe31c28",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T13:56:25Z",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "18280e2d9d77beed9b01",
+      "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+      "date": "2026-12-03T13:01:50Z",
+      "summary": "Months out from state poll, NSW government pledges to follow Victoria and Western Australia in ending state hardwood forest harvesting Get our breaking news email, free app or daily news podcast Native forest logging will cease in New South Wales by…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "573a24243c1719cc1567",
+      "title": "The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
+      "date": "2026-12-03T12:30:50Z",
+      "summary": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "c2c51b59fe6a11ab3162",
+      "title": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
+      "date": "2026-12-03T12:00:50Z",
+      "summary": "The decision has reportedly been delayed until next year, but to drill for 500m extra barrels of oil would betray everything our PM has apparently stood for until now Prime ministers face many agonising choices over the course of their leadership. I…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "9344746a96069ddbf87d",
+      "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+      "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/",
+      "date": "2026-12-03T11:47:29Z",
+      "summary": "RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale. She snaps some shots before the tail slips back below the waves. Then the crew resume…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "9dfdad35a3e28e793e49",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T11:26:27Z",
+      "summary": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "b9aa78646567fd1e265e",
+      "title": "Focus on fossil fuels a ‘diversionary tactic’ at COP 31, Climate Action Network’s Janet Milongo",
+      "url": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/",
+      "date": "2026-12-03T10:30:40Z",
+      "summary": "Janet Milongo, a senior manager for Energy Transition at Climate Action Network International, a coalition of civil society organizations, spoke to Mongabay from Antalya, Turkey where she attended the latest round of climate negotiations, referred…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "249758530dde473feeed",
+      "title": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus - Baulinks",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncmlQR1pYT0NVMkVBTWUtOHV3RXUzT0w3MVUzOXdaaDljb3VPTG5JUzFYLWJCVnowaFU3QXlUXzlIazFHc1hHbFFJNXRUeDJydDd6bm9Bb05ISTdJ?oc=5",
+      "date": "2026-12-03T10:00:00Z",
+      "summary": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus Baulinks",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "ae1f12039ec08a708732",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T09:49:12Z",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "b6cc5b4656f7855508e7",
+      "title": "Mehr Tempo beim Planen und Bauen: Verbände fordern, Verfahren für Artenschutz praxistauglicher zu gestalten - verbaende.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU1UyX1BESlBnYkgyd0VfNzBDRXFiRE9HbDQzVm5zek9RNGRES1lmdElIRTFvZ2FpVnNERVBfMmdOOVhxNmRlbWE3djJqY05ZX3VMN1hjUUd4a09uTl9sRm5FMDRCYk5QQnFTcFV3WjhtMEwzNlBiWG41SzVBcEhCTVVjZmVjTThJV25UNi1qMlFCR3U3VFp6YnlPQktjZGhDQWI0enVoTDRVem9iblZQOUpVNE1FSlh2QU83ZGxYeEVjeW50VFJzTkhMRG9iZVE?oc=5",
+      "date": "2026-12-03T09:37:39Z",
+      "summary": "Mehr Tempo beim Planen und Bauen: Verbände fordern, Verfahren für Artenschutz praxistauglicher zu gestalten verbaende.com",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "c9d1e660d5b6b110a4a5",
+      "title": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections",
+      "date": "2026-12-03T06:00:43Z",
+      "summary": "Research by Animal Law Foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislation More than 90% of British farms were not inspected by authorities last year, according to a new report that warns that the current…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "76edfab8b20a0f3bf415",
+      "title": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ZUtYWF9hVzNBZjNtaGdYeVhFWHhOMVljTU5aZ2h2TkJ3VFdnaEZQbU01bUVJa013WXA0RmNRdnVQWktVZnJFS1NGZF9GNEFfVEJNS3lYUVZoSWZaX1NRelpZUzVhd1pNSHBOZW9B?oc=5",
+      "date": "2026-12-03T05:46:11Z",
+      "summary": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie tagesschau.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "3e14c5549851d8b5e4df",
+      "title": "26 rare turtles, representing 10% of species’ population, seized at Dutch airport",
+      "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
+      "date": "2026-12-03T04:19:06Z",
+      "summary": "On Nov. 27, Dutch authorities announced they seized 26 critically endangered Vallarta mud turtles from a passenger’s luggage at Schiphol Airport on Nov. 21, 2026. Fewer than 300 individuals of this species are thought to remain in the wild, so the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "dec61ffa5dea413edc81",
+      "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+      "date": "2026-12-03T01:31:42Z",
+      "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "fb1afce987792044b467",
+      "title": "Antarctic krill fishery receives sustainability certification despite concerns",
+      "url": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/",
+      "date": "2026-12-02T23:34:29Z",
+      "summary": "The independent conformity assessment body, LRQA, recently reported that the Antarctic krill fishery meets the sustainability standards established by the Marine Stewardship Council. However, conservation groups that say the decision overlooks…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "1d7a615e669fbfeeb81a",
+      "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+      "url": "https://news.mongabay.com/short-article/2026/12/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+      "date": "2026-12-02T22:06:39Z",
+      "summary": "WASHINGTON (AP) — Earth’s average temperature in November has surged to unprecedented record-breaking levels that scientists call horrifying and crazy. It reached a level that climate computer models didn’t think would happen for another eight…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ba09f7bd29f1b1848c37",
+      "title": "El Niño threatens the Galápagos with flooding and coral die-off",
+      "url": "https://news.mongabay.com/short-article/2026/12/el-nino-threatens-the-galapagos-with-flooding-and-coral-die-off/",
+      "date": "2026-12-02T21:48:14Z",
+      "summary": "This year’s El Niño climate phenomenon has brought damages to the Galápagos archipelago, in Ecuador. Heavy rains on Nov. 21 caused new flooding and sinkholes on Santa Cruz Island, affecting homes, roads and public and private buildings. By late…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "c4352d44720a168de330",
+      "title": "To reduce illegal fishing, get small scale fishers on board (commentary)",
+      "url": "https://news.mongabay.com/2026/12/to-reduce-illegal-fishing-get-small-scale-fishers-on-board-commentary/",
+      "date": "2026-12-02T21:14:42Z",
+      "summary": "The world’s oceans are in trouble, and that’s bad news not just for marine life, but for the billions of people who depend on it. Overfishing is impacting one-third of fisheries that researchers have assessed, and illegal fishing is one of the major…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "0ae5b83965f476b881c7",
+      "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
+      "date": "2026-12-02T18:31:03Z",
+      "summary": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers The US Environmental Protection Agency (EPA) is planning to hold its long-promised paraquat “roundtable” this week, in a move the agency says…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "ae8a685db9c38d9cfc62",
       "title": "Artenschutz: AmeraLabs fertigt Käfermodelle für litauischen Zoo mittels 3D-Druck - 3Druck.com",
@@ -72,6 +270,15 @@
       "date": "2026-12-02T11:54:16Z",
       "summary": "The sea is at the heart of life for the Bajau people, who have developed remarkable freediving skills to make a living from the ocean. However a recent shift toward using air compressors to dive for longer and catch more fish has had serious…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "29045f6c13458397cbe9",
+      "title": "New plastics treaty document ‘reads like a wishlist for US and Saudis’, say critics",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/new-plastics-treaty-document-reads-like-a-wishlist-for-us-and-saudis-say-critics",
+      "date": "2026-12-02T11:26:53Z",
+      "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’ A treaty document released ahead of next year’s global talks on ending plastic pollution has been described as a “disgrace” and…",
+      "source": "The Guardian – Environment",
       "kind": "media"
     },
     {
@@ -163,6 +370,32 @@
       "summary": "The Council and the European Parliament reached a provisional agreement on revised rules to make cross-border grids fit for the future, ensuring energy security and achieving climate neutrality.",
       "source": "EU-Rat – Pressemitteilungen",
       "kind": "policy"
+    },
+    {
+      "id": "c808f9dceb22d22a1585",
+      "title": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance.",
+      "date": "2026-12-02T00:00:00Z",
+      "url": "https://doi.org/10.1126/sciadv.aej1024",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (Panthera tigris), we integrate multisource spatial data across the International Union for Conservation of Nature-defined tiger range to evaluate three ecosystem services-carbon sequestration, habitat quality, and water retention-and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support high",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
+      "id": "c37b44e03ffd4d9d1779",
+      "title": "Draft genome assembly of <i>Enterococcus faecalis</i> strain JA-26 from vulture in wildlife sanctuary of Bangladesh.",
+      "date": "2026-12-02T00:00:00Z",
+      "url": "https://doi.org/10.1128/mra.01258-26",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Enterococcus faecalis strain JA-26 isolate CVASU_DPP, recovered from a vulture, was characterized using whole-genome sequencing. The 2.7-Mb assembly comprised 104 contigs, with 99.61% completeness, 0.83% contamination, and an estimated coverage of 223.3×. Average nucleotide identity analysis confirmed its classification as E. faecalis , showing 99.05% identity to the reference genome.",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "7ce794486cbfbe269d06",
@@ -403,7 +636,24 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Expanding protected areas to meet the \"30 by 30\" target requires balancing biodiversity representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales. Here, a minimum-shortfall framework integrates comprehensive multi-taxa distribution data with manageable carbon and water yield across China. Retaining existing protected areas, a 30% total land-area budget meets representation targets for 67.47% of species, retaining 54.51% of manageable carbon and 40.78% of water yield. Additional conservation priorities ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Expanding protected areas to meet the \"30 by 30\" target requires balancing biodiversity representation with Nature's Contributions to People, yet the consequences of integrating diverse taxa and conservation objectives remain insufficiently resolved at national scales. Here, a minimum-shortfall framework integrates comprehensive multi-taxa distribution data with manageable carbon and water yield across China. Retaining existing protected areas, a 30% total land-area budget meets representation targets for 67.47% of species, retaining 54.51% of manageable carbon and 40.78% of water yield. Additional conservation priorities concentrate in the Hengduan Mountains, the Hainan Mountains, and Guangdong-Guangxi Hills. Spatial trade-off analysis reveals that integrating carbon and water goals shifts these priorities toward northeastern forests and humid southern regions, respectively. At this budget, reducing carbon priority increases widespread-species target attainment and water-yield retention, whereas reducing water priority decreases both. Under biodiversity-only prioritization, reducing plant priority also lowers insect attainment, whereas reducing vertebrate or insect priority increases attainment in the other groups. Cost-layer sensitivity analysis demonstrates that compared to area-based costs, incorporating human footprint costs retains more carbon but yields lower widespread-species target attainment. These findings identify critical trade-offs among biodiversity conservation, carbon retention, and water yield, guiding China's protected-area expansion toward the \"30 by 30\" goal.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "738792729137c2b86ac6",
+      "title": "Describing the Extent of Wildlife Hunting Activity in Three Neglected Areas of Lao PDR.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1002/ece3.74836",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "In many rural areas of Lao PDR, wildlife continues to be a crucial source of food and income. Specifically, various species of wildlife or individual animals are frequently traded and can be found for sale along roadsides or in local markets. However, the local community's understanding of threats posed by biodiversity loss remains insufficient. In this study, we aimed to address this issue by surveying illegal hunting of wild animals in three provinces of Lao PDR, focusing on areas where the local population heavily relies on natural resources for their livelihoods. These natural resources are a vital source of income to ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "In many rural areas of Lao PDR, wildlife continues to be a crucial source of food and income. Specifically, various species of wildlife or individual animals are frequently traded and can be found for sale along roadsides or in local markets. However, the local community's understanding of threats posed by biodiversity loss remains insufficient. In this study, we aimed to address this issue by surveying illegal hunting of wild animals in three provinces of Lao PDR, focusing on areas where the local population heavily relies on natural resources for their livelihoods. These natural resources are a vital source of income to meet daily household expenditures, potentially shifting hunting from subsistence to commercial purposes. We interviewed 40 hunters and documented wildlife species that were sold at roadside. Each species was categorized according to its conservation status based on the IUCN Red List. We documented 3295 hunted individuals, comprising 2146 birds (36 species), 1081 mammals (15 species), and 68 reptiles (6 species); 12 species accounted for slightly more than two thirds of the individuals. These preliminary findings suggest the potential threat posed by hunting and trade to the conservation of these species. While most species identified in this study currently face low conservation concerns, they could become vulnerable or designated as at-risk species if hunting intensifies with an increasing number of hunters in the future.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "2414eb0dba81fb89a632",
@@ -3540,9 +3790,9 @@
       "kind": "policy"
     },
     {
-      "id": "0261ddc7cb7e97b05b95",
+      "id": "16faa485640f022691eb",
       "title": "Birdwatching boomt: Social Media trifft Artenschutz - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUt6SU8zZ2NGTmZUWDNpbEhZY2NyLVg0NEZIZUc3RERuSU5UNGduSUlDcVJqUTVJYWVXMHVhdkVHaU9PVzNGWWx6RFE4MzVNVmVBNVJvT0JjYVB6ckcxRy0tVVQyVHZncnZVbXNLU3djTmVXalN2UUhBMzhRcXNuNTIxVVllZ0MzT09PcXNqWlI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeW1pSjJpa2lIYVdDaTZWekpjM3ZwOXNhZDZBWVk5Wk5EM0JFVllmMUVGRnFxNldxZzVxamMtVEtQcTltRm9FXzgyQ296RHkyTHVpNzdHWjY5RndpbmVrd3FESTJjSzZsVlRMZVF0akVLZnhDQTdNbWlpSERYNkZqaVFtU3NfV3hiTWh3WnJIRllqdw?oc=5",
       "date": "2026-10-19T07:00:00Z",
       "summary": "Birdwatching boomt: Social Media trifft Artenschutz DW.com",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
@@ -3957,6 +4207,15 @@
       "kind": "media"
     },
     {
+      "id": "51d648f2ef38739d125f",
+      "title": "Artenschutz durch Freilandforschung - Tierpark Nordhorn",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MbVhQVHhzc3M1TDVQdXQxWWV4ejgyQTR0NzJCRElmZFllVWpTRHc1UjJZLXRsTTlGU0M4ZW5SVnkyMFlydWVGVWppNXctQXJGQUM3Vks1UlNwdnpTSWRmTERDb190NEowaHFhM2haMml5bE54dWR5Xw?oc=5",
+      "date": "2026-09-18T07:00:00Z",
+      "summary": "Artenschutz durch Freilandforschung Tierpark Nordhorn",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "626823e33a6d22d55814",
       "title": "USA wollen Artenschutz lockern - STERN.de",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GMWxfTmVTcTFpbUN0LTZZMlBFeGtXQU5hdnQwT3ZVVF9DRmhWWHhzLUdwQVFKaTAzMzdvcmhrMHFGLTNXZVpCRGNIbmQxd1Ztenh4dV9tMl8wTEtiWXF2dVFySXBNZ29XajM5Y3ZrWHdMNTJkR2dGS1VB?oc=5",
@@ -4273,19 +4532,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 5,
+      "count": 10,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 17,
+      "count": 16,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 27,
+      "count": 21,
       "ok": true
     },
     {
@@ -4297,19 +4556,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 9,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 14,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 44,
+      "count": 45,
       "ok": true
     },
     {
@@ -4345,8 +4604,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -4361,22 +4620,26 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-02",
-    "id": "4bd3a391f91c694dd114"
+    "date": "2026-12-03",
+    "id": "20069f096ece4b12a143"
   }
 }

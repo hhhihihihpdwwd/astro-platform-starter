@@ -1,7 +1,178 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T19:31:05.891563Z",
+  "generated_at": "2026-12-04T09:59:15.495480Z",
   "articles": [
+    {
+      "id": "a3af19a67aed2e21422c",
+      "title": "National Trust buys block of land on Jurassic Coast",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T09:58:48Z",
+      "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "cbefff0ed52753aeab80",
+      "title": "Week in wildlife: a waving seal, nesting owls and beautiful sharks",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/04/week-in-wildlife-a-waving-seal-nesting-owls-and-beautiful-sharks",
+      "date": "2026-12-04T08:00:39Z",
+      "summary": "This week’s best wildlife photographs from around the world Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "6bd9cdc09c77e00fb874",
+      "title": "Beyond the poacher: Kenya targets financiers behind wildlife trafficking networks - People Daily",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVFvREVnTGoyNXNXdVphcG9zeVc3cVRSQzY3SW1kWGhfdjZUaXV2TS1tSVhJREJHUUJVejQ1TElHRy0zelpPTTk2OVY2MnNQR2JBQ0VoekZBQjE5QmxlQ18zbnNkWTFvUmY4VDFweGQ0anRDWE1MYW1nbndweDZwZlI3NzZlRkd0b29sMExkX1dSYTh0S1RpYlFERnpscGVvRVhSOEdiUGRIYU8xOWttU29XRQ?oc=5",
+      "date": "2026-12-04T07:04:47Z",
+      "summary": "Beyond the poacher: Kenya targets financiers behind wildlife trafficking networks People Daily",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "f3a50891b16171db69b5",
+      "title": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking - Traffic.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWZNRlVZeHlQZnBkVXpzYmZPQm9IUTJid00zSzRtbWVwOE1jN2NlbTNpRXh3ZDRvZUJnUkZPUE14QnM3YzZzd1lhWHdleUs1VHd6QXoydjk2ZF9uSlNIeGphekI3QWlvbVJEZGxkNFdGenFhNDFLRWMwN2pBVlRPOEtMYko2VXpRNjNFNlZpSFdiVEx6M1o3NnJCX2NQWFdnUHh3VFVHaVc?oc=5",
+      "date": "2026-12-04T07:03:04Z",
+      "summary": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking Traffic.org",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "b19213d13ec9334d2b81",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "date": "2026-12-04T07:00:39Z",
+      "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "3732d0e9dc08c5eaf849",
+      "title": "Amid rapid decline, West Africa’s vultures deserve protection",
+      "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/",
+      "date": "2026-12-04T06:41:46Z",
+      "summary": "“Back then, they were regular visitors in the sky,” Williams, now a researcher and endangered species conservation coordinator with Nigerian NGO Biota Conservation Hub Foundation (BiotaCHF), tells Mongabay in an interview. “Nowadays most children…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "91b24b61846f6dddc3ca",
+      "title": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo - Perth Zoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUgzc09lZDRoOFBXbFZZbXRaTk5XQUlKc082MW9abzlYaHg1YXBweUFFZG1WT3VWNndZZWRaVy0zdFNNaWZ4c3ZnbkVGUlVHRFdfeUdtdGowTC0tRGhQdWp4NTB2WVJ1UHY5RWVzcWN1ZlJZbE1ycmd1SVRzbmJZYWhHc1JvcmMxV0xQZVhKWU9sQVdKZ3MtS0xxdTkyOXhfTzZ3MWJJcW05Wl8zQk9RVUt3?oc=5",
+      "date": "2026-12-04T05:29:06Z",
+      "summary": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo Perth Zoo",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "9c07cd104d363adff099",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "date": "2026-12-04T05:24:32Z",
+      "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0eb33c50e30b7f1efff3",
+      "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
+      "url": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
+      "date": "2026-12-04T05:04:24Z",
+      "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia, and the efforts to surmount…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "36d536dc2742eb8eee70",
+      "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+      "date": "2026-12-04T05:00:36Z",
+      "summary": "Decade-long plan to tax maritime emissions faces collapse at talks in London as countries perform climate U-turn under US pressure Turkey is one of the countries threatening to thwart plans for reducing greenhouse gas emissions from shipping, the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a96db8141797bc95dd55",
+      "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
+      "date": "2026-12-04T04:21:26Z",
+      "summary": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact opposite On Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0f67a491752c7304c214",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T01:41:18Z",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "1c3405341fee6c29235b",
+      "title": "How raising cows taught city kids about their food",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T00:00:08Z",
+      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "c9473c776fc60986cda2",
+      "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+      "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
+      "date": "2026-12-03T22:58:33Z",
+      "summary": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "501462d573ced6b47086",
+      "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
+      "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+      "date": "2026-12-03T22:51:23Z",
+      "summary": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In India’s Western Ghats, communities have guarded sacred groves for…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4beb477b1410b1f2c6c7",
+      "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
+      "url": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/",
+      "date": "2026-12-03T21:04:15Z",
+      "summary": "When Vincent van der Merwe passed away at age 42 in March 2025, I lost a colleague whose vision had changed my professional life. I had joined him because I believed he understood how cheetah numbers could recover, by managing isolated populations…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "a99f6b30c156681f9a9c",
+      "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+      "date": "2026-12-03T20:33:32Z",
+      "summary": "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say Donald Trump has signed into law a sweeping bill that rewrites federal permitting rules, aimed at speeding up the process for building federal…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "fc93b5b62b7f382f3456",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T20:03:29Z",
+      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "d51495633e03bc3cffe0",
+      "title": "Neueröffnung & Artenschutz: Warum Karlsruhes Zoodirektor an der dm-Kasse saß - meinKA",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ESEVEaElYcTBSVTRHQkRlX0l1cXFpU2k4WU9jTV91Tkw2S0RkMk9tN2ZmTEthY3RvR09Vbi1tTUtMLW1xTVRBTTEtSjZMd2gtajJzMHVRQU5TaVk?oc=5",
+      "date": "2026-12-03T19:06:04Z",
+      "summary": "Neueröffnung & Artenschutz: Warum Karlsruhes Zoodirektor an der dm-Kasse saß meinKA",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "e319934c20ef9ac59385",
       "title": "How is El Niño impacting global weather?",
@@ -27,6 +198,15 @@
       "date": "2026-12-03T16:18:12Z",
       "summary": "Snow leopards remain vulnerable to extinction, according to an updated assessment from the IUCN Red List of Threatened Species released on Thursday. It’s the first time in a decade that the status of this charismatic big cat, which lives in the High…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "30c4fb27df143626f444",
+      "title": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe - TVC News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzJWRkRkVVBlUW9ZSVgxR0JSNWhyd09iSFdxZmpqdjdaX0thZXpVNERoQ2hCLTlTV0FFRXFldnFVSGhJUGU4WkhaWFpsdDh3LUZRRDNZaWZGQVhkeVVYY2JPNThVZzNSRzRrTHpqUG9CTzRfOHpyaXJEN2h5QXJfdXVZcTJQT0tHNHNiX0JzYVBiVmJLTHdaM2hR?oc=5",
+      "date": "2026-12-03T14:02:00Z",
+      "summary": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe TVC News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -120,6 +300,15 @@
       "kind": "media"
     },
     {
+      "id": "8c28517c69accd59827e",
+      "title": "How El Niño could affect Africa's wildlife - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wVnVkczBQX2VLYkdIRjlBQUtERkJzdmUyNHJIMGFzRXZMUzFfeW5TUnE3YkNzaVMwZU5YYTBQZ1NjZkFxOW1yV3JUQWJXTWJ1SFJNcDk4dzlTNFdKWENNU3Bic0hLUWw5cDkwU3VzZ3FLejNm?oc=5",
+      "date": "2026-12-03T07:57:39Z",
+      "summary": "How El Niño could affect Africa's wildlife International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "c9d1e660d5b6b110a4a5",
       "title": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
       "url": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections",
@@ -147,8 +336,8 @@
       "kind": "media"
     },
     {
-      "id": "dec61ffa5dea413edc81",
-      "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+      "id": "8d95d4cf9d3f7a3c286c",
+      "title": "‘We were told it was impossible’: world’s largest wildlife crossing opens in Los Angeles",
       "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
       "date": "2026-12-03T01:31:42Z",
       "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of…",
@@ -180,6 +369,15 @@
       "date": "2026-12-02T21:48:14Z",
       "summary": "This year’s El Niño climate phenomenon has brought damages to the Galápagos archipelago, in Ecuador. Heavy rains on Nov. 21 caused new flooding and sinkholes on Santa Cruz Island, affecting homes, roads and public and private buildings. By late…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "03084df714100276c544",
+      "title": "677 Wild Animals Bound For China Seized At Peru’s Lima Airport In Suspected Wildlife Trafficking Operation - World Animal News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcU13eTFSTHRoMTAtbEpEaW5YS2taLTdnOFZtTDN4SkFObkhYQzhLMlo2aEViUTJEYUp4aGNmTkFYdGFjLVBKNFZ0TFhEMkRwRFd2ZHpnM0ZaQ1lwZkVmTWtfTy1ZdjY0LXlJVTJMNi1VMHR5TGY5ZTE5cldYWGN6LTNiLVBneHRYMGJaRDI2dFh5MFVTMUJqa1lNSmJiZVJ4S0ZOSW8xMjZjWHF0dDU3Y1phSW4yZEphMDlic2todjFJRHlkTXlTcmdEQXNKb1RUSm5yNldmLVVlWGZlSlE?oc=5",
+      "date": "2026-12-02T21:19:00Z",
+      "summary": "677 Wild Animals Bound For China Seized At Peru’s Lima Airport In Suspected Wildlife Trafficking Operation World Animal News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -279,6 +477,15 @@
       "date": "2026-12-02T11:26:53Z",
       "summary": "Environmentalists say aid to negotiations text ahead of next year’s global talks excludes ‘vast majority of plastics’ A treaty document released ahead of next year’s global talks on ending plastic pollution has been described as a “disgrace” and…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "ccf950c1bbb5cb5e666c",
+      "title": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen - verbaende.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWJ0T3hpN2xoN3ZmWUJENmh1UGF4VEx0bnc1dzRtQVg4UWdzRHhBZTgwOHJoQmljU2R5cUZkRUo0emJWMFlXdTFBMUNQS0c3TmNyX2QzREUxMTlhcmE3NndKNTItUzN4Tk5WUWhXRGVqdHo4a2NDR1BOM2VxRGNyeVNrd0UtampiejFDREYxdVg1dy1WM3ljbzZvNHk4UEE3ZUNDMDNYUzhIWUt0OHdFNlRZclZSU3FPQmIzODVmQ1VnWGM0Q2l0SVdOei05VE0xYkpSWU8xcHNSLVl3cFUtcFdKOTdYNXVy?oc=5",
+      "date": "2026-12-02T10:41:00Z",
+      "summary": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen verbaende.com",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -382,7 +589,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (Panthera tigris), we integrate multisource spatial data across the International Union for Conservation of Nature-defined tiger range to evaluate three ecosystem services-carbon sequestration, habitat quality, and water retention-and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support high",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (Panthera tigris), we integrate multisource spatial data across the International Union for Conservation of Nature–defined tiger range to evaluate three ecosystem services—carbon sequestration, habitat quality, and water retention—and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support higher ecosystem services than nonrange forests and contain 3.9 to 5.3 times greater proportions of synergy hotspots. Persistent tiger range areas maintain the highest service levels, whereas areas newly identified as a tiger range after 2015 show increased carbon sequestration. An independent analysis of tiger-density sampling sites further links biodiversity-ecosystem service synergies to tiger populations. These synergies are associated with distinct ecological and anthropogenic factors: Carbon-biodiversity synergy is most strongly associated with vegetation greenness, habitat quality-biodiversity synergy with lower human pressure, and water-biodiversity synergy with the forest vertical structure. Across countries, more effective governance aligns with more diverse and less strongly dominated driver structures, whereas weaker governance corresponds to simplified pathways often dominated by single factors such as protected areas. Our results provide empirical evidence that the broader ecological benefits of large-carnivore conservation vary not only with ecological conditions but also with governance contexts and underscore the need to strengthen governance capacity for global socioecological sustainability.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "c37b44e03ffd4d9d1779",
@@ -395,7 +604,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Enterococcus faecalis strain JA-26 isolate CVASU_DPP, recovered from a vulture, was characterized using whole-genome sequencing. The 2.7-Mb assembly comprised 104 contigs, with 99.61% completeness, 0.83% contamination, and an estimated coverage of 223.3×. Average nucleotide identity analysis confirmed its classification as E. faecalis , showing 99.05% identity to the reference genome.",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Enterococcus faecalis strain JA-26 isolate CVASU_DPP, recovered from a vulture, was characterized using whole-genome sequencing. The 2.7-Mb assembly comprised 104 contigs, with 99.61% completeness, 0.83% contamination, and an estimated coverage of 223.3×. Average nucleotide identity analysis confirmed its classification as E. faecalis, showing 99.05% identity to the reference genome.",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "7ce794486cbfbe269d06",
@@ -1463,15 +1674,6 @@
       "kind": "media"
     },
     {
-      "id": "4781272e552f0a1bc7d9",
-      "title": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz - WWF Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFNTSENBRFQyOTNNbzN0eXl2a0RsTjRjTk9aS2VtSVV2SFN1aUtmY3YzX1o1Zk5GRU01NFkwdWhCMzBYOV9Fejg0ejlTQldzYTEtR2poeDlwS0xWYXl6Ym1UbDl0eHZfRDhuMm5QR21VZFpZZnVha29adTlFTWV0ZFJTOWF2bXNHUFBRMzNXSmJtSmc?oc=5",
-      "date": "2026-11-25T15:10:31Z",
-      "summary": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz WWF Deutschland",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "d0e396c218095aa86fb7",
       "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
@@ -1514,6 +1716,15 @@
       "date": "2026-11-25T09:03:10Z",
       "summary": "Smooth-coated otters are increasingly being spotted along Kuala Lumpur’s Klang River, raising hopes that years of clean-up efforts are improving water quality and restoring urban wildlife habitats. However, their growing presence is not without…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4781272e552f0a1bc7d9",
+      "title": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz - WWF Deutschland",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFNTSENBRFQyOTNNbzN0eXl2a0RsTjRjTk9aS2VtSVV2SFN1aUtmY3YzX1o1Zk5GRU01NFkwdWhCMzBYOV9Fejg0ejlTQldzYTEtR2poeDlwS0xWYXl6Ym1UbDl0eHZfRDhuMm5QR21VZFpZZnVha29adTlFTWV0ZFJTOWF2bXNHUFBRMzNXSmJtSmc?oc=5",
+      "date": "2026-11-25T08:00:00Z",
+      "summary": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz WWF Deutschland",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3499,6 +3710,15 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "c59999eaf724c1d57dc2",
+      "title": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte - Nordisch.info",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUZPT2p4UnZxMzh1WVhTc1RKU1huOS1YY1Z0LXFsLU1kYU1ycjRSajZWUkczZnZNeDdRWHRuZDZhMklsSnl0UkNTWVR4VVlNeHdqdXBRRndwSlhYa1dNQjBiNzI3MGd4VWtITWRyWnRyM1hoNWlZTjU0S0I1TFhsZmFsdG9LLVZ5UEpsa1FEdzEzWGdMU0hRdVBIcVY4OVhNTlZQMmgxX2dLMWxaMEJxWnBR?oc=5",
+      "date": "2026-10-31T16:56:11Z",
+      "summary": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte Nordisch.info",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "8e3a0b9ecea0b11a3b90",
       "title": "Abschluss der 17. Weltnaturkonferenz: Ehrliche Bestandsaufnahme – aber noch viele Hausaufgaben für den internationalen Naturschutz",
       "url": "https://www.bundesumweltministerium.de/pressemitteilung/abschluss-der-17-weltnaturkonferenz-ehrliche-bestandsaufnahme-aber-noch-viele-hausaufgaben-fuer-den-internationalen-naturschutz",
@@ -3522,15 +3742,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1B1UmV0aDltbTFsTWk4bW5FcTZ0eGtManhHTm4zQ0JCaFhhUURqY3d2UHZDSnpHU0JpZHZCUjg2SlVjMzFFNmU5dk9XeVhmaVRDZXJmd2hka1RpSzB3M3BodkduVkdpc201cmdVRzc0T1d3N0ZERjBRclJsckVsR2VGNDYtNmVCN3FBZ18wOXJ5VXVVSmNJVFBRTENBdFg5YVVpdnlQZGFPcWV3Y0E?oc=5",
       "date": "2026-10-31T07:00:00Z",
       "summary": "UN-Biodiversitätskonferenz COP17: 200 Staaten einigen sich auf Beschlüsse zum Artenschutz DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "c59999eaf724c1d57dc2",
-      "title": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte - Nordisch.info",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUZPT2p4UnZxMzh1WVhTc1RKU1huOS1YY1Z0LXFsLU1kYU1ycjRSajZWUkczZnZNeDdRWHRuZDZhMklsSnl0UkNTWVR4VVlNeHdqdXBRRndwSlhYa1dNQjBiNzI3MGd4VWtITWRyWnRyM1hoNWlZTjU0S0I1TFhsZmFsdG9LLVZ5UEpsa1FEdzEzWGdMU0hRdVBIcVY4OVhNTlZQMmgxX2dLMWxaMEJxWnBR?oc=5",
-      "date": "2026-10-31T07:00:00Z",
-      "summary": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte Nordisch.info",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -4000,6 +4211,15 @@
       "kind": "media"
     },
     {
+      "id": "7b44affd43a98a5b522d",
+      "title": "Energiequelle setzt auf Artenschutz und regionale Beteiligung:Energiequelle nimmt Windpark Loop/Schönbek in Betrieb - Energiejobs",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWlJSaGtOekJidjJRTkExZllyczB5OHBVVUh4U3pCSmdmb1RmZV8xMGFCaldyWmtOZWVSZElaXzNMSDVQaGVvaDNWNXJ2LXBBdXd4T2s0VmxNZXd3b0hYX1VfT3c3ZnNIeFZIMlphbjBqUVhRVnd3S3cycy1CNi1WaXlnVDRINjNFa2pLNGpublpHWnlwTDBUUGFOV1FHd0ZNTlFfeEZiT1k5T2E1cXU3ZWdYM1lZRjhMaXhFclU5UVpUZXFhbHJIcGVvNXZSR1owZHB6VXNiMHJ5SzBFN2laUWYzOFJFYTJKcVVaY3BjTTlrMjRNMUVTUWxqYw?oc=5",
+      "date": "2026-10-08T14:49:10Z",
+      "summary": "Energiequelle setzt auf Artenschutz und regionale Beteiligung:Energiequelle nimmt Windpark Loop/Schönbek in Betrieb Energiejobs",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "b4c99e61b84800e001e7",
       "title": "Australia’s new eco police flexes muscles with major wildlife trafficking bust - news - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEFpcU9YRHk1TnVMX1ZGT3FMWHQxaDlKV2c5Q3doZjdtVFJ5WnBYWnEtVDJDYmM2QmRFbE5mV0dVclpjWEN2Q19STHpmLTBVb001M01OcURxSGEtNjZfVENqOFV0dWRMM19RMEx3aWlWRlVJdDdwZzlydGxmTGw4d0UtMjVtVDlmb0I1N19aRkJpSmtiRzJnYkFiVThGRWtaYjVmZnphUE1UTjJzbkI2Zi16elVsTnpVc2c?oc=5",
@@ -4234,9 +4454,9 @@
       "kind": "media"
     },
     {
-      "id": "bec8dce7d93e5859fe84",
+      "id": "b7f23ee48e1927c56781",
       "title": "IFAW expands support as wildlife rescue centers remain under pressure in France - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1dGbEZHMmk1WnlGMDF6aGdsZW5MaWlteXVpbUFfcVktc1lIVXU1OE82dmpOYnAydHM1TVJYaHI0YktXeWczSmRQVm1ZU3dyTXFiQTlzZExOY3FCYW56X2ZPRWhnVm5vd0RWd21FRk5TMGVMa0hWcDRONHlURHlGaHFsRzl0a3JVbTJhNnZ6dFNCTU5xamY3MjRZS1FQbnhMRWtzaldPbTc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWY1ZjNDVUd3VG9aazIzeVVxaENzZ2tEZXA4bTlsUE05d1JaZ3FOTi1Cd1ZOWEhPQkJkTDdhUkVTdnVJVE5uOXRaQXNCU2xIakFwQlFUd3FNQjJYUWt4eDdIaW96WjlVLTRZUzJWdU51REZDRkF6SWkwc2xaX0pHMWtVZEZjYjNHWHNxTVpqeGdrWVZ0SGc?oc=5",
       "date": "2026-09-15T07:00:00Z",
       "summary": "IFAW expands support as wildlife rescue centers remain under pressure in France International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
@@ -4378,24 +4598,6 @@
       "kind": "media"
     },
     {
-      "id": "baffbeac7445b049cd62",
-      "title": "Artenschutzkonferenz 2026 - Umwelt NRW",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Wam1xUHFfekJMaXNUWk1haVMwV1J6R2s1RTVsMFdZUkVmVHRIRTl5ZkdXbHk5a1ZpNnBQT2hQVUpINnQxZGZZSkJ6d2lwNnpxSWQ4QlczeGVUSzU1bXdENQ?oc=5",
-      "date": "2026-09-03T07:00:00Z",
-      "summary": "Artenschutzkonferenz 2026 Umwelt NRW",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "0b47cec88e856150e5c8",
-      "title": "Artenschutz in NRW | WDR aktuell - WDR",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTklvcTF4TEU4VmRRT19YSUN1RnZpN0FxcTl5WGVTTWdRaWROSmEwTVgxVVg4Z3l0czdFdnh6eDFoaVp0UmNpV0t0WVJONnVPOW1rdkNPallmRy1ObHhQWk1wekg2M01jeTNzU1pIVDRhNUVJbmxqaTI5YlhTYnBmaUNRa3BnVWfSAYYBQVVfeXFMT2o3U2JQMWhlQjByeGR0V08zOUkyRWlWaFhXNG9OSTM1b1RDZmtDdkNIWWtNejdWcnVCZ0xnQ3lIdkRDXzhVeHVfMEVfN3FOZ1ZMQUV4cW90RWtwVURubGlLeGpjUVc2Nms0aEFIcEJtWkxrNnp4aWVoMDJTNWQ3ckVLUGtGUmc?oc=5",
-      "date": "2026-09-03T07:00:00Z",
-      "summary": "Artenschutz in NRW | WDR aktuell WDR",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "470d5290e0403ffd1302",
       "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
       "date": "2026-07-07T00:00:00Z",
@@ -4532,49 +4734,49 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 10,
+      "count": 14,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 18,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 21,
+      "count": 20,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 5,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 9,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 45,
+      "count": 38,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 10,
+      "count": 9,
       "ok": true
     },
     {
@@ -4586,14 +4788,14 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -4606,40 +4808,18 @@
       "kind": "study",
       "count": 1,
       "ok": true
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
-      "ok": true
     }
   ],
   "failures": [
     {
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-03",
-    "id": "20069f096ece4b12a143"
+    "date": "2026-12-04",
+    "id": "4bd3a391f91c694dd114"
   }
 }

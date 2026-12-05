@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T01:44:44.051088Z",
+  "generated_at": "2026-12-05T10:35:40.074600Z",
   "articles": [
+    {
+      "id": "04a0ff8d27d426bf6fc0",
+      "title": "Arunachal: Major Crackdown On Illegal Wildlife Trade In Daporijo; Remains Of 24 Wild Animals Seized - Northeast Today",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM3FBSGdOdDRkZVpNb0pUWVBSTENnNEphUEZNWVV6NFlPcHBBYUV5NnhCZ2dfd3lTcUlWc25HOVJxNDViV2JwbjhyMlVDUVZmZlJxX0l1bWZiZ0Q4Mmd4bVR5Z3ZYOVBocDFuZjRRYjcyWmxZWVE1S0dBRVNFaWlJcHc5ZnB5enlxcmdhcUloTVVCTXozVWRCRXJNVXBZeEZlTTk5YmtYbk83amRBT21jVGFPX3JWN1RfMW1uQ083eTAyVnpzVXNfZ0FCUl8yd2UyX2d1MTRFdmw0SWFZc1pZX0dLMjJFWWM?oc=5",
+      "date": "2026-12-05T09:03:49Z",
+      "summary": "Arunachal: Major Crackdown On Illegal Wildlife Trade In Daporijo; Remains Of 24 Wild Animals Seized Northeast Today",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "d5112b1a4a7000a375af",
       "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
@@ -228,6 +237,19 @@
       "kind": "media"
     },
     {
+      "id": "71249043d6963371c1f7",
+      "title": "Discovery of a full-length endogenous deltaretrovirus in Rice's whale informs deltaretrovirus evolution and persistence mechanisms.",
+      "date": "2026-12-04T00:00:00Z",
+      "url": "https://doi.org/10.1128/jvi.00789-26",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Deltaretroviruses are a significant yet poorly understood genus of retroviruses, causing chronic disease in humans, primates, and bovids. Their scarcity both in wildlife and as endogenous viral elements complicates studies of their host range, pathologies, and evolution. In this study, we screen vertebrate genomes for endogenous deltaretroviruses (δERVs) and identify the first full-length δERV with uninterrupted open reading frames in the Rice's whale ( Balaenoptera ricei ). Balaenoptera ricei endogenous deltaretrovirus (BaRDrv) shares a similar genome length, cytosine bias, and genomic structure, including the accessory g",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
       "id": "c9473c776fc60986cda2",
       "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
       "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
@@ -451,6 +473,19 @@
       "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of…",
       "source": "The Guardian – Environment",
       "kind": "media"
+    },
+    {
+      "id": "92d2bb84eb8ed9b51022",
+      "title": "A novel humaneness assessment tool to improve animal welfare during emergency animal disease outbreaks in intensive livestock production contexts.",
+      "date": "2026-12-03T00:00:00Z",
+      "url": "https://doi.org/10.1111/avj.70176",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Emergency animal diseases (EAD) cause pain, suffering and death to large numbers of animals, as do some aspects of the management responses that typically follow, such as mass destruction. An understanding of the animal welfare costs, benefits and trade-offs associated with EAD response measures is required before overall net harms to animals can be confidently reduced or ideally avoided. Here we undertook an assessment of welfare issues associated with potential responses to an Australian outbreak of high pathogenicity avian influenza (HPAI) in poultry and African swine fever (ASF) in pigs. We developed a novel humaneness",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "fb1afce987792044b467",
@@ -726,6 +761,21 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
+      "id": "6d3ca1d3a41ff91e914c",
+      "title": "Two Decades of Marked Birds in the St. Denis National Wildlife Area, Saskatchewan, Canada.",
+      "date": "2026-12-02T00:00:00Z",
+      "url": "https://doi.org/10.1002/ece3.74807",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "This project contains data that was collected over a 19-year period by researchers at Environment and Climate Change Canada (ECCC) within and around the St. Denis National Wildlife Area (NWA) in Saskatchewan, Canada. Birds in this dataset include Mallard ( Anas platyrhynchos ), Gadwall ( Mareca strepera ), Blue-winged Teal ( Spatula discors ), Lesser Scaup ( Aythya affinis ), and American Wigeon ( Mareca americana ) and were banded and tagged in the NWA from 1982 to 2000. These 1078 marked birds were then resighted various times until 2001. This dataset was digitized and cleaned through the Living Data Project data rescue ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "This project contains data that was collected over a 19‐year period by researchers at Environment and Climate Change Canada (ECCC) within and around the St. Denis National Wildlife Area (NWA) in Saskatchewan, Canada. Birds in this dataset include Mallard (Anas platyrhynchos), Gadwall (Mareca strepera), Blue‐winged Teal (Spatula discors), Lesser Scaup (Aythya affinis), and American Wigeon (Mareca americana) and were banded and tagged in the NWA from 1982 to 2000. These 1078 marked birds were then resighted various times until 2001. This dataset was digitized and cleaned through the Living Data Project data rescue hackathon and data rescue internship.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
       "id": "7ce794486cbfbe269d06",
       "title": "Artenschutz am Bau: Über 80 Prozent der Bauprojekte ausgebremst - Meistertipp",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOC1VNVRlMGtSSWpBbVc1MWcwU3JuOF9PUzlxSVRBZGJWYWtmcmFrcWhid3pLeDhYanhicjl4S1ZMS1ZXWFh4aHlsOTlFSnd6V2VtUUJqYktPUTJQcEl6OWhmTzdpSUthbmsyeWJ0aHN3RGRnb1dqTjJOWEsyTzMxeXFfU0VzVVkzSm9KeXczVm5wdTdMR1U4S2FNcV9uZzBaSXdHdllpRlBzZw?oc=5",
@@ -804,6 +854,15 @@
       "date": "2026-12-01T16:19:20Z",
       "summary": "Recent efforts to ramp up offshore wind as a clean energy source have faced growing opposition, driven largely by the spread of misinformation, analysts say. In a 2026 report, WindEurope, an industry body, stated that wind energy misinformation and…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "0f1ab6d7824ae9ba6dc4",
+      "title": "Top animal rescue stories and victories of 2026 - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lQ0t3Y3pzLV9CLWhINkRfeG04RUxtTGw2VWphYUlzdy0zUFVab0Nzc1dRdHk1aUxUdWQtQzJBYUFFcmo0U0NfRjFIeXY2b0pORmxJU3pqZ0w1OXh2VUlhWkxRcUdfbERhMG83RWdMYlE?oc=5",
+      "date": "2026-12-01T16:18:47Z",
+      "summary": "Top animal rescue stories and victories of 2026 International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1015,6 +1074,21 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "In the dynamic marine environment, sympatric species and populations often socially navigate the lack of physical barriers by differentiating themselves acoustically to indicate their species, population, or individual identities. This study investigates whether the genetically distinct but seasonally sympatric eastern Chukchi Sea (ECS) and Beaufort Sea (BS) beluga whale (Delphinapterus leucas) populations have divergent vocal repertoires. The study first described the ECS beluga vocal repertoire, and then, using random forest classifiers, quantitatively compared the ECS repertoire to the already described BS vocal repertoire. Across 11 consecutive days of recordings, 746 ECS beluga calls were measured for 13 acoustic variables and manually categorized into 35 call types. For the repertoire comparison, 744 calls (whistles, pulsed calls, combined calls, and clicks) from each population were used to train a random forest classifier, which correctly assigned each call in the testing dataset to its origin population 79% of the time. The most useful variables for differentiating between populations were frequency trend (start/end frequency), duration, and bandwidth. These findings suggest ECS and BS belugas can be recognized by the population-specific characteristics in their vocal repertoires, providing potential for population-level monitoring of their spatiotemporal distribution to better inform management amid ongoing ecological change in the Arctic.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "c4236b4219f70ce17fe1",
+      "title": "The elephant in the dark: Is RNA polymerase II limiting for transcription?",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.005",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "In this issue, Gillis et al. 1 and Olthof et al. 2 titrate RNA polymerase II in human cells and reach opposite conclusions about whether it limits transcription, yet together they identify promoter-proximal paused polymerase as a reservoir that buffers fluctuations in polymerase supply.",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "In this issue, Gillis et al. 1 and Olthof et al. 2 titrate RNA polymerase II in human cells and reach opposite conclusions about whether it limits transcription, yet together they identify promoter-proximal paused polymerase as a reservoir that buffers fluctuations in polymerase supply.",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "2414eb0dba81fb89a632",
@@ -4586,11 +4660,11 @@
       "kind": "media"
     },
     {
-      "id": "06bb8dd97b8921582446",
-      "title": "Wildlife Trafficking Law Enforcement - FWS.gov",
+      "id": "20ad5c3b94ffbcbd0423",
+      "title": "Wildlife Trafficking Law Enforcement - U.S. Fish and Wildlife Service (.gov)",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHpuZDBNZTdTajJFWGlhM3BqNDk5VnY5dDlmWTFnTUVjYzBkNWFEdk45N1VTbGc1Wi1OeEhHSFhmSXBROHlhemJXYmJpLVNENklpcWxQbXBZdDM2LWt1WVFtN0RTRnlUUk9BZ1JhZ3lpMVM0M1lxWUFZY1Y0ODJ5MQ?oc=5",
       "date": "2026-09-21T07:00:00Z",
-      "summary": "Wildlife Trafficking Law Enforcement FWS.gov",
+      "summary": "Wildlife Trafficking Law Enforcement U.S. Fish and Wildlife Service (.gov)",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -4766,15 +4840,6 @@
       "kind": "media"
     },
     {
-      "id": "381d3d5b579b6a0b6e70",
-      "title": "TRAFFIC innovations showcased in new podcast episode on tech and wildlife trafficking - Traffic.org",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLVd1dlphRkFGZm5wYWN3a1NFZkI2cFdEUDRhc0c2RlBQUFBIdFZvQXotQmIwc3p6V3dLZ1BQSmdsV3VmVlRXbWlPVlJENWFtQndTakJaOWNmX3VDSzdVSG9IZURQb0p0VHpfdXlRbW44YzBBUlptbmo3RUFwUXNZczNIRnI5SmY1d0RpQTRmWlRjczczNnFseXNjUGtNOHMxOURyT21RVERrZUYwMHgyV3d1SWwwUQ?oc=5",
-      "date": "2026-09-04T07:00:00Z",
-      "summary": "TRAFFIC innovations showcased in new podcast episode on tech and wildlife trafficking Traffic.org",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "470d5290e0403ffd1302",
       "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
       "date": "2026-07-07T00:00:00Z",
@@ -4911,7 +4976,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 13,
+      "count": 11,
       "ok": true
     },
     {
@@ -4935,13 +5000,13 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 31,
+      "count": 29,
       "ok": true
     },
     {
@@ -4959,8 +5024,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -4971,14 +5036,14 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -4994,18 +5059,6 @@
     }
   ],
   "failures": [
-    {
-      "source": "Crossref: human wildlife conflict",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"

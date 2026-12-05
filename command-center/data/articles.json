@@ -1,7 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T10:35:40.074600Z",
+  "generated_at": "2026-12-05T18:56:34.052746Z",
   "articles": [
+    {
+      "id": "608c4fa22f0c34b457e7",
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "date": "2026-12-05T17:00:31Z",
+      "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "df36ae6421cdc46d6b91",
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "date": "2026-12-05T12:52:49Z",
+      "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "b0aa67af5ed37d00d030",
+      "title": "Wildlife charity launches winter bird appeal",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T11:13:59Z",
+      "summary": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
     {
       "id": "04a0ff8d27d426bf6fc0",
       "title": "Arunachal: Major Crackdown On Illegal Wildlife Trade In Daporijo; Remains Of 24 Wild Animals Seized - Northeast Today",
@@ -10,6 +37,19 @@
       "summary": "Arunachal: Major Crackdown On Illegal Wildlife Trade In Daporijo; Remains Of 24 Wild Animals Seized Northeast Today",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
+    },
+    {
+      "id": "aee7bd5ad58eaef641f7",
+      "title": "A Legal Analysis of Competing Narratives on Elephant Management in Fenced Reserves - Learning from South Africa.",
+      "date": "2026-12-05T00:00:00Z",
+      "url": "https://doi.org/10.1007/s00267-026-02672-1",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "The death of 78 elephants over several months during late 2024 in South Africa's Madikwe Game Reserve (MGR) sparked intense public debate, media scrutiny, and parliamentary intervention. The event exposed disagreements over the causes of the mortality event, the ecological condition of the reserve, and the appropriate legal and management response. This paper aims to provide a legal analysis of competing narratives related to elephant management options in the MGR with a view to highlighting the flexibility of the legal framework regulating elephant management in fenced reserves. Using a qualitative multi-method approach, ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "d5112b1a4a7000a375af",
@@ -485,7 +525,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Emergency animal diseases (EAD) cause pain, suffering and death to large numbers of animals, as do some aspects of the management responses that typically follow, such as mass destruction. An understanding of the animal welfare costs, benefits and trade-offs associated with EAD response measures is required before overall net harms to animals can be confidently reduced or ideally avoided. Here we undertook an assessment of welfare issues associated with potential responses to an Australian outbreak of high pathogenicity avian influenza (HPAI) in poultry and African swine fever (ASF) in pigs. We developed a novel humaneness",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Emergency animal diseases (EAD) cause pain, suffering and death to large numbers of animals, as do some aspects of the management responses that typically follow, such as mass destruction. An understanding of the animal welfare costs, benefits and trade-offs associated with EAD response measures is required before overall net harms to animals can be confidently reduced or ideally avoided. Here we undertook an assessment of welfare issues associated with potential responses to an Australian outbreak of high pathogenicity avian influenza (HPAI) in poultry and African swine fever (ASF) in pigs. We developed a novel humaneness assessment tool that evaluates animal welfare impacts for diseased and healthy animals at individual and group scales across three stages (i.e. setup and preparation, animal handling and mode of death). The tool considers the severity and duration of harms across all five welfare domains, enabling identification of specific factors driving the observed overall humaneness scores. We used this tool to assess 41 mass destruction methods for poultry and pigs, comprised of (1) common and currently approved methods and (2) methods currently unapproved in Australia but applied internationally. We discuss the utility of the assessment tool for identifying sources of harm, welfare trade-offs associated with different methods and forward planning of less-harmful EAD responses. When used in the way intended, the humaneness assessment tool we present should assist with systematic identification of destruction methods that meet government, industry and societal welfare objectives of an EAD response.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "fb1afce987792044b467",
@@ -1957,6 +1999,15 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDA5S0pDaTQ5Q0RNTDBvVmpHbF9jLXJzdm1jYnk0QmtDZ0JwTnBlOHp0Z0dHR1FuMGtJMHhkYTRHLWZHdHpMX3hpUUJCeHVVWngxLTZWSTZ6MmZBUjhZUTFFVnVyM191OHJSZGFKdEthM3BqWERjajd6MEplNGxzLQ?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "summary": "Pangolins & other wildlife reveal wider toll of Indonesia’s fires International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "7e40a0ae9ceeed6d77bd",
+      "title": "Young Zimbabwean innovators reimagine the future of human-wildlife coexistence - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTNVWUF4cDNFMXprSzdWUXlsMXdhSUIxWENPSGg1RHlvb2J1dGU0TzY0N0pPZDdVZ2haa1MyRC1SOGg1dUZqSWlJR051dHlWa2pKZU5STG01VmJwd1hYTkhZUGtrUTI0dEdIX0xyYXJKVGJGd3ZSZmRwUWlKQWlVaHVERldpTjdFM1RpLWtYTzlYdGxNTnBVYXZRZThMOHYwOGlxdWVIQkM0RU0?oc=5",
+      "date": "2026-11-25T08:00:00Z",
+      "summary": "Young Zimbabwean innovators reimagine the future of human-wildlife coexistence International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
@@ -4243,9 +4294,9 @@
       "kind": "policy"
     },
     {
-      "id": "16faa485640f022691eb",
+      "id": "0261ddc7cb7e97b05b95",
       "title": "Birdwatching boomt: Social Media trifft Artenschutz - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeW1pSjJpa2lIYVdDaTZWekpjM3ZwOXNhZDZBWVk5Wk5EM0JFVllmMUVGRnFxNldxZzVxamMtVEtQcTltRm9FXzgyQ296RHkyTHVpNzdHWjY5RndpbmVrd3FESTJjSzZsVlRMZVF0akVLZnhDQTdNbWlpSERYNkZqaVFtU3NfV3hiTWh3WnJIRllqdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUt6SU8zZ2NGTmZUWDNpbEhZY2NyLVg0NEZIZUc3RERuSU5UNGduSUlDcVJqUTVJYWVXMHVhdkVHaU9PVzNGWWx6RFE4MzVNVmVBNVJvT0JjYVB6ckcxRy0tVVQyVHZncnZVbXNLU3djTmVXalN2UUhBMzhRcXNuNTIxVVllZ0MzT09PcXNqWlI?oc=5",
       "date": "2026-10-19T07:00:00Z",
       "summary": "Birdwatching boomt: Social Media trifft Artenschutz DW.com",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
@@ -4982,7 +5033,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 17,
+      "count": 18,
       "ok": true
     },
     {
@@ -5000,7 +5051,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 12,
       "ok": true
     },
     {
@@ -5024,14 +5075,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -5042,8 +5093,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -5059,6 +5110,18 @@
     }
   ],
   "failures": [
+    {
+      "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: marine mammal conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"

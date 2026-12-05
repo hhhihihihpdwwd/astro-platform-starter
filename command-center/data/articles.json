@@ -1,7 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T18:59:04.010267Z",
+  "generated_at": "2026-12-05T01:44:44.051088Z",
   "articles": [
+    {
+      "id": "d5112b1a4a7000a375af",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+      "date": "2026-12-04T20:51:28Z",
+      "summary": "BENGALURU, India (AP) — Interest in renewable energy is booming, despite failures at recent U.N. climate talks to encourage electrification and prompt the transition away from fossil fuels. Electricity from renewable energy technologies, especially…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "e80d99e0219b911c4b5d",
+      "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+      "url": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/",
+      "date": "2026-12-04T19:48:56Z",
+      "summary": "We know climate change is happening, and that human activity is driving it. Yet, more than a decade after the world committed to limiting global warming to 1.5°Celsius, we are still falling short. The United Nations Environment Programme’s 2026…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "3a6980b90de299a369e7",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+      "date": "2026-12-04T19:37:56Z",
+      "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "6734608eee133c2ea926",
       "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
@@ -678,7 +705,7 @@
       "study_source": "Europe PMC",
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (Panthera tigris), we integrate multisource spatial data across the International Union for Conservation of Nature-defined tiger range to evaluate three ecosystem services-carbon sequestration, habitat quality, and water retention-and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support high",
+      "abstract_excerpt": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger ( Panthera tigris ), we integrate multisource spatial data across the International Union for Conservation of Nature-defined tiger range to evaluate three ecosystem services-carbon sequestration, habitat quality, and water retention-and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support hi",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger (Panthera tigris), we integrate multisource spatial data across the International Union for Conservation of Nature–defined tiger range to evaluate three ecosystem services—carbon sequestration, habitat quality, and water retention—and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support higher ecosystem services than nonrange forests and contain 3.9 to 5.3 times greater proportions of synergy hotspots. Persistent tiger range areas maintain the highest service levels, whereas areas newly identified as a tiger range after 2015 show increased carbon sequestration. An independent analysis of tiger-density sampling sites further links biodiversity-ecosystem service synergies to tiger populations. These synergies are associated with distinct ecological and anthropogenic factors: Carbon-biodiversity synergy is most strongly associated with vegetation greenness, habitat quality-biodiversity synergy with lower human pressure, and water-biodiversity synergy with the forest vertical structure. Across countries, more effective governance aligns with more diverse and less strongly dominated driver structures, whereas weaker governance corresponds to simplified pathways often dominated by single factors such as protected areas. Our results provide empirical evidence that the broader ecological benefits of large-carnivore conservation vary not only with ecological conditions but also with governance contexts and underscore the need to strengthen governance capacity for global socioecological sustainability.",
       "abstract_origin": "OpenAlex DOI abstract"
@@ -903,6 +930,15 @@
       "date": "2026-12-01T03:47:18Z",
       "summary": "In Australia, nearly a thousand Indigenous rangers are helping restore millions of acres of desert through “cultural burning” — the world’s largest Indigenous-led conservation initiative, says Samantha Murray, chief executive officer of the…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "47940d2ec7b92375ea9f",
+      "title": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet - LatinAmerican Post",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmlfLXM0dV9GajdHVW50blc4ejVDM3N6RXR6S01JbVlmbS1yb3QxZUd4ZDVwVjNyY1NhXzBNV1AwTmZPM1UtYVJEYnVQTTRvcmdkd1gxWm5jVENNeURHMlZneG5TSDVaVXNKVU14YnNycHl6SHlSQUw3eGJMS1k4X3JSRHhPdGlYNzZKYXppVDFYZ3Jad0s4ZzRwMkRJakp3MlI3MVY2WTMzN1hNb0F5a09aSEpsSnc?oc=5",
+      "date": "2026-12-01T01:18:53Z",
+      "summary": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet LatinAmerican Post",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2090,6 +2126,15 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUmVEN29JSFhMUlhBUVRrVjhtT2tRZUxGRkxudXdCZ0p0RWlBU1F5V3BFVE5KczVZWGpjQWdPZE8xNUl2MGhJSi1vYXRkWjMtWXRwZ1MwNjdPOXM4ak1PaXhoYkVhaW9FZE9PVnc4X3lyZng3b1ozV3ptdUJvWXpPUmY5alJhVlRiV19fbXlCVkFCYVR6UXROMnlNOEpXZW5Kb01UTUZOcGJ3ZEJrcDlOcmhxZWRJZ2lVUFE0SFBOZlFqdW9OU3Q4T0ZSOWJwNXk5RjcwWWtXbnJTMHE4dDV6Ng?oc=5",
       "date": "2026-11-24T13:14:37Z",
       "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Bergen Record",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "bcfb4f66de61dd4c5dba",
+      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2FhcGY1dFNSMUZDU2dpb3VOTGNNWTNPV0FFNlJ2TE9MUFJ3ek5jQmU0aGhVcGdLYm55cWFVUGlidTNEVUNFSDVJbTd3bVFtQ3lGQ18wSTRRdnFMRi1JQ19QRFlfMzF2aW5BVEZLaVNKSHIyX0NoUmpDMGROeDc1VjBqS0dSMC1kd0ZYN3pxUGR1M0hPZy1KcnNzX0pUR0U2QkRnLVFRU2luM2IxSlhxYjFLT0FFZlRmN3dQZzNDa3gxeGdJZU9yVjhLSERaR3Z3Q0xIYkJuUFM4cjNTamJ6Yw?oc=5",
+      "date": "2026-11-24T13:13:04Z",
+      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network The Detroit News",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -3779,15 +3824,6 @@
       "kind": "media"
     },
     {
-      "id": "47940d2ec7b92375ea9f",
-      "title": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet - LatinAmerican Post",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmlfLXM0dV9GajdHVW50blc4ejVDM3N6RXR6S01JbVlmbS1yb3QxZUd4ZDVwVjNyY1NhXzBNV1AwTmZPM1UtYVJEYnVQTTRvcmdkd1gxWm5jVENNeURHMlZneG5TSDVaVXNKVU14YnNycHl6SHlSQUw3eGJMS1k4X3JSRHhPdGlYNzZKYXppVDFYZ3Jad0s4ZzRwMkRJakp3MlI3MVY2WTMzN1hNb0F5a09aSEpsSnc?oc=5",
-      "date": "2026-11-01T16:22:44Z",
-      "summary": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet LatinAmerican Post",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "2226a492ce53cbdd28d4",
       "title": "Primer on human-wildlife conflict misses the full picture.",
       "date": "2026-11-01T00:00:00Z",
@@ -4037,15 +4073,6 @@
       "kind": "media"
     },
     {
-      "id": "1c09d01a2fd76e641d06",
-      "title": "Wildlife trafficking: 377 animals intercepted on the way to Malta - Eurogroup for Animals",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDgtbWE1cUlIcnZGdzlaWE1XZmMxX05JZ3Z3NEFQSXlWLUl2Y2hJRlpGNkFBNFd3a2FSYkhVQzZXRWdfVWl1aVQ0MVFMQkI0WVZ6Rmo0Q0xIYS1kVHRseTNxQmU4bVVURGdxcTRIOC1Nd29qclFpcFdWMXdjZHJ2eS1Ta0FsLTFlck9RazNKOGsyT3dhU0NocXVkYw?oc=5",
-      "date": "2026-10-22T07:00:00Z",
-      "summary": "Wildlife trafficking: 377 animals intercepted on the way to Malta Eurogroup for Animals",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "52768e38e37352ad5a26",
       "title": "Chinese social media used to facilitate illegal wildlife trade in Laos - Eco-Business",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVV1QWpKLW1ZOGhRNlJ0Y1ZYMzhoSzhYV1hBOEt0cGRUUVVXUXgtUkxZaFFzRUdGZU9wTXNBaFVpNVZXSEVGRkF6VnloOXkwcEZIeUNNSUF1Z0JhRTZjRXA2dmdob1F3N2U3T09pcTA1ZUFVVXFGRU1fQVd6NU9hWFVWb1IybDZsYjREb1lpUFpVOU9rLVhvbkJQc2d0cFhhLUdCUWRYaXk?oc=5",
@@ -4064,6 +4091,15 @@
       "kind": "ifaw"
     },
     {
+      "id": "1c09d01a2fd76e641d06",
+      "title": "Wildlife trafficking: 377 animals intercepted on the way to Malta - Eurogroup for Animals",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDgtbWE1cUlIcnZGdzlaWE1XZmMxX05JZ3Z3NEFQSXlWLUl2Y2hJRlpGNkFBNFd3a2FSYkhVQzZXRWdfVWl1aVQ0MVFMQkI0WVZ6Rmo0Q0xIYS1kVHRseTNxQmU4bVVURGdxcTRIOC1Nd29qclFpcFdWMXdjZHJ2eS1Ta0FsLTFlck9RazNKOGsyT3dhU0NocXVkYw?oc=5",
+      "date": "2026-10-22T06:48:56Z",
+      "summary": "Wildlife trafficking: 377 animals intercepted on the way to Malta Eurogroup for Animals",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "c09a491681f2de38f776",
       "title": "Die Wildkatze ist zurück – Wie Artenschutz gelingt - SWR",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0RNS3lUUmEzUDdwM3diMGpKTWdGVzRLNUtsX2thVFlqN1dwWDlKeGxBWGtSZkp1R0pWZGJ2YnZHR25vcDVYRjFSLVBKNGhuQ3lSaHlqazNjRWg2c29RSGJsXzZ0LXRhX3dudGNsNmpBRnNHdTFyanlZMnBGSFpnZnR4U3Q4bVczZElnbmpReU5OaktXbWFrUVVrbzNaSmp6RWNSWVE3SFhiSWVxV0VRY1dwQXhRZ1U?oc=5",
@@ -4079,6 +4115,15 @@
       "date": "2026-10-21T07:00:00Z",
       "summary": "446 Pieces Of Elephant Ivory Seized In Thailand As Illegal Wildlife Trafficking Investigation Continues World Animal News",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "43b4b222788e7d71f745",
+      "title": "Artenschutz, 150 Jahre Straßenbahn und jüdische Literatur - münchen.tv",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmdzbllJbXI0blp4NFhWT3JMMkZsb1lPTTN6andDVk9sY050NmtnaVdhYjYzQ2Y4ZmxlanBRTGc3elJWMzZoTFNCR2dUOWxfM1FVaXBrOGhBaXZYNlpGTVlVb0kxYUUydnVEZjhKeWdJZFZ0TFZNTDEwZGZxYlcxeVptM1lEUGFIMlhtc1dfckxjMEZNT0tPNERiUF9YVlF6?oc=5",
+      "date": "2026-10-21T07:00:00Z",
+      "summary": "Artenschutz, 150 Jahre Straßenbahn und jüdische Literatur münchen.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -4394,6 +4439,15 @@
       "date": "2026-10-08T07:00:00Z",
       "summary": "Artenschutz: Wildtierbestände nehmen laut WWF weiter dramatisch ab RND.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "22f8c854d7f54287fdea",
+      "title": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests - WLRN",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTVlUGducHRoTDdpeDZYSjQ2NFJEYU1tYWZabTVBUFY5RFMxZnJKMzhGaWRoT0c2NFBRaFJ4YUx1SWVyTXh5UlFyT25oLTJQdjFNelE4dWUzWndFSUtRRTFYc3ZEZEN5TUtqWU83RFhnX0dNLWFxSGF3d1JSUmI2Y1BfaHBXWEx5dUdpNHl3Y1gtbkdZWVhZWUZXRlktdW1jaUdNZjNGQUZQTVc3MVNlYU1iWUUxeVlLazY1WXZDbm15LUk5MUFyTHBXYw?oc=5",
+      "date": "2026-10-08T07:00:00Z",
+      "summary": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests WLRN",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -4869,7 +4923,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
@@ -4887,13 +4941,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 16,
+      "count": 31,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 37,
       "ok": true
     },
     {
@@ -4960,7 +5014,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "id": "4bd3a391f91c694dd114"
   }
 }

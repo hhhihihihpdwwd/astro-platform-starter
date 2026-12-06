@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T18:56:34.052746Z",
+  "generated_at": "2026-12-06T00:56:00.785703Z",
   "articles": [
     {
       "id": "608c4fa22f0c34b457e7",
@@ -49,7 +49,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "The death of 78 elephants over several months during late 2024 in South Africa's Madikwe Game Reserve (MGR) sparked intense public debate, media scrutiny, and parliamentary intervention. The event exposed disagreements over the causes of the mortality event, the ecological condition of the reserve, and the appropriate legal and management response. This paper aims to provide a legal analysis of competing narratives related to elephant management options in the MGR with a view to highlighting the flexibility of the legal framework regulating elephant management in fenced reserves. Using a qualitative multi-method approach, ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The death of 78 elephants over several months during late 2024 in South Africa’s Madikwe Game Reserve (MGR) sparked intense public debate, media scrutiny, and parliamentary intervention. The event exposed disagreements over the causes of the mortality event, the ecological condition of the reserve, and the appropriate legal and management response. This paper aims to provide a legal analysis of competing narratives related to elephant management options in the MGR with a view to highlighting the flexibility of the legal framework regulating elephant management in fenced reserves. Using a qualitative multi-method approach, the research combines doctrinal legal analysis with inductive thematic coding of popular media articles. The results reveal three dominant narratives: (i) mortality as a natural ecological process, (ii) unacceptable broader ecological harm caused by elephant overpopulation, and (iii) human-induced suffering and welfare concerns for individual animals due to overpopulation. Notably, the identification of a third narrative grounded in animal welfare considerations complicates the conventional binary framing of these debates and is explored further in the discussion. Mapping these narratives onto the relevant provisions of the legal framework applicable elephant management illustrates how stakeholders can selectively draw on the same legal provisions to support conflicting claims. The paper argues that legal ambiguity and flexibility, shifting legally required management targets, and historical gaps in formalised planning have contributed to governance and management paralysis in MGR. Learning for similar contexts is the importance of clarifying legal obligations and establishing enforceable, coherent management objectives which are essential to improve decision making and reduce conflict in elephant management within fenced reserves.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "d5112b1a4a7000a375af",
@@ -3146,15 +3148,6 @@
       "kind": "media"
     },
     {
-      "id": "c15fbf00a2b38c4efff2",
-      "title": "Wie schützt man Elefanten und die Ernte? - deutschland.de",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWFRUUw5QnJmVEVZR0FkOXJSay16WllSQ01IRzZSV1lnTXpfdjBuQV9HaXVQLXBDMW5oNUs2RlpFNmpvWi1iWnRpQkE0RlVJYVVxbFU5czl1MTJmZGtSaW1HSUpGUE55QVNmdF8zSlprRUlwdHM5OHh1cDZFTXdSd09R?oc=5",
-      "date": "2026-11-18T15:25:02Z",
-      "summary": "Wie schützt man Elefanten und die Ernte? deutschland.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "c73dc8c5ea997e632b83",
       "title": "Illegal wildlife trade: Three arrested, 11 animals seized in Pretoria - SAPeople",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEZxVDdqT19LYlMySWU5S0p1NVZiWXd4NXRxSm1jVE5UVUQ0b2pGalhCVk9fNndWNlo4b09IT3BBY093WFlCSEo2TTNxME51NlBSS190Nm94QzJJNHppTGplTGpkQmNJd1k2ZElwNnVCMlZXRkxTbHZwcHJmZG5KNWVKUEhuQ1N6cUx5TE5GaS16MkRDX0d1VUZielZ4RUxy?oc=5",
@@ -3188,6 +3181,15 @@
       "date": "2026-11-18T11:00:56Z",
       "summary": "Since the spacecraft’s 1977 launch, our wonderful and terrible species has done great damage to our planet. Voyager has offered us a clear view of ourselves Imagine traveling nonstop for 49 years, alone in the dark with no destination in sight,…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "c15fbf00a2b38c4efff2",
+      "title": "Wie schützt man Elefanten und die Ernte? - deutschland.de",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWFRUUw5QnJmVEVZR0FkOXJSay16WllSQ01IRzZSV1lnTXpfdjBuQV9HaXVQLXBDMW5oNUs2RlpFNmpvWi1iWnRpQkE0RlVJYVVxbFU5czl1MTJmZGtSaW1HSUpGUE55QVNmdF8zSlprRUlwdHM5OHh1cDZFTXdSd09R?oc=5",
+      "date": "2026-11-18T08:00:00Z",
+      "summary": "Wie schützt man Elefanten und die Ernte? deutschland.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5051,19 +5053,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 12,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 29,
+      "count": 28,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 37,
+      "count": 38,
       "ok": true
     },
     {
@@ -5075,8 +5077,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -5087,8 +5089,8 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -5111,11 +5113,11 @@
   ],
   "failures": [
     {
-      "source": "Crossref: human wildlife conflict",
+      "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: marine mammal conservation",
+      "source": "Crossref: elephant conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -5130,7 +5132,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-05",
-    "id": "4bd3a391f91c694dd114"
+    "date": "2026-12-06",
+    "id": "aee7bd5ad58eaef641f7"
   }
 }

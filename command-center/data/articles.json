@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T00:56:00.785703Z",
+  "generated_at": "2026-12-06T08:48:07.375123Z",
   "articles": [
     {
       "id": "608c4fa22f0c34b457e7",
@@ -289,7 +289,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Deltaretroviruses are a significant yet poorly understood genus of retroviruses, causing chronic disease in humans, primates, and bovids. Their scarcity both in wildlife and as endogenous viral elements complicates studies of their host range, pathologies, and evolution. In this study, we screen vertebrate genomes for endogenous deltaretroviruses (δERVs) and identify the first full-length δERV with uninterrupted open reading frames in the Rice's whale ( Balaenoptera ricei ). Balaenoptera ricei endogenous deltaretrovirus (BaRDrv) shares a similar genome length, cytosine bias, and genomic structure, including the accessory g",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Deltaretroviruses are a significant yet poorly understood genus of retroviruses, causing chronic disease in humans, primates, and bovids. Their scarcity both in wildlife and as endogenous viral elements complicates studies of their host range, pathologies, and evolution. In this study, we screen vertebrate genomes for endogenous deltaretroviruses (δERVs) and identify the first full-length δERV with uninterrupted open reading frames in the Rice's whale (Balaenoptera ricei). Balaenoptera ricei endogenous deltaretrovirus (BaRDrv) shares a similar genome length, cytosine bias, and genomic structure, including the accessory genes tax and rex, in common with other deltaretroviruses, yet differs in the primer binding site, being the only deltaretrovirus to use tRNATrp instead of the canonical tRNAPro. Phylogenetic analysis places BaRDrv most closely related to partial δERVs in Platanista river dolphins, nested within a broader artiodactyl deltaretrovirus clade. The distinct phylogenetic clades of artiodactyl, chiropteran, and primate deltaretroviruses support a model of host-virus co-divergence, extending the origins of Deltaretrovirus beyond 58 million years. Notably, BaRDrv, Platanista dolphin, and Molossus bat δERVs are integrated within host satellite DNA. Combined with an observed loss of traditional transcriptional motifs in the BaRDrv long terminal repeats, this suggests a novel strategy where deltaretroviruses target satellite DNA to facilitate long-term persistence and transcriptional regulation. These findings redefine the evolutionary timescale and divergence patterns of deltaretroviruses. Furthermore, the recent integration of a deltaretrovirus in the Rice's whale reveals a potential pathogenic threat to this critically endangered population.IMPORTANCEDeltaretroviruses are a group of oncogenic viruses known to infect mammals. Deltaretrovirus knowledge is strongly biased toward viruses of human medical importance, but little is known about their broader prevalence and origins. A valuable source of information about the host range and evolution of retroviruses is provided by their endogenous counterparts-retroviral insertions in the host DNA that are vertically inherited. However, endogenous deltaretroviruses are surprisingly rare. After screening 4,158 vertebrate genomes, we confirmed endogenous deltaretroviruses only persist in bats and cetaceans. Intriguingly, intact or nearly intact endogenous deltaretroviruses are consistently present in satellite DNA-repeat regions associated with transcriptional silencing. Importantly, we identified the first full-length endogenous deltaretrovirus, with genomic characteristics of recent insertion. This deltaretrovirus was in the Rice's whale genome, a critically endangered species with fewer than 50 adults remaining. We suggest future efforts in whale conservation should consider the possibility of circulating oncogenic deltaretroviruses.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "c9473c776fc60986cda2",
@@ -5029,7 +5031,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
@@ -5059,13 +5061,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 28,
+      "count": 26,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 36,
       "ok": true
     },
     {
@@ -5083,26 +5085,26 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -5111,24 +5113,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T08:48:07.375123Z",
+  "generated_at": "2026-12-06T17:48:56.894563Z",
   "articles": [
+    {
+      "id": "e8817b9186620fe718a8",
+      "title": "The picturesque California city under siege from the sea: ‘That could come and drown me’",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+      "date": "2026-12-06T16:00:01Z",
+      "summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven storm On an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "1cc8fbb357cb061be5fc",
+      "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+      "date": "2026-12-06T15:00:57Z",
+      "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "d61a52065be23c8f4652",
+      "title": "Australia lags behind Asian trading partners in electrification, report finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+      "date": "2026-12-06T14:01:00Z",
+      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "311894b56c608515c921",
+      "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
+      "url": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe",
+      "date": "2026-12-06T12:00:55Z",
+      "summary": "The return of the plants appeared to herald the success of a programme to restore the lake. But beneath the blooms, a different story is unfolding On summer mornings in Indian-administered Kashmir, Abdul Khaliq, 68, would row his boat across Wular…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "608c4fa22f0c34b457e7",
       "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
@@ -52,6 +88,19 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "The death of 78 elephants over several months during late 2024 in South Africa’s Madikwe Game Reserve (MGR) sparked intense public debate, media scrutiny, and parliamentary intervention. The event exposed disagreements over the causes of the mortality event, the ecological condition of the reserve, and the appropriate legal and management response. This paper aims to provide a legal analysis of competing narratives related to elephant management options in the MGR with a view to highlighting the flexibility of the legal framework regulating elephant management in fenced reserves. Using a qualitative multi-method approach, the research combines doctrinal legal analysis with inductive thematic coding of popular media articles. The results reveal three dominant narratives: (i) mortality as a natural ecological process, (ii) unacceptable broader ecological harm caused by elephant overpopulation, and (iii) human-induced suffering and welfare concerns for individual animals due to overpopulation. Notably, the identification of a third narrative grounded in animal welfare considerations complicates the conventional binary framing of these debates and is explored further in the discussion. Mapping these narratives onto the relevant provisions of the legal framework applicable elephant management illustrates how stakeholders can selectively draw on the same legal provisions to support conflicting claims. The paper argues that legal ambiguity and flexibility, shifting legally required management targets, and historical gaps in formalised planning have contributed to governance and management paralysis in MGR. Learning for similar contexts is the importance of clarifying legal obligations and establishing enforceable, coherent management objectives which are essential to improve decision making and reduce conflict in elephant management within fenced reserves.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "d70d9d6d754c5f9c109a",
+      "title": "A novel spatial decision framework for mitigating multi-species human-wildlife conflict: a case study of Zhiduo and Qumalai counties in the Three-River Source Region, China.",
+      "date": "2026-12-05T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131508",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Der Abstract nennt eine Modellierung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Human-wildlife conflict (HWC) poses an increasing challenge for biodiversity conservation and local livelihoods. Existing studies, however, often focus on single species or isolated analytical approaches, providing limited support for identifying multi-species and spatially differentiated risk patterns and translating them into systematic intervention strategies. To address this gap, this study develops a management-oriented spatial decision framework for differentiated HWC mitigation, using Zhiduo and Qumalai counties of the Three-River Source Region, China, as a case study. The framework integrates MaxEnt-based species-s",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "d5112b1a4a7000a375af",
@@ -294,6 +343,19 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "1fefd13e0a392fcc78f4",
+      "title": "Metabolomics Reveals Spatiotemporal Metabolic Reprogramming Across Elephant Grass Genotypes.",
+      "date": "2026-12-04T00:00:00Z",
+      "url": "https://doi.org/10.1002/ansa.70120",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "In this study, untargeted LC-HRMS/MS metabolomics combined with molecular networking, in silico annotation, chemical-space analysis and multivariate chemometrics was applied to investigate metabolic reprogramming across nine elephant grass genotypes collected during rainy and dry seasons. A chemically diverse metabolome comprising 359 putatively annotated metabolites was revealed, with pronounced genotype- and season-dependent differences involving flavonoids, phenylpropanoids, terpenoids, fatty acids, carbohydrates, amino acids and other nitrogen-containing compounds. Seasonal variation markedly reorganized metabolic comp",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
       "id": "c9473c776fc60986cda2",
       "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
       "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/",
@@ -532,6 +594,19 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Emergency animal diseases (EAD) cause pain, suffering and death to large numbers of animals, as do some aspects of the management responses that typically follow, such as mass destruction. An understanding of the animal welfare costs, benefits and trade-offs associated with EAD response measures is required before overall net harms to animals can be confidently reduced or ideally avoided. Here we undertook an assessment of welfare issues associated with potential responses to an Australian outbreak of high pathogenicity avian influenza (HPAI) in poultry and African swine fever (ASF) in pigs. We developed a novel humaneness assessment tool that evaluates animal welfare impacts for diseased and healthy animals at individual and group scales across three stages (i.e. setup and preparation, animal handling and mode of death). The tool considers the severity and duration of harms across all five welfare domains, enabling identification of specific factors driving the observed overall humaneness scores. We used this tool to assess 41 mass destruction methods for poultry and pigs, comprised of (1) common and currently approved methods and (2) methods currently unapproved in Australia but applied internationally. We discuss the utility of the assessment tool for identifying sources of harm, welfare trade-offs associated with different methods and forward planning of less-harmful EAD responses. When used in the way intended, the humaneness assessment tool we present should assist with systematic identification of destruction methods that meet government, industry and societal welfare objectives of an EAD response.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "288d8861edd0fc22158d",
+      "title": "Correction: Rapidly Progressive Rhino-Orbital-Cerebral Mucormycosis Associated With Diabetic Ketoacidosis: A Case Report.",
+      "date": "2026-12-03T00:00:00Z",
+      "url": "https://doi.org/10.7759/cureus.c515",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "[This corrects the article DOI: 10.7759/cureus.120440.].",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "fb1afce987792044b467",
@@ -1369,6 +1444,21 @@
       "summary": "Two wildlife trafficking networks busted in Maharashtra; DRI seizes cobra venom, big cat skins The Pioneer",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
+    },
+    {
+      "id": "8cb71e4d0cc61c13867f",
+      "title": "Rapidly Progressive Rhino-Orbital-Cerebral Mucormycosis Associated With Diabetic Ketoacidosis: A Case Report.",
+      "date": "2026-11-29T00:00:00Z",
+      "url": "https://doi.org/10.7759/cureus.120440",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Rhino-orbital-cerebral mucormycosis (ROCM) is a life-threatening invasive fungal infection that primarily affects patients with poorly controlled diabetes mellitus, particularly those with diabetic ketoacidosis (DKA). We report the case of a 38-year-old woman with a 10-year history of diabetes mellitus who had not received regular glucose-lowering therapy. She was admitted with DKA; despite rapid correction of metabolic acidosis, she developed left orbital and frontal pain, left ophthalmoplegia, decreased vision in the left eye, and altered consciousness over the following several days. Cranial computed tomography (CT) and",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Rhino-orbital-cerebral mucormycosis (ROCM) is a life-threatening invasive fungal infection that primarily affects patients with poorly controlled diabetes mellitus, particularly those with diabetic ketoacidosis (DKA). We report the case of a 38-year-old woman with a 10-year history of diabetes mellitus who had not received regular glucose-lowering therapy. She was admitted with DKA; despite rapid correction of metabolic acidosis, she developed left orbital and frontal pain, left ophthalmoplegia, decreased vision in the left eye, and altered consciousness over the following several days. Cranial computed tomography (CT) and magnetic resonance imaging (MRI) revealed progressive inflammatory changes in the paranasal sinuses with intracranial extension. Direct ophthalmoscopy demonstrated multiple branch retinal artery occlusions in the left eye. Nasal endoscopy revealed necrotic tissue and fungal hyphae in the left nasal cavity, and histopathological examination of the necrotic tissue confirmed invasive mucormycosis. Metagenomic next-generation sequencing (mNGS) of the cerebrospinal fluid detected Rhizopus oryzae. The patient received liposomal amphotericin B and isavuconazole and underwent two endoscopic debridement procedures to remove necrotic nasal tissue. Emergency decompressive craniectomy was performed for cerebral herniation. Follow-up cranial CT showed no further progression of the intracranial lesions. However, the patient subsequently developed severe lower gastrointestinal bleeding of undetermined etiology and died on hospital day 22. This case highlights that correction of DKA does not necessarily halt the progression of ROCM, which may continue to cause severe ocular and neurological manifestations. Clinicians should promptly recognize clinical deterioration and assess the extent of multisite involvement.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "c37e01e500b624fdd4ac",
@@ -5055,7 +5145,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 11,
       "ok": true
     },
     {
@@ -5067,7 +5157,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 36,
+      "count": 37,
       "ok": true
     },
     {
@@ -5079,8 +5169,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -5097,14 +5187,14 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -5113,7 +5203,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: illegal wildlife trade",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

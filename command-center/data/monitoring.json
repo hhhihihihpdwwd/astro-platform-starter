@@ -1,8 +1,65 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T07:58:07.931065Z",
-  "last_successful_at": "2026-12-07T07:58:07.931065Z",
+  "checked_at": "2026-12-07T21:48:02.000136Z",
+  "last_successful_at": "2026-12-07T21:48:02.000136Z",
   "articles": [
+    {
+      "id": "2904770348b1ea017da5",
+      "title": "Pilot whale mass stranding on Cape Cod prompts rescue effort - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXJkb2l3dWRDTm43UnFRaEkxUkhSVlppU2pDVWZ1bjdWQXVzaTczM0VfMTJqZDJjVXJaUmhIRVZJZmpZakE1d2tjU2t3RlFoMVhrTXd4TUw2RkMtZ1RMbURucEZsSzVXMW0weUVienp0MVd3TGg1dmFSbENDenp0SU51eEE?oc=5",
+      "date": "2026-12-07T20:00:03Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "0c6a6f4d38d196055e42",
+      "title": "What are the high seas and why do they matter? - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05Z0pKakVKZkg0cjZnWXJiclZHMGU3cWNCTDZ2Smc1djdWcDVJRWtxU2dSM2Q4ODlrNXVYUUw2bkJLdVlDXzhNUDMzbEtkdmV3YmRfZmFUb29MNlJNcVpPX3BENUxoWE1vWjBoWW9mQ0s?oc=5",
+      "date": "2026-12-07T18:10:45Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "02125676d83f57fc3362",
+      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
+      "date": "2026-12-06T23:39:42Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-uk.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "5916c337b07b38b6689f",
       "title": "Complex mass stranding of pilot whales prompts two-day rescue effort on Cape Cod - International Fund for Animal Welfare | IFAW",
@@ -19,6 +76,24 @@
       "market": "International · IFAW",
       "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "28e478de7ebed41356cb",
+      "title": "\"Galileo\": Einsatz für Tierleben: Reporter Harro bei den Wal- und Delfinrettern - Joyn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUkRMZVNLb1pqVkxWeEhvVHdlT3FtNUtZak9GcXpXZDhBSWd1SmVHWjhLcHdkQ19YT0VxUUxNMGxIMmhTaXFtV1YzRnBOdlRIWE0xbjdRZk5qc0IzVXdESHNnY04zMUVXbklGeHlPTTVqbl9qLVVJaGxWbGtwNTVtMEhvTU5EVnM3NXVORUVHV2FkOUdPMGJKak91cnh0QQ?oc=5",
+      "date": "2026-12-05T07:06:49Z",
+      "date_type": "aggregator",
+      "source": "Joyn",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw"
+      ],
+      "origin": "Externe Berichterstattung",
+      "market": "Deutschland",
+      "match_type": "Suchindex-Treffer",
+      "publisher_url": "https://www.joyn.de",
       "summary": "",
       "collected_via": "Google News RSS"
     },
@@ -75,25 +150,6 @@
       "market": "International · IFAW",
       "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "02125676d83f57fc3362",
-      "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
-      "date": "2026-12-03T05:14:47Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://give-uk.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
     },
@@ -177,6 +233,25 @@
       "id": "0ab68d27a1ce47c1d004",
       "title": "Tierisch gute Erfolge 2026 - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QbmxsZllEM21wSk9aMzhuXzZyLXhOUkNvRFBkcFo1NnVOSkhSOE5MbGV6a2o3QVFSeFU3OGltbG0wVHBPZmFaUmRSQXp5cVhwa2hhR2pSNlo3Yk1tMTZ2SkhLSkpnQjF3VkE?oc=5",
+      "date": "2026-12-01T08:00:00Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "82897b904f9099a23081",
+      "title": "What is Giving Tuesday? - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aSGtSQ2R0YVJwbndlbG5obmJPNXppUERka0FVd1hmeWR6NGJ5a0VwbGgxY0dZTEM4VHRQOHdrbVY4bEhJZVBWc1ZjclNnbEJPcjYwX2F6enNsNlRkbHNPYVlTNEg?oc=5",
       "date": "2026-12-01T08:00:00Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
@@ -675,25 +750,6 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "82897b904f9099a23081",
-      "title": "What is Giving Tuesday? - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aSGtSQ2R0YVJwbndlbG5obmJPNXppUERka0FVd1hmeWR6NGJ5a0VwbGgxY0dZTEM4VHRQOHdrbVY4bEhJZVBWc1ZjclNnbEJPcjYwX2F6enNsNlRkbHNPYVlTNEg?oc=5",
-      "date": "2026-11-17T18:11:54Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
       "id": "64dc5b7607d3dfe27fbd",
       "title": "25 countries back Wildlife for Climate Declaration at COP31 - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDRjV4cDhva1psbmlOc0VIWHlDZWR3VVNEUzJPSFhIWUxObEhrZUQ0dzVtajVORmxfcW9pTTl6T1B3dFpxaTBfc0E5T2FuRWlBMVBkeXphRGEwSzd6UVhRbWQxRDhXXzlERWN0ZEd2aW9TdFNNbWlHUUZ1MnhXZw?oc=5",
@@ -1110,7 +1166,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 27
+      "count": 29
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

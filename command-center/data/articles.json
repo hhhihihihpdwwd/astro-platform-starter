@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T00:08:12.327046Z",
+  "generated_at": "2026-12-07T07:57:17.958424Z",
   "articles": [
+    {
+      "id": "0d2db6330323caebcfea",
+      "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
+      "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
+      "date": "2026-12-07T07:00:31Z",
+      "summary": "In June 2025, while surveying Borneo’s Mahakam River for rare Irrawaddy dolphins, marine biologist Danielle Kreb spotted one hunting. Then, a hulking coal barge passed. The dolphin gave chase, spitting water at the boat. “He seemed kind of pissed…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "3b5b4b3023c38f98af6e",
+      "title": "Otters make 'remarkable' return to rivers after 50 years",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T06:30:24Z",
+      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "7e41e2c5c509e64f7809",
+      "title": "Curlews have record year despite extreme weather",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T06:16:18Z",
+      "summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "782499ac29843c9e83a0",
+      "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
+      "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+      "date": "2026-12-07T06:00:17Z",
+      "summary": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard The Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "91b24b61846f6dddc3ca",
+      "title": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo - Perth Zoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUgzc09lZDRoOFBXbFZZbXRaTk5XQUlKc082MW9abzlYaHg1YXBweUFFZG1WT3VWNndZZWRaVy0zdFNNaWZ4c3ZnbkVGUlVHRFdfeUdtdGowTC0tRGhQdWp4NTB2WVJ1UHY5RWVzcWN1ZlJZbE1ycmd1SVRzbmJZYWhHc1JvcmMxV0xQZVhKWU9sQVdKZ3MtS0xxdTkyOXhfTzZ3MWJJcW05Wl8zQk9RVUt3?oc=5",
+      "date": "2026-12-07T02:22:49Z",
+      "summary": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo Perth Zoo",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "a8c383e2ca12f6ab1201",
+      "title": "NFIU links wildlife trafficking, illegal logging to official corruption - Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFlteXU2RnZHOHc1NFZBV184dHdnRUxnU3ZqckJ0U0JVWnlSQ2x3V3V6SHJIUXY2V050bmNtc3RLTW0yNnhIdzRob2JHVTd3V01NQjdPdnpFZXF2ZjRFa2Z0V0NNTDVENDRWeW9Cbm93VnVXRXVGUEp0Yk1rZzRlYXRRaEtSbUczcHluZjlXdkZsSlhRYVE?oc=5",
+      "date": "2026-12-07T01:18:30Z",
+      "summary": "NFIU links wildlife trafficking, illegal logging to official corruption Punch Newspapers",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "bc2a9870bd590264c8f8",
       "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
@@ -267,15 +321,6 @@
       "kind": "media"
     },
     {
-      "id": "91b24b61846f6dddc3ca",
-      "title": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo - Perth Zoo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUgzc09lZDRoOFBXbFZZbXRaTk5XQUlKc082MW9abzlYaHg1YXBweUFFZG1WT3VWNndZZWRaVy0zdFNNaWZ4c3ZnbkVGUlVHRFdfeUdtdGowTC0tRGhQdWp4NTB2WVJ1UHY5RWVzcWN1ZlJZbE1ycmd1SVRzbmJZYWhHc1JvcmMxV0xQZVhKWU9sQVdKZ3MtS0xxdTkyOXhfTzZ3MWJJcW05Wl8zQk9RVUt3?oc=5",
-      "date": "2026-12-04T05:29:06Z",
-      "summary": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo Perth Zoo",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "9c07cd104d363adff099",
       "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
       "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
@@ -355,7 +400,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "In this study, untargeted LC-HRMS/MS metabolomics combined with molecular networking, in silico annotation, chemical-space analysis and multivariate chemometrics was applied to investigate metabolic reprogramming across nine elephant grass genotypes collected during rainy and dry seasons. A chemically diverse metabolome comprising 359 putatively annotated metabolites was revealed, with pronounced genotype- and season-dependent differences involving flavonoids, phenylpropanoids, terpenoids, fatty acids, carbohydrates, amino acids and other nitrogen-containing compounds. Seasonal variation markedly reorganized metabolic comp",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "In this study, untargeted LC–HRMS/MS metabolomics combined with molecular networking, in silico annotation, chemical‐space analysis and multivariate chemometrics was applied to investigate metabolic reprogramming across nine elephant grass genotypes collected during rainy and dry seasons. A chemically diverse metabolome comprising 359 putatively annotated metabolites was revealed, with pronounced genotype‐ and season‐dependent differences involving flavonoids, phenylpropanoids, terpenoids, fatty acids, carbohydrates, amino acids and other nitrogen‐containing compounds. Seasonal variation markedly reorganized metabolic composition, whereas genotype‐specific patterns revealed distinct degrees of metabolic responsiveness, including genotypes with comparatively stable profiles across seasons. Chemometric analyses consistently captured this seasonal modulation, with Partial Least Squares Discriminant Analysis (PLS‐DA) providing robust discrimination between rainy‐ and dry‐season samples (R 2 = 0.99; Q 2 = 0.77). Integration of VIP scores with volcano plot analysis identified a high‐confidence set of discriminant metabolites, whereas receiver operating characteristic (ROC) analysis further validated selected seasonal biomarkers, including a fatty acid, a lupane‐type and a flavonoid‐related feature. Finally, predictive metabolomics using PLS‐DA, support vector machine (SVM) and Random Forest consistently discriminated dry‐ and rainy‐season samples, with the best model achieving 92.3% cross‐validated accuracy and statistically significant performance in permutation testing (empirical p = 0.02), demonstrating the robustness of season‐specific metabolic signatures. Together, these findings reveal a coordinated interplay between genetic background and seasonal environmental variation in shaping the elephant grass metabolome and demonstrate that metabolomics can uncover robust chemical signatures of environmental adaptation. This molecular‐level characterization provides a promising framework for identifying metabolically resilient genotypes and supporting metabolomics‐assisted strategies for forage improvement and germplasm selection.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "c9473c776fc60986cda2",
@@ -608,7 +655,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "[This corrects the article DOI: 10.7759/cureus.120440.].",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Rhino-orbital-cerebral mucormycosis (ROCM) is a life-threatening invasive fungal infection that primarily affects patients with poorly controlled diabetes mellitus, particularly those with diabetic ketoacidosis (DKA). We report the case of a 38-year-old woman with a 10-year history of diabetes mellitus who had not received regular glucose-lowering therapy. She was admitted with DKA; despite rapid correction of metabolic acidosis, she developed left orbital and frontal pain, left ophthalmoplegia, decreased vision in the left eye, and altered consciousness over the following several days. Cranial computed tomography (CT) and magnetic resonance imaging (MRI) revealed progressive inflammatory changes in the paranasal sinuses with intracranial extension. Direct ophthalmoscopy demonstrated multiple branch retinal artery occlusions in the left eye. Nasal endoscopy revealed necrotic tissue and fungal hyphae in the left nasal cavity, and histopathological examination of the necrotic tissue confirmed invasive mucormycosis. Metagenomic next-generation sequencing (mNGS) of the cerebrospinal fluid detected Rhizopus oryzae. The patient received liposomal amphotericin B and isavuconazole and underwent two endoscopic debridement procedures to remove necrotic nasal tissue. Emergency decompressive craniectomy was performed for cerebral herniation. Follow-up cranial CT showed no further progression of the intracranial lesions. However, the patient subsequently developed severe lower gastrointestinal bleeding of undetermined etiology and died on hospital day 22. This case highlights that correction of DKA does not necessarily halt the progression of ROCM, which may continue to cause severe ocular and neurological manifestations. Clinicians should promptly recognize clinical deterioration and assess the extent of multisite involvement.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "fb1afce987792044b467",
@@ -653,6 +702,15 @@
       "date": "2026-12-02T21:14:42Z",
       "summary": "The world’s oceans are in trouble, and that’s bad news not just for marine life, but for the billions of people who depend on it. Overfishing is impacting one-third of fisheries that researchers have assessed, and illegal fishing is one of the major…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "60ac7e1fa041224b087e",
+      "title": "Myanmar Wildlife Vendor Takes USDT on TRON - TRM Labs",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1BrWEJaUEJFNWZFRExBR20tcFdLN3ZTZjg0V0k3TFozUXRsQ0lQTll6RG9rMFFsTENnV3hnUWJjbDdpNzF4QkRlazlfdUs1N1hzMG1ab2ZTdzFCS1JMVTNUd3FaTTAzYjFhc2w4M2hYc1N4V05NcGNaaUR3T294WHZoSGduUWRlcXpZcF96ZVlJQklIbEhzOUFDWEt4UWhaUDc2cjJ3OXVtajdZaFp3RXEyc3V6c3Z6cDZ5dEtxVDZrSFp1SjRfbUMwTQ?oc=5",
+      "date": "2026-12-02T19:00:47Z",
+      "summary": "Myanmar Wildlife Vendor Takes USDT on TRON TRM Labs",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5014,15 +5072,6 @@
       "kind": "media"
     },
     {
-      "id": "3981afd139acf68b1fc7",
-      "title": "Tödliche Klicks: Soziale Medien befeuern illegalen Wildtierhandel - HNA",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWlMeERXZVJISlMtM0VhT0doQWV1cWVIcFNHeXBQbEVpRGlRZHBBLWVCcFlfLUt3WENWRUdwal9teXBZT1ZyVHp1cWE3Q2J2SGJ5LVhhbXk4Vk5xT2djWlhoVlhmV2tZaXYtYWQyNVczTUJnV1QxT2VoWGE3Z0MxQU81TkJCNEFTLWFJN3hfd0VxTUNEaEpZcnBOUF9HRzJkVmtFdGxPeW9pdw?oc=5",
-      "date": "2026-09-06T07:00:00Z",
-      "summary": "Tödliche Klicks: Soziale Medien befeuern illegalen Wildtierhandel HNA",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "470d5290e0403ffd1302",
       "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
       "date": "2026-07-07T00:00:00Z",
@@ -5159,13 +5208,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 10,
+      "count": 12,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
@@ -5183,19 +5232,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 9,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 25,
+      "count": 27,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 50,
+      "count": 37,
       "ok": true
     },
     {
@@ -5213,8 +5262,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
@@ -5225,30 +5274,20 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
       "count": 1,
       "ok": true
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
-      "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],

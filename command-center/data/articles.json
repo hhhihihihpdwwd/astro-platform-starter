@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T17:48:56.894563Z",
+  "generated_at": "2026-12-07T00:08:12.327046Z",
   "articles": [
     {
-      "id": "e8817b9186620fe718a8",
-      "title": "The picturesque California city under siege from the sea: ‘That could come and drown me’",
+      "id": "bc2a9870bd590264c8f8",
+      "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
       "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
       "date": "2026-12-06T16:00:01Z",
       "summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven storm On an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the…",
@@ -100,7 +100,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Der Abstract nennt eine Modellierung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Human-wildlife conflict (HWC) poses an increasing challenge for biodiversity conservation and local livelihoods. Existing studies, however, often focus on single species or isolated analytical approaches, providing limited support for identifying multi-species and spatially differentiated risk patterns and translating them into systematic intervention strategies. To address this gap, this study develops a management-oriented spatial decision framework for differentiated HWC mitigation, using Zhiduo and Qumalai counties of the Three-River Source Region, China, as a case study. The framework integrates MaxEnt-based species-s",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Human-wildlife conflict (HWC) poses an increasing challenge for biodiversity conservation and local livelihoods. Existing studies, however, often focus on single species or isolated analytical approaches, providing limited support for identifying multi-species and spatially differentiated risk patterns and translating them into systematic intervention strategies. To address this gap, this study develops a management-oriented spatial decision framework for differentiated HWC mitigation, using Zhiduo and Qumalai counties of the Three-River Source Region, China, as a case study. The framework integrates MaxEnt-based species-s",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "d5112b1a4a7000a375af",
@@ -4124,6 +4126,15 @@
       "kind": "media"
     },
     {
+      "id": "efa52f0e696efa6ce002",
+      "title": "Weltnaturkonferenz COP17: Einigung in letzter Minute – doch beim Artenschutz fehlt weiterhin der politische Wille zur Umsetzung - ÖDP Bundesverband",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUxWTWpNOTRXTE5SUldwUmdxRjZIWGFZTUpGcWUxbjJJYy04Nld3aTVIQnU3R3JJRmdNMlBGRzBuUG96ZFVKT09pZEpwclVjQ2h5c0Nqa3NUOGFYa1dCXzVrWElIU1lzTWZDTTE5UERPQjB6YkxTUDNpUkFwR1cyZFowb1hKdVZQWmxpWmRDSjNhQnF0QlhDaXVTMzBEY3lWS3dZaFZ5Z0I4R0NIZ3NIdWtjX1hUc2g0?oc=5",
+      "date": "2026-10-31T07:00:00Z",
+      "summary": "Weltnaturkonferenz COP17: Einigung in letzter Minute – doch beim Artenschutz fehlt weiterhin der politische Wille zur Umsetzung ÖDP Bundesverband",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "fa9332c24d3b49780df9",
       "title": "A Rare Case of Coexistent Hidradenitis Suppurativa, Steatocystoma Multiplex with Dorsal Aquagenic Keratoderma: The Elephant in the Room Regarding a 'Follicular Occlusion Pentad'.",
       "date": "2026-10-30T00:00:00Z",
@@ -4173,6 +4184,15 @@
       ],
       "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "316ad5c60a5b443d8a97",
+      "title": "Orang-Utan-Babys in Indien zeigen Ausmaß von illegalem Wildtierhandel - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFFVSklxSkdfQ05HT0hoZFBhTWFJVV9HaFFoTEVlNEdRZlJIaFJYZGtKQmV6RXJxWHV0SUxmbVZpOEV6VTZGT2tmRVVBNEdhLUN5b1BCS1UzWDNuZFVwQ0tKc3lwVkxvaDIxeWVVVTFSMHFpSWZRSWZkMHU0NGdSdXZwU2JBNFI2VHk2SGhzMENyaDNnb05DbU9zUW9PUlhOS3FOWEVxRFAzZ1Y3My1tN0lVR3JxanRQVDlUZXBxdFpEQlk?oc=5",
+      "date": "2026-10-28T09:12:58Z",
+      "summary": "Orang-Utan-Babys in Indien zeigen Ausmaß von illegalem Wildtierhandel The Weather Channel",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
     },
     {
       "id": "06d4f55556b12a2dafdd",
@@ -4688,6 +4708,15 @@
       "kind": "media"
     },
     {
+      "id": "42977f341982f154e19e",
+      "title": "Drei Amur-Tiger in Tierpark geboren – Erfolg für Artenschutz - STERN.de",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0NQNUVubHYyU2NvVHZubTBYdURjU0ZiVUJKWDZGVWlrczlmYm1iTy1kOFlkcFRJNDh5M1hMT09SRWxMY3Eta1hjX202RkoxNGV0NEtkV193VV9CWDB0bEl3NllNMW0xeFdNeEM0dnd1QmE1MHZoV21Ed3Bmd0dpRXNoTUx5c1NjcVJ1ZHl3V21kbkZfYnZNRklrcm4tdTlOZ0gyT2ZfeDVWdEZoWHZhZ0ZsRzB0M19lOGpV?oc=5",
+      "date": "2026-10-02T07:00:00Z",
+      "summary": "Drei Amur-Tiger in Tierpark geboren – Erfolg für Artenschutz STERN.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "e08d4307d83e4a5c741c",
       "title": "Keep an eye out for the illegal wildlife trade - Legal 500",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVERwTU05NHdSa2JCbWN4ejdOeUhlR1FOUXZGVEdMT2JkS2NqNEFGdzdqbEpRTG5XcFI3RUhDWGRxbjZRS3plRzNpU045TzdSeGZEM0x5WGRlVGdyblFBUFF5aHJmaHM4M0ZTNi0wcmN6a2xKeWh6Q2JCZHhRdHM3cUJ1MURqalJuUV9rOW8xdWlrVHUwY2xaYjRIa1lfWXRiSC11RkRQMHhkRE0?oc=5",
@@ -4757,6 +4786,15 @@
       "date": "2026-09-23T07:00:00Z",
       "summary": "Reptiles, gold and money: How Australia is cracking down on wildlife trafficking news - Mongabay",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "3e7a8d4a2da238c528b6",
+      "title": "Schlosspark auf Rügen soll Dorf für junge Mütter werden – Artenschutz bremst Pläne - Ostsee Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMWJUTXRqLXg3TF94TmxsVU9oLWxsNG1KQXFUd2tVQ05LcHdrZlF4TVF2M09WV3cwQ2s1aDZyUThpTFFqZDZzbHE0LWNxSDF1TmlPRVI4OXZLclFzcy12NXltZnhTLVZ2aWt0ellVcnFRbi1VTjNSS2h4ZlFMYUk4QTNYN05GdTZvRUdJOUQxdDRPdTU4N0VKMldnUFF2SjJCOUdaMEpCNDI5cnNJN1dLM1F3RTlfYjNheVRoY3FpSDExUzRIU1FNbkRZaERTa1BUNlc1UzhmdFcwd0tEZlRYSkM4RGNwWUV2dHpyM0NLQ21LZXR3TTdSeXliSjVMdGlQYWRSdVlkenNQLTjSAacCQVVfeXFMUE5teXppTnJnc0NJMTFJNVhMdFNWNEE2azNqMEdvd1FoMFhtczRISWdxVG5jbmpRSk02UzlFZkRiTnBoZjRIUzFwdElVWkdTblRtcEp2a2xoSlFiVHZIeFV6MFRjV2wwWjdQYzBOMTQtZXpXTHVfdTQ0ZDhoNXgtaVdaMUxnWVpTQnRxTjhuc2ItYnJJOVNlc0dHanZoNmdBbnhPSUZPaVdWTHZDOXdRaTZaWGtLMjl1UWJvTDZUYnlNZDNQZTAweWV5YmhEblJRQWpyVnRPZElxU2dDcTI0bzFLbzhsOGEtUlg2YXlOekxVaXNTWG9CLUhKbmFYZ216YmNhLU93enRCcU9sa3dBTmsxcEEtaGZ0NDVnVEtiVTBfa0UzOGZMNA?oc=5",
+      "date": "2026-09-23T02:30:55Z",
+      "summary": "Schlosspark auf Rügen soll Dorf für junge Mütter werden – Artenschutz bremst Pläne Ostsee Zeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5145,19 +5183,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 26,
+      "count": 25,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 37,
+      "count": 50,
       "ok": true
     },
     {
@@ -5169,14 +5207,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -5193,8 +5231,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -5205,22 +5243,18 @@
   ],
   "failures": [
     {
-      "source": "Crossref: human wildlife conflict",
+      "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-06",
-    "id": "aee7bd5ad58eaef641f7"
+    "date": "2026-12-07",
+    "id": "d70d9d6d754c5f9c109a"
   }
 }

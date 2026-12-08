@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T07:39:35.472065Z",
-  "last_successful_at": "2026-12-08T07:39:35.472065Z",
+  "checked_at": "2026-12-08T19:46:39.582716Z",
+  "last_successful_at": "2026-12-08T19:46:39.582716Z",
   "articles": [
+    {
+      "id": "3d1493ba3c45ededd991",
+      "title": "Gemeinden in Kasungu profitieren von nachhaltiger Bienenzucht - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWtWSlFuVXRSME9vOGhVa0NSUlBhOVpzcmxhc0lScnhENV83eTZCRmYyWUhIck9iLVZleGlLcXRJcnBYSTJuSlhIaTlYdlhFeUlTMV9Xejh5RGtjc3NBZk5JLXhEWG01SzBaZ2QydGQ0ZmhDSmlmRF9YRndHYjZVdjhaZHhST2c4OTdMNjlwcTBPeEpnVF92QQ?oc=5",
+      "date": "2026-12-08T16:10:17Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "c8ff5fdc9230709608ca",
+      "title": "Küstengemeinden in Kenia helfen Meeresschildkröten beim Überleben - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1dDT0RjUnlpamtpM1hya3kxRE0yWnBHWGFYTTZNWjNwOGFYV2ZGb3hKc3Y1T3lLdUpDMTZyd0s4b0c1OW5UYXB5aVJyNzJ6Z1dpaHZuemZ5VC1UVG01UXFxMkVucDE3eXJxT2VjaWJ4QjhoSFhkNTZ0Y0oxUEVZZ2VWZGt0bERWV1V5Y2xuUFRsenZGN1ZlUmc5bGZuUQ?oc=5",
+      "date": "2026-12-08T16:09:53Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "10c3b3eb71dd886f300f",
       "title": "What are the high seas and why do they matter? - International Fund for Animal Welfare | IFAW",
@@ -45,7 +83,7 @@
       "id": "02125676d83f57fc3362",
       "title": "DOUBLE the impact for animals this Giving Tuesday >> - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8weDZOamRKRmRORTdiRGs4d21LVS16QmpWelZPNlBUUmphYkkxX3o1NG5PNmZxZno0b2hxSGhvb2FIQ1lKMGlQcEt6YjJhUFVmcEEyc1VJUEgydWlTbWc?oc=5",
-      "date": "2026-12-06T23:39:42Z",
+      "date": "2026-12-07T09:25:49Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1166,17 +1204,17 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 32
+      "count": 33
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 4
+      "count": 7
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 4
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
@@ -1189,11 +1227,6 @@
       "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

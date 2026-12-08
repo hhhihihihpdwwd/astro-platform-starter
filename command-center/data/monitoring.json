@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T21:48:02.000136Z",
-  "last_successful_at": "2026-12-07T21:48:02.000136Z",
+  "checked_at": "2026-12-08T07:39:35.472065Z",
+  "last_successful_at": "2026-12-08T07:39:35.472065Z",
   "articles": [
     {
-      "id": "2904770348b1ea017da5",
-      "title": "Pilot whale mass stranding on Cape Cod prompts rescue effort - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXJkb2l3dWRDTm43UnFRaEkxUkhSVlppU2pDVWZ1bjdWQXVzaTczM0VfMTJqZDJjVXJaUmhIRVZJZmpZakE1d2tjU2t3RlFoMVhrTXd4TUw2RkMtZ1RMbURucEZsSzVXMW0weUVienp0MVd3TGg1dmFSbENDenp0SU51eEE?oc=5",
-      "date": "2026-12-07T20:00:03Z",
+      "id": "10c3b3eb71dd886f300f",
+      "title": "What are the high seas and why do they matter? - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fUTl2VVlMVUlUdmV2eEJjR21CUTBFU3hRWllCZ1NFTnVkUnhnaXZvVG9EdUM2LXphR2VST0JjdkdwcmlvcWkwWlYzTmx6MzduSjNuV092Q05VbGJaaWhzeXdJcEwydw?oc=5",
+      "date": "2026-12-08T01:16:52Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -23,10 +23,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "0c6a6f4d38d196055e42",
-      "title": "What are the high seas and why do they matter? - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05Z0pKakVKZkg0cjZnWXJiclZHMGU3cWNCTDZ2Smc1djdWcDVJRWtxU2dSM2Q4ODlrNXVYUUw2bkJLdVlDXzhNUDMzbEtkdmV3YmRfZmFUb29MNlJNcVpPX3BENUxoWE1vWjBoWW9mQ0s?oc=5",
-      "date": "2026-12-07T18:10:45Z",
+      "id": "2904770348b1ea017da5",
+      "title": "Pilot whale mass stranding on Cape Cod prompts rescue effort - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXJkb2l3dWRDTm43UnFRaEkxUkhSVlppU2pDVWZ1bjdWQXVzaTczM0VfMTJqZDJjVXJaUmhIRVZJZmpZakE1d2tjU2t3RlFoMVhrTXd4TUw2RkMtZ1RMbURucEZsSzVXMW0weUVienp0MVd3TGg1dmFSbENDenp0SU51eEE?oc=5",
+      "date": "2026-12-07T20:00:03Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1166,7 +1166,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 29
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -1175,8 +1175,8 @@
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
@@ -1189,6 +1189,11 @@
       "count": 0
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

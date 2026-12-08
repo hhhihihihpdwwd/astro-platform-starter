@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T21:47:41.312888Z",
+  "generated_at": "2026-12-08T07:38:37.259104Z",
   "articles": [
+    {
+      "id": "d44641a933e2acbe32c8",
+      "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
+      "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
+      "date": "2026-12-08T07:14:38Z",
+      "summary": "Butchers in the Ethiopian capital, Addis Ababa, have typically left unusable parts of carcasses out in the open. Flocks of vultures would then descend on them daily for an easy meal, consuming meat, skin and internal organs that couldn’t be sold.…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5538af17f3cd348c9256",
+      "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "date": "2026-12-08T04:00:58Z",
+      "summary": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "1b66faf7d4d3e3e72007",
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+      "date": "2026-12-08T00:01:44Z",
+      "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a768b7c46f29b5b948d6",
+      "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
+      "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+      "date": "2026-12-07T21:42:41Z",
+      "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older animals play…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "57c26938e1f552c67fa5",
       "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
@@ -229,7 +265,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt Kamerafallen. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Cattle grazing is a key component of agroecosystems, yet wildlife responses remain difficult to quantify because grazing is rarely measured as a spatiotemporally dynamic process. We paired virtual-fence GPS telemetry from 705 cattle with detections from 43 camera traps on a working ranch in subtropical Florida, USA, to evaluate how grazing pressure shaped the occurrence of white-tailed deer (Odocoileus virginianus), invasive wild pig (Sus scrofa), coyote (Canis latrans), and wild turkey (Meleagris gallopavo). We used a hidden Markov model to classify cattle behavior, then quantified grazing across time intervals and within",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Cattle grazing is a key component of agroecosystems, yet wildlife responses remain difficult to quantify because grazing is rarely measured as a spatiotemporally dynamic process. We paired virtual-fence GPS telemetry from 705 cattle with detections from 43 camera traps on a working ranch in subtropical Florida, USA, to evaluate how grazing pressure shaped the occurrence of white-tailed deer (Odocoileus virginianus), invasive wild pig (Sus scrofa), coyote (Canis latrans), and wild turkey (Meleagris gallopavo). We used a hidden Markov model to classify cattle behavior, then quantified grazing across time intervals and within",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "608c4fa22f0c34b457e7",
@@ -5384,13 +5422,13 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 19,
       "ok": true
     },
     {
@@ -5408,7 +5446,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 28,
+      "count": 26,
       "ok": true
     },
     {
@@ -5420,7 +5458,7 @@
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 9,
+      "count": 8,
       "ok": true
     },
     {
@@ -5432,14 +5470,14 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -5450,34 +5488,20 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
+      "count": 1,
       "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "id": "d70d9d6d754c5f9c109a"
   }
 }

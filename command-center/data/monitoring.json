@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T04:44:27.386732Z",
-  "last_successful_at": "2026-12-09T04:44:27.386732Z",
+  "checked_at": "2026-12-09T18:53:13.650932Z",
+  "last_successful_at": "2026-12-09T18:53:13.650932Z",
   "articles": [
     {
       "id": "3d1493ba3c45ededd991",
@@ -843,10 +843,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "305adfc3939d24c8795a",
+      "id": "7b4c26158b2eef4c9218",
       "title": "The conservation trilemma across Africa's landscapes - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qa1NDUGVCU3RrTERERzh6aWtRU2RXdjZhTnFDQi1hMzI4Nm1WTU9JQUtqRVBYQllINWtFajZiYmozT0s2VFBRczhtbFpEYnYwZjlJeUhMZzRxaG50RUdyMGdpQllKX0pnLW9JYkVwemhDR1pLLXNwX2piOA?oc=5",
-      "date": "2026-11-16T19:44:37Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ja3Z5NjJxWXBrWGpxSF9pZ0E5T3I3Vl92UDRuMjZPcFhpV1J5R2VDZUQzbEs5azFuNVhrZ1lONlY4dG1yUXJVS01zWmh3cUg2U2JaanZaZXYzMnkwNGJmVTVDWGgzLUVnZk5zTGhXZjMyZUlqdWZ2WTJOSQ?oc=5",
+      "date": "2026-11-17T02:02:18Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -856,6 +856,7 @@
       ],
       "origin": "IFAW-eigene Meldung",
       "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
@@ -1224,7 +1225,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 32
+      "count": 33
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

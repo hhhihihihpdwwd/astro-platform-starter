@@ -1,7 +1,187 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T04:44:16.683893Z",
+  "generated_at": "2026-12-09T18:52:42.875680Z",
   "articles": [
+    {
+      "id": "45db4f5ea50c136e760b",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T16:15:16Z",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "78b286b661664e2e02ce",
+      "title": "Women ranger units in Zimbabwe, South Africa partner to share experiences",
+      "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
+      "date": "2026-12-09T14:42:58Z",
+      "summary": "Two women-led antipoaching initiatives in Southern Africa — Zimbabwe’s Akashinga and South Africa’s Black Mambas — have partnered to make wildlife patrolling more effective. In a statement issued Dec. 4, the groups announced a collaboration that…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5dfdb9f046686697b674",
+      "title": "In Brazil, restoration projects helps communities lead on conservation",
+      "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
+      "date": "2026-12-09T14:00:39Z",
+      "summary": "Only the eldest in Tutóia remember the lushness of the mangroves and the wildlife beeming within, before the forests were largely cleared to make way for salt production in the early 20th century. Maria Elena Vieira lives in the municipality on the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "f37975c4d33acba3fb50",
+      "title": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’",
+      "url": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
+      "date": "2026-12-09T13:07:55Z",
+      "summary": "In early September, employees at a post office in the Southern Brazilian state of Paraná came across a strange piece of mail: plastic boxes containing three corn snakes, a species native to the U.S. In recent years, exotic reptiles, those living…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "11277795670d3108b176",
+      "title": "Can blackouts happen underwater too?",
+      "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/",
+      "date": "2026-12-09T12:45:21Z",
+      "summary": "Scientists have identified a new threat to the oceans: dark waves. Marine dark waves are sudden, yet intense, bouts of underwater darkness. They are caused by a wide array of reasons, exacerbated by global warming and are dangerous to marine…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "74369cf42145fd30995a",
+      "title": "Fröttmaninger Heide: Schweres Gerät im Einsatz für den Artenschutz - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeWRhVm9zTEhVUF9QOGZpZFo3Y3BMWXdxVjlZUnNQZkt2ZV8xdjdkNllYUUVEQmc3QzBiMzJHV0tQbzhEekNORzZ5YzZzRG9rWC1helVNU0pXTWxoV0QxLUVGNDBYRUtLdFJSU0VHb3VYUWVvYlVNd3dRVmNBX244b1dHV3piVnM5OWNWUmt4bHlQY1k4NGRiUy1BNFVMRE1XSlRQUGI3akRRcUw3dm1sbndNRkJBYkdJRVZPOXR0QkNHdC1ZUUN4Z2s5VXBVMVBiNUhka09FTmNCOG11ZlE?oc=5",
+      "date": "2026-12-09T12:40:28Z",
+      "summary": "Fröttmaninger Heide: Schweres Gerät im Einsatz für den Artenschutz SZ.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "2077fb9b12854f23f10b",
+      "title": "Gemeinsam für den Artenschutz: Erfolgreicher Gelegeschutz zur Erntezeit - Kreis Warendorf",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORU1CcGZTMm1BNXhXQTZsdzdUcWFOSnMyZjJEOG1vRkxfODMyeEJKVWlIQzdzNVN0UHpvbF9WenFlMUhGTUg3WkVwZ08tYWlLYUZ6SzdBbGRwb2pxVGpVc3JKVk1HYmpGR3BhVGMtdnVuWHkwMW1JYURjRHkzUXl6NENNX2VpTEE?oc=5",
+      "date": "2026-12-09T12:18:29Z",
+      "summary": "Gemeinsam für den Artenschutz: Erfolgreicher Gelegeschutz zur Erntezeit Kreis Warendorf",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "bf507fe41b6df674cf4b",
+      "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
+      "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
+      "date": "2026-12-09T12:00:58Z",
+      "summary": "In 2017, researchers mapped the chemical makeup of Peru’s Andean-Amazonian forests using aerial scans, providing an in-depth look at how these areas differ and function. Now, a recent study has used that work to enable a far better understanding of…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "75717eb801f453dc24cb",
+      "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
+      "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
+      "date": "2026-12-09T11:35:56Z",
+      "summary": "Two commercially harvested species of sea cucumber may live decades longer than previously known, according to a pair of recent studies conducted in the Great Barrier Reef. The findings of the two studies, on the leopardfish (Bohadschia argus) and…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b48614b76d7d4e7af12d",
+      "title": "Nationalpark Hohe Tauern: Rund eine Million Euro für länderübergreifenden Artenschutz - MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUhYNlN2Q1F2WXlSMnRHcU11ZmpYbFVZTjlDcmd1aXgweGpFdDhkei13RHdQeUNWazZ3YmVGQ21NQTcwVFVOZ0NBb0FLS05YNzNWSTZNQ0RLZzNLNnQyc1k3cWRiTFFISU54a0pOdTlHRldiNmpIVU85eDJtMmVST21FQ1U3MDgxTmgxXzFBYnBFZ3dQaTRSYzlNOGlvNVB4NFR2a1NRRVQ2UndHQ1c4b0Q1elZ0SHdrZmc?oc=5",
+      "date": "2026-12-09T11:34:54Z",
+      "summary": "Nationalpark Hohe Tauern: Rund eine Million Euro für länderübergreifenden Artenschutz MeinBezirk.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "5d66ccd6e1e7c69451c2",
+      "title": "Bebauung ehemaliges Hallenbad-Areal: Artenschutz erfordert Maßnahmen - Schwäbische Post",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmNWNGVkVy1SMndBaVFsNTdCT1BGeTJ5RW42bWh4S2Jwc25pSGd4LUEzemYxaHlqaDh2R0hTZFhtRjJ6Zy1wcldBNXZjU01OWndFQTR5ZjhGQUM0TFRJQi0zVzNkSk45NEJDV0x2RGhHVFVadFJVTlJSd3V2R19lNXlINjhUUG9QTkZ4ZmlMbkcwTmFnakstQ1Y3SjZQeUhPLXhFdGVuT2tLMXN4clpzRXVDV3d6Vl9lNFFoZXhMWC00cmNNWDJxcWt2dXdSdw?oc=5",
+      "date": "2026-12-09T10:00:00Z",
+      "summary": "Bebauung ehemaliges Hallenbad-Areal: Artenschutz erfordert Maßnahmen Schwäbische Post",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "06d9f592464f8b94352d",
+      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
+      "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
+      "date": "2026-12-09T09:27:20Z",
+      "summary": "Surprising many officials attending a government meeting on Nov. 19, the Ministry of Fisheries and Livestock of Bangladesh, which is not mandated to oversee wildlife affairs, proposed a new law to legalize commercial farming of varied wildlife and…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "c7103f20b3de1769aa8a",
+      "title": "Nationalpark Hohe Tauern investiert kräftig in Artenschutz und Forschung - osttirol-heute.at",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXhfcTYtenlxS3N0Mkt5NXNFU3A1U0N6QjI5aUFGdnl5VnNFWHEyTGF3aklqVGFvd2JKWkFQMXpFdnBsSDBUYmNCZkdTMExwQWtKVkxVaENlWGFhT3Npc09IcDRPOEVQb1NkY3lSdDhjX0xWNk5MaVBSaktEc2U4djMzWFhmT2JHTUZJV3d1UzVNZ05kYlh2QkladWdzd3hqaVdiODcyTXRsWGhwdF9tdzNYS0JTYXZZMDJqZDJyMkJXUQ?oc=5",
+      "date": "2026-12-09T08:51:00Z",
+      "summary": "Nationalpark Hohe Tauern investiert kräftig in Artenschutz und Forschung osttirol-heute.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "702712ea8e8c9b4b806a",
+      "title": "Nationalpark Hohe Tauern: Millionenbudget für den Artenschutz beschlossen - MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSW5SQkZQQVBfNERyeEZ3OFEwWC15ZFljNUJBUGlFb3UxSUh6Yk96Qzl6VzFyTGg3ejBzclc3NnJONm52aGQ3dzk0cVJSRXh1amFYYmRnZTZnQUJjTmdsTDJZcFNRN0M1ZHFva0w4djFXbzM5aXA5ZTVlLTlIMmxwTHBXVXpFaVNWbnRiM1hpUE9JTXRWLUV2OXBJalc0VEQybFFqWg?oc=5",
+      "date": "2026-12-09T08:36:02Z",
+      "summary": "Nationalpark Hohe Tauern: Millionenbudget für den Artenschutz beschlossen MeinBezirk.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "ad88b4473046220e5960",
+      "title": "Council agrees targeted changes to simplify fisheries and aquaculture funding and support fleet modernisation",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/council-agrees-targeted-changes-to-simplify-fisheries-and-aquaculture-funding-and-support-fleet-modernisation/",
+      "date": "2026-12-09T08:05:00Z",
+      "summary": "Today, member states agreed the Council’s negotiating position on a set of targeted amendments to the European Maritime, Fisheries and Aquaculture Fund (EMFAF) regulation.",
+      "source": "EU-Rat – Pressemitteilungen",
+      "kind": "policy"
+    },
+    {
+      "id": "f279601463d2c98ec3b6",
+      "title": "Nationalpark Hohe Tauern stärkt länderübergreifenden Natur- und Artenschutz - OTS.at",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDVpTFZhMEkxLTFPNnlDZHVHcDJ6YTg2TVlvU09mS1I3eDNxUlNrYTE3UnR2c2pwSzJmalExSjhweWl3NnlScVA1WU9MdTNROF9CNnowTnlhTkZuUnVLLXNKaVZ3OVlNTG90TjcwbjN1alZzWGNLdWxEU2h4ZTlac3BLenZRREM2eDl6OHVrdGlvZTdlU19aU0VpMHBsc01CSTZmR09TbmVqZW5KYjBab3JtMzFTQzlxMVBjS041SnFYcWZ3RnBaaVFmbVY1dnM?oc=5",
+      "date": "2026-12-09T07:00:33Z",
+      "summary": "Nationalpark Hohe Tauern stärkt länderübergreifenden Natur- und Artenschutz OTS.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "a1f418b52691ef7e70bc",
+      "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+      "date": "2026-12-09T07:00:02Z",
+      "summary": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rules They don’t build many houses when the price is high, in case it depresses the market and reduces their margins. They don’t build many…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "8c239cf3c0577ab5d27f",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T06:04:41Z",
+      "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "e23f2b55b970feb535ea",
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+      "date": "2026-12-09T06:00:02Z",
+      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "98226aeaa10a7c5ccab9",
+      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+      "date": "2026-12-09T05:00:04Z",
+      "summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather ​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "4b3a08782e92a48fbcd5",
       "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
@@ -37,6 +217,15 @@
       "summary": "Australia’s science agency once more finds electricity from solar and wind is the cheapest option – but the data is yet again being cherrypicked Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Twice a year –…",
       "source": "The Guardian – Environment",
       "kind": "media"
+    },
+    {
+      "id": "cb3729cc114e8eff0324",
+      "title": "Higher animal welfare standards in the EU",
+      "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en",
+      "date": "2026-12-08T23:00:00Z",
+      "summary": "The European Commission has proposed measures to raise standards of animal welfare with a ban on cages for poultry and on the mass killing of day-old chicks.",
+      "source": "EU-Kommission – Nachrichten",
+      "kind": "policy"
     },
     {
       "id": "a98116ffb56aaf0f073c",
@@ -341,6 +530,15 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHc0OGhodkQtaV8xVF9ZbVdncDdWNkRfbzA3ckpzaGFCSlZxWldHd2p3QWtqN2hVZDl3WUxabm1YQW8wVXdzU1p5ci1tXzBHY05JbldQS21FTjFfbm5WX3lsdUE0XzRKWV9mN1o3RWJFVzYyTzhwR051U1VFWW9Ha1NfY0ZhMXRWQXJMMzU2OG04OTRKZWVqZU1Bd3BraXQ0dFdWQ0pNUF8wZ2hQV1E?oc=5",
       "date": "2026-12-07T09:03:45Z",
       "summary": "Freising: Wie sich Artenschutz und Klimaschutz vereinen lassen – Weihenstephaner Wissenschaftler zeigt Lösungen SZ.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "58fe00a671681fc8a374",
+      "title": "Kirchentür auf für den Artenschutz - NABU Baden-Württemberg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1JwRG9nNHY2bTNNTVF0alNNTGRUeGx2Wmt1TW5jdWRJdE9rSHBjQnM4RFl1a2tTRDlfVk5hMGFtOUhxTHEzQ2FxYi0zWkZXWGwwekdyRmtnMGVDbjNSSVA5U0liNGZnYURqWTNRbzc4UG45NVRGeWtCTzB1MGVNaTJsVkpWNU9CZUxLdG1kV3MtNkFORHljYnlKRmlqQQ?oc=5",
+      "date": "2026-12-07T08:32:43Z",
+      "summary": "Kirchentür auf für den Artenschutz NABU Baden-Württemberg",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -2565,15 +2763,6 @@
       "kind": "media"
     },
     {
-      "id": "1af7f2382229a35675ed",
-      "title": "Stopping wildlife trafficking through Ethiopia’s busiest airport - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSk9Hd0U1TkF6bUg3NUR2MDFhcXhZNzVKNm9yb09xVGZyT0FXeTFhNGE5UDZsZHctOGlPYU5RbUM1V3Fzc1pUX0d2SnFFQjJRQ0cwa3FpcC1RMlh2R3ZoZTB4MU8xc3A4Tll2c3VqS0RnaUVDSU9reTVOVXdhbWJYaWJkOXN4TXNuTEwxYTNFbi02MkdfZ0Jr?oc=5",
-      "date": "2026-11-25T05:35:01Z",
-      "summary": "Stopping wildlife trafficking through Ethiopia’s busiest airport International Fund for Animal Welfare | IFAW",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "792512c4167fd92b46b5",
       "title": "White tiger cub rescued from illegal wildlife trafficking calls San Diego home - NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUG81U3p1SE9VMmluY3phRDhMSG9VZ3U0SWNkd0xHd3N5R01NaGhGN2J4ZTRZRGZua2luSFpwZm80SHZSZmpJX0Q4bGtEMENlV3VPeTIxeDVZeUtxTWFacVRGRGgtbl9iVHpPckZjcE13dzdvMVFtdVlldnhSRmlaTlIzR1RkQi1vMkpHUkV3bTZDUHpZUFlvTnhUaFJXVWxUczlQci1mUVdfWmFzMHBSU08tWGhIMlJLemdkWlpENHQ5Q1dDaUZDS09Nbw?oc=5",
@@ -2808,15 +2997,6 @@
       "kind": "media"
     },
     {
-      "id": "824aab51f27cb0fc101f",
-      "title": "How investigators dismantled a major Africa-Asia wildlife trafficking network - Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmxaYmZGSTJtSndSVHVBLW9mRmcyMTBsN0ViRlBCeUdrUV9xbzdGekdDXzhjMGNkZ3Y4NnFiWWdocUk2Rnp3d0pFWjAwUEYtNHpQR2NPSkJ5OHhXY09xcHZHUGQxV29vek5mdlhabjc3cE9pYkdMMHZQZmJtZkhCSGZyV0s3UEZZd2RQaGtaS1dvSDAxR1NJbTAwZmhMZ2hHbi1GWkYzcGlWQWh4enRDV2xjRXh6VjZ4NDRzanI2a1lSRmc?oc=5",
-      "date": "2026-11-24T12:53:55Z",
-      "summary": "How investigators dismantled a major Africa-Asia wildlife trafficking network Mail & Guardian",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "1f3b76ebd94701099677",
       "title": "Global marine conservation gathering seeks solutions amid mounting ocean challenges",
       "url": "https://news.mongabay.com/2026/11/global-marine-conservation-gathering-seeks-solutions-amid-mounting-ocean-challenges/",
@@ -2886,6 +3066,24 @@
       "date": "2026-11-24T08:22:04Z",
       "summary": "Coexistence and Resilience: IFAW and \"All Access hosted by Andy Garcia\" Detail the Future of Habitat Protection StreetInsider",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "e5595b030904f7ee75ac",
+      "title": "Stopping wildlife trafficking through Ethiopia’s busiest airport - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVngwRElYUFRIS1JxbXhoX2U2RFdFbEtIZ3pPbUhoSjBTcF9xY3hVV0dySm8xM2E2Q3hZYWVvVG1JQ09DWjBSZzY5VDBCdWV3VUZlbXo4Zm9IeDBUMHJDMS1EUzVZT2dTeTVYQ0QzaGd3amljZngydWR6ZkdBWk83UmhpOHp1YkNqYmxEODBMTVFZT0Y4UHRGY1pzNA?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "Stopping wildlife trafficking through Ethiopia’s busiest airport International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "824aab51f27cb0fc101f",
+      "title": "How investigators dismantled a major Africa-Asia wildlife trafficking network - Mail & Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmxaYmZGSTJtSndSVHVBLW9mRmcyMTBsN0ViRlBCeUdrUV9xbzdGekdDXzhjMGNkZ3Y4NnFiWWdocUk2Rnp3d0pFWjAwUEYtNHpQR2NPSkJ5OHhXY09xcHZHUGQxV29vek5mdlhabjc3cE9pYkdMMHZQZmJtZkhCSGZyV0s3UEZZd2RQaGtaS1dvSDAxR1NJbTAwZmhMZ2hHbi1GWkYzcGlWQWh4enRDV2xjRXh6VjZ4NDRzanI2a1lSRmc?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "How investigators dismantled a major Africa-Asia wildlife trafficking network Mail & Guardian",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3726,11 +3924,11 @@
       "kind": "media"
     },
     {
-      "id": "cf403857590b45eed359",
-      "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report - news - Mongabay",
+      "id": "58b03183a390d06872c5",
+      "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnZsMUFvS0ttMEo1aHpOYUpDZWkxWjdyc3FON2xvQlRBanBTRlhDRmwtamhUWGlLV3RSSGNUaEhDa3NzQ2ZTNjIxZUJVMWNGTGdwSmZqVnN0LWFYOWFfSFgxN2hfQnJKNVhINl92dncyMlNBMHZUUHd0b1JKSkluRWNmSGpXbVNQVkRjU1N1dF9MZ0Q1ejBBNVdFbDQxc0FsN2xYRWxzWlFHWW44aWUzWVA2RdIBuAFBVV95cUxOdmdtZVEydVEtczdfWmVib2lxOWpOZngzeEJmckFBSkd2VlRmdXB0c3BiTTZPWFZ3SEtDNWRDZFVVTmdjUzJuMEx6T0tDZzREVkIyVWRRVmR3U1ZoeVFVNUpsTGRkRUtGdFBJMWluVzRPSmJBNm55SHJUbUFqTlRPNF9LNzJsSGxYRjF3QUlvNzdYZ1lWbHNfQktaVHp3cXNpcjhyVlE2Nnl4VXVteWV2c2J5VzI0aEZf?oc=5",
       "date": "2026-11-18T08:00:00Z",
-      "summary": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report news - Mongabay",
+      "summary": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report Mongabay",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -3849,15 +4047,6 @@
       "kind": "media"
     },
     {
-      "id": "8f81816a17856dff8575",
-      "title": "Indonesia urges international action against wildlife trafficking - ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDVFazFpYWp0bjRtczI0LVNHVGZzTHhPRUVFMWV2X2szNndTNVV5X2xOQ2t1UEtrb1JOQUFJQnBERmpmbmxRRlU1NExzSjc4QXN5Uks2dUhNVWZWQzVOemRFUEZ6NGkwal8yRndWX3NDWGd1VTB6aGZjcW5PdXJseDllVVF5aFdzbW9BZXNLVnJadk9aZy14N0FSWDFvUktTcDZveEF30gGrAUFVX3lxTE10SEdyNlB2SXE3d0FPTlFFYzQ1R1R6N01FTlpzVzRsT1Y4RGItRXIwUm5SSUF3azdfVjhNNHNNZGI2VHU4bkdGLTA2M1UxNm52SlItRllHS2piM1ZBV081bDQyT0pFTTRjR2lJeFpOamJVdTFycWY0eVE1Qld3QkZPdHVJWHFzZ2xvTjJoa0oyVEZlbXo3ZGg1anVxQjg1eHhPbm51VEJVODhVSQ?oc=5",
-      "date": "2026-11-16T15:23:06Z",
-      "summary": "Indonesia urges international action against wildlife trafficking ANTARA News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "2c4c6b6483697e8028c5",
       "title": "Working in Cape Cod’s waters, he saw an unusual clam. It was the start of an invasion",
       "url": "https://www.theguardian.com/environment/2026/nov/16/cape-cod-invasive-manila-clams",
@@ -3867,12 +4056,30 @@
       "kind": "media"
     },
     {
+      "id": "8f81816a17856dff8575",
+      "title": "Indonesia urges international action against wildlife trafficking - ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDVFazFpYWp0bjRtczI0LVNHVGZzTHhPRUVFMWV2X2szNndTNVV5X2xOQ2t1UEtrb1JOQUFJQnBERmpmbmxRRlU1NExzSjc4QXN5Uks2dUhNVWZWQzVOemRFUEZ6NGkwal8yRndWX3NDWGd1VTB6aGZjcW5PdXJseDllVVF5aFdzbW9BZXNLVnJadk9aZy14N0FSWDFvUktTcDZveEF30gGrAUFVX3lxTE10SEdyNlB2SXE3d0FPTlFFYzQ1R1R6N01FTlpzVzRsT1Y4RGItRXIwUm5SSUF3azdfVjhNNHNNZGI2VHU4bkdGLTA2M1UxNm52SlItRllHS2piM1ZBV081bDQyT0pFTTRjR2lJeFpOamJVdTFycWY0eVE1Qld3QkZPdHVJWHFzZ2xvTjJoa0oyVEZlbXo3ZGg1anVxQjg1eHhPbm51VEJVODhVSQ?oc=5",
+      "date": "2026-11-16T08:00:00Z",
+      "summary": "Indonesia urges international action against wildlife trafficking ANTARA News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "03ab7309060eb12a326f",
       "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
       "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "6fac7bc16f91609d472d",
+      "title": "How wildlife trafficking fuels money laundering, organised crime in Nigeria - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGlTVzZoc3pRU0lSOU9uOVlGTWV4WnVEbjZOTGszMXNHWkw4OHlhU2YtLVNmSVdIR0xsTVpadFEzSXJPMnpWaG5USEdDZVBteXJITEVPRXgxbi1YTlBIVkM1LWNXZS1FUkZybGV6V0gyOW1uSkhJd3oyNF9RUUFMVjExTlVzb2lSbC1TZEZzbEx0dVlETUpxZXJlaEZTaUwyM2FTRGs3dw?oc=5",
+      "date": "2026-11-16T08:00:00Z",
+      "summary": "How wildlife trafficking fuels money laundering, organised crime in Nigeria The Guardian Nigeria News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -4072,6 +4279,15 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Background: Panama is recognized as a global biodiversity hotspot; however, little is known about the genetic diversity patterns of Toxoplasma gondii in wildlife. This exploratory study evaluated the allelic and haplotypic diversity of the alt SAG2, GRA6, and Apico markers using wildlife tissue samples; additionally, it compared the genealogical relationships between the identified variants and a defined panel of reference sequences. Methods: Amplicons from each tissue sample and locus collected from 13 wild animals were analyzed using Sanger sequencing. The resulting sequences were then examined using NeighborNet networks and unrooted Neighbor-Joining trees. Results: A total of 162 sequences were generated for each locus. The alt SAG2 variants clustered with reference alleles associated with T. gondii types II and III, whereas GRA6 variants clustered with reference alleles associated with types I, II, and III. The Apico fragment did not separate the type I, II, and III reference sequences. Multiple sequence variants were recovered from several sets of clones derived from the same tissue. Conclusions: The genetic variation detected in Panamanian wildlife comprises a heterogeneous set of T. gondii sequence variants associated with archetypal clonal variants and with sequence variants described in geographically distant regions. These findings suggest that the allelic variation present in the analyzed wildlife is not restricted to the regional context but is part of a broader pattern of T. gondii diversity in the Neotropics.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "7e21b80a3ae2df3b0a2a",
+      "title": "Artenschutz - Laborjournal",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cmlveC1vMEFnbHdLeHVScHI1Y05HYjFBdk1aQkZqU3NNVVJTX3NkREZpU3k1Z2t3VVhac3F3Mk9DNHFvQXRVUDB1dnQ4ZDVFQV9Db3JiaUlucVJienc?oc=5",
+      "date": "2026-11-11T08:00:00Z",
+      "summary": "Artenschutz Laborjournal",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
     },
     {
       "id": "a6ee0eaa5091671684d0",
@@ -4493,6 +4709,15 @@
       "kind": "media"
     },
     {
+      "id": "71d71c9cf060a71fbc58",
+      "title": "Aktionsplan soll Artenschutz beschleunigen: Biodiversitätskonferenz endet mit Teilerfolgen - Tagesspiegel",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXViYjEwRXVEcmJITmF5eElOa3NRUkxZZXlzSW5vWFBtY3lNTjdhWnJSaENiQml1RzFuVktNLTlaZC1aTnQyZmxyTjluVG80YjNSeWlQNWhKTFVneXFQaDFtQUx3SldlZE1DS1k2V2puX1RjNTVwV2prNHhjYkJ4cFBaX1VZd0tsME05R2V3VExtOWxaVm1RcHkya1BfYVJ5eGhaVFFIbUJPQ0swaXRJMV9JcTFmS1BFTEE?oc=5",
+      "date": "2026-11-01T07:00:00Z",
+      "summary": "Aktionsplan soll Artenschutz beschleunigen: Biodiversitätskonferenz endet mit Teilerfolgen Tagesspiegel",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "2226a492ce53cbdd28d4",
       "title": "Primer on human-wildlife conflict misses the full picture.",
       "date": "2026-11-01T00:00:00Z",
@@ -4811,6 +5036,15 @@
       "date": "2026-10-21T07:00:00Z",
       "summary": "Artenschutz, 150 Jahre Straßenbahn und jüdische Literatur münchen.tv",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "3a91951b630a3bd0a0ac",
+      "title": "Over 9,000 turtles seized in six years amid illegal wildlife trade - The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUEQya2tGQ1BhY0w4RGpiWWstNDdHb3lvOG4tUEtnSGNnNG9BaG5qNHJ5LURLM2tKWHM1eHpfd0JZLWxPTXNOYkNfdjdFYmd4OEcteU5JVkQzSE1ka1dKUG5HX0NzaUVUOFhyMkdyUUF4Z1QydHdZdThCUWVkSUZOeVhGQlpSNEtZbDJveFQ2dTJmZWUtbmZmUUl6cTlSWEJuenNwTE9PQjlqb2VDZEVpMmt4OVlvbmNmbDlXQ3hxblVsRHBDeG01YkZB?oc=5",
+      "date": "2026-10-21T06:03:06Z",
+      "summary": "Over 9,000 turtles seized in six years amid illegal wildlife trade The Daily Star",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5255,11 +5489,11 @@
       "kind": "media"
     },
     {
-      "id": "7e8ff895e866ca67c1b7",
-      "title": "Reptiles, gold and money: How Australia is cracking down on wildlife trafficking - news - Mongabay",
+      "id": "d3c8d0ce36cc29338b4b",
+      "title": "Reptiles, gold and money: How Australia is cracking down on wildlife trafficking - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHRJLTR2MmxkRF9kTS1NeTBQR1BYbnVJZjhkWTV6MEx4VkVwYXlNdktZajRHc2U2bVFVVFpVMFNzTDRROG9nUmhxVUZULV9iMWJYbGhidnJwZXVfV01Ud2VXZ1haV1FHaEY4dEMyeTZ2ZWxyX3NBVDBXSzFrX3RDT0Z6N3ZUemNuMVJUS2RhYzMtajlqRHpyX3lnX3Y3NnZfTjY1T280b3dxWnVuSFBwYWpaVdIBuAFBVV95cUxPNGxFNW5EbGZLWFpGWGdhTVozU0k0WXVhdDJYRnFZMk9fUWtUTnB5LVVuTE9oVFBLT3ctWV9zaE9KamtkelFCa015c1pNQlA1UFVyd1FRZkFkTGp4ZzdLWlA1YWM2ZDZoVEJiZktsMXV3T0FJam9xT3RWb3BSLVhDQng2VkxJWE0xUlFaRmU4WHc4U3N1bkNNN2JtQkFfTUF5ZXY3ME1jVFUzUDhqVzFBek53Y19uNlJ0?oc=5",
       "date": "2026-09-23T07:00:00Z",
-      "summary": "Reptiles, gold and money: How Australia is cracking down on wildlife trafficking news - Mongabay",
+      "summary": "Reptiles, gold and money: How Australia is cracking down on wildlife trafficking Mongabay",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -5607,37 +5841,37 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
       "kind": "policy",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
       "name": "EU-Rat – Umweltrat",
       "kind": "policy",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 7,
+      "count": 9,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 20,
+      "count": 18,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 19,
+      "count": 20,
       "ok": true
     },
     {
@@ -5649,19 +5883,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 9,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 26,
+      "count": 43,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 41,
+      "count": 47,
       "ok": true
     },
     {
@@ -5685,8 +5919,8 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -5697,20 +5931,26 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 2,
-      "ok": true
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
-      "ok": true
+      "count": 0,
+      "ok": false
     }
   ],
   "failures": [
     {
       "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: elephant conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: illegal wildlife trade",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],

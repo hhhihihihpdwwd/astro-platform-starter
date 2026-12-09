@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T19:46:31.885711Z",
+  "generated_at": "2026-12-09T04:44:16.683893Z",
   "articles": [
+    {
+      "id": "4b3a08782e92a48fbcd5",
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "date": "2026-12-09T04:31:29Z",
+      "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague,…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "72e2ed02876f5157dd9a",
+      "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
+      "date": "2026-12-09T02:51:16Z",
+      "summary": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email, free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "3a77ef9624b5809382db",
+      "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+      "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+      "date": "2026-12-08T23:25:15Z",
+      "summary": "In southern Pakistan’s Sindh province, few riverine species carry as much cultural and culinary weight as the palla (Tenualosa ilisha), a migratory shad known across India and Bangladesh as hilsa. Every year, adult palla enter the Indus River from…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "cfcfcd5cf881c592cded",
+      "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+      "date": "2026-12-08T23:00:51Z",
+      "summary": "Australia’s science agency once more finds electricity from solar and wind is the cheapest option – but the data is yet again being cherrypicked Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Twice a year –…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a98116ffb56aaf0f073c",
+      "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+      "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+      "date": "2026-12-08T22:03:27Z",
+      "summary": "The global United Nations Water Conference is underway in Abu Dhabi through Dec. 10. While this year’s edition of this gathering won’t produce substantial frameworks, my guest on the Newscast says subsequent gatherings could offer a road map that…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6e627f01f585a8b1635e",
+      "title": "New ‘blind snake’ species honors an enslaved woman who helped restore Rio’s forest",
+      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+      "date": "2026-12-08T20:38:13Z",
+      "summary": "Under the soil of Rio de Janeiro’s mountains lives an animal that looks like an earthworm, has a skeleton, and can barely see. Scientists have named it Maria. Siphonops maria is a new species of caecilian, a group of legless, burrowing amphibians…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "be7bfa48dc01b0e43f48",
       "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
@@ -48,21 +102,21 @@
       "kind": "media"
     },
     {
+      "id": "40629d743e2cca5cc712",
+      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZTVxTDQzSm1XZjNFQWJjd2JPeGRDc2lNQkJBYWFMM1IyS0FSMWw0dTFzbFE3MDZuZGY2TklTVktPcVNfd1dBN3E1RWs2TkFLblRMNXBUUVBvZlByaTFKamtvUkdKaHF1d1p6b0FmOFZaejlWQk0zdXEyZkd5b1FSVGdBaTdlTDBZc3FEZDlmSEoxZTBxWlM3VjVLU1BtaEh6ZmRLZC1uU0x4bGQ0dEw2OEFMQ2ZHUkFBMzlEemVKTkN4blNHZ1l4alhJa2xhNEVjcHFXWTlBZUQ0ajhRWTNFMHRjWUdLM0tpaHh6aDlTc3drbjQ?oc=5",
+      "date": "2026-12-08T14:05:17Z",
+      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "9d37aa9c7da6547948ca",
       "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
       "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
       "date": "2026-12-08T14:00:43Z",
       "summary": "Strong and sustained law enforcement actions against wildlife traffickers in recent years have disrupted the illegal jaguar trade in Latin America, making it discreet and opportunistic rather than open and an organized crime, according to…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "40629d743e2cca5cc712",
-      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZTVxTDQzSm1XZjNFQWJjd2JPeGRDc2lNQkJBYWFMM1IyS0FSMWw0dTFzbFE3MDZuZGY2TklTVktPcVNfd1dBN3E1RWs2TkFLblRMNXBUUVBvZlByaTFKamtvUkdKaHF1d1p6b0FmOFZaejlWQk0zdXEyZkd5b1FSVGdBaTdlTDBZc3FEZDlmSEoxZTBxWlM3VjVLU1BtaEh6ZmRLZC1uU0x4bGQ0dEw2OEFMQ2ZHUkFBMzlEemVKTkN4blNHZ1l4alhJa2xhNEVjcHFXWTlBZUQ0ajhRWTNFMHRjWUdLM0tpaHh6aDlTc3drbjQ?oc=5",
-      "date": "2026-12-08T14:00:18Z",
-      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2124,15 +2178,6 @@
       "kind": "media"
     },
     {
-      "id": "1897ef40b5ecc771bdb4",
-      "title": "A new AI tool could help fight online wildlife trafficking - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnlwcERpQ2RlY3pvMFBEc3FoRlhnb2hTNC1FVmNUR3ptR2JXZ1Ztc1lOb3lJaE5odFVFcEJEaWE2RGZ3X19zLWtBMG9JemxBYVp3MEJwTFdDeWRJMlRCY0VfazE2Qlk5VTQtdDRPYmVxNDhaMTh1bTZ1dTdPSHpRWWQ5dE5wcDAydFlsWnQ5ZG9QWUk?oc=5",
-      "date": "2026-11-26T16:10:55Z",
-      "summary": "A new AI tool could help fight online wildlife trafficking Earth.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "2b0f24d7e9405aa7b51f",
       "title": "Moreh border emerges as key focus in Manipur’s fight against wildlife trafficking - Hub News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanNOS1g4bnZ4V3lhSnp2b2NPSkRpQ3hKck1PNDNUaGpkWmNNNUJsaGZwbEZzcmRYWWNYUjBST0V5anR4czlzQU9SMk5MUEVjTmFaaDZpNU5HLWZ4NVJRVUo3Rk8tcWw1ZlNsLUtYTDlqVVBFRm9yVmp6U0pwMVlzRHA1NHA0N0JSV2sxS3hQeElpUEtrWnAtUE5LbGJFa3RNY1lCbFZR?oc=5",
@@ -2229,6 +2274,15 @@
       "date": "2026-11-26T08:00:13Z",
       "summary": "RAMNI, Uttarakhand, India — At state fairs across Uttarakhand, while most farmers set up stalls featuring local millet varieties, Guddi Devi and her fellow farmers showcase saplings of high-altitude medicinal plants. “In the past, people used to…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "1897ef40b5ecc771bdb4",
+      "title": "A new AI tool could help fight online wildlife trafficking - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnlwcERpQ2RlY3pvMFBEc3FoRlhnb2hTNC1FVmNUR3ptR2JXZ1Ztc1lOb3lJaE5odFVFcEJEaWE2RGZ3X19zLWtBMG9JemxBYVp3MEJwTFdDeWRJMlRCY0VfazE2Qlk5VTQtdDRPYmVxNDhaMTh1bTZ1dTdPSHpRWWQ5dE5wcDAydFlsWnQ5ZG9QWUk?oc=5",
+      "date": "2026-11-26T08:00:00Z",
+      "summary": "A new AI tool could help fight online wildlife trafficking Earth.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3813,6 +3867,15 @@
       "kind": "media"
     },
     {
+      "id": "03ab7309060eb12a326f",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
+      "date": "2026-11-16T08:00:00Z",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "6030e13c3b79ef88ac1f",
       "title": "2024 wurden die Pläne für das Artenschutz-Aquarium präsentiert. - Heute",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pfcl9hYXZpWWU3Y242WDRhWlRXcndCZzZld3ZmY01XZnRYYl9vNFFjUkcyZVU0WEdlbk5XSncyMUhkRjBvRTY1TkgwTVRqVnNpM0JGSW4xVzNnVTNUQUFvN0djUldIdFg5eUNRSHZtelI1RVZLS05YZmYzb2Y4QUpvM0t3eU1WZnJRTm5YZGNRZDNhUFNqSEt5ZnJDT1ozb2c?oc=5",
@@ -3844,6 +3907,36 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Background and Objective: Rhino-cerebral mucormycosis (RCM) is an invasive fungal infection characterized by rapid progression and high mortality. We evaluated the association of routine inflammatory and nutritional indices, obtained before the otorhinolaryngology consultation prompted by sinonasal symptoms, with RCM in immunosuppressed patients. Materials and Methods: This retrospective, two-center, matched case–control study included 35 patients with RCM, defined by histopathologically identified hyphae consistent with Mucorales in debrided tissue (invasion or tissue damage documented in 12), and 79 immunosuppressed controls (2013–2026). Laboratory values were obtained a median of 10 days before this consultation. The neutrophil–lymphocyte ratio (NLR), systemic immune–inflammation index (SII), prognostic nutritional index (PNI), and C-reactive protein/albumin ratio (CAR) were evaluated using ROC analysis and conditional and penalized logistic regression. Results: NLR and SII did not differ between groups. The AUC was 0.846 (95% CI: 0.759–0.905) for CAR and 0.832 (95% CI: 0.731–0.900) for PNI; CRP alone performed similarly (AUC 0.833), and CAR added no information beyond CRP. In conditional analysis adjusted for neutropenia, both log2(CAR) (OR 1.85 per doubling; 95% CI: 1.15–2.99) and PNI (OR 0.88 per unit; 95% CI: 0.80–0.98) remained associated with RCM; in penalized models, the association of PNI was of borderline significance (p = 0.052–0.069). Conclusions: Elevated CAR measured before this consultation, largely reflecting CRP, was consistently associated with RCM; the association of low PNI was suggestive but model-dependent. These exploratory findings cannot be used to rule out RCM and require prospective validation.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "740bbe2110e0773fa74e",
+      "title": "Impacts of traditional and industrial approaches to oil palm cultivation on bird biodiversity and conservation in a West African rainforest landscape.",
+      "date": "2026-11-16T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131333",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), and industrial oil palm systems, to investigate differences in bird species richness, community composition and community-level trait associations. Forest and country palm had comparable species richness, which was significantly higher than industrial oil palm. Taxonomic community composition differed across systems, with assemblages in country palm representing a mix of those in forest and industrial oil palm. Further, communities in forest and country palm were more associated with foraging in high strata, ant-associated behaviour, and an invertebrate diet. We detected four species of conservation concern in all systems, showing no consistent collective response to any specific system. Our findings show that country palm offers a promising option to preserve relatively high biodiversity as well as traditional cultivation practices in Liberia's managed landscape, although country palm is likely less productive than industrial oil palm. Oil palm systems are no replacement for rainforest ecosystems, and protection and designation of reserves and remnant forest patches are critical for wider bird conservation across West Africa.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "e7c46ca46e0f38927534",
+      "title": "A lightweight edge-based wild boar detection framework for wildlife monitoring and decision support in agroecosystems.",
+      "date": "2026-11-16T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131317",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "81387b9f83ce0d5acc6e",
@@ -3964,36 +4057,6 @@
       "summary": "Vorschau: Unkraut • Kreuzotter, Kammmolch & Co – Im Einsatz für den Artenschutz ARD Mediathek",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "740bbe2110e0773fa74e",
-      "title": "Impacts of traditional and industrial approaches to oil palm cultivation on bird biodiversity and conservation in a West African rainforest landscape.",
-      "date": "2026-11-12T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jenvman.2026.131333",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), and industrial oil palm systems, to investigate differences in bird species richness, community composition and community-level trait associations. Forest and country palm had comparable species richness, which was significantly higher than industrial oil palm. Taxonomic community composition differed across systems, with assemblages in country palm representing a mix of those in forest and industrial oil palm. Further, communities in forest and country palm were more associated with foraging in high strata, ant-associated behaviour, and an invertebrate diet. We detected four species of conservation concern in all systems, showing no consistent collective response to any specific system. Our findings show that country palm offers a promising option to preserve relatively high biodiversity as well as traditional cultivation practices in Liberia's managed landscape, although country palm is likely less productive than industrial oil palm. Oil palm systems are no replacement for rainforest ecosystems, and protection and designation of reserves and remnant forest patches are critical for wider bird conservation across West Africa.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "e7c46ca46e0f38927534",
-      "title": "A lightweight edge-based wild boar detection framework for wildlife monitoring and decision support in agroecosystems.",
-      "date": "2026-11-12T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jenvman.2026.131317",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
-      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "4b6239d6940b3ce41dfc",
@@ -5093,6 +5156,15 @@
       "kind": "media"
     },
     {
+      "id": "4046c8d26bed40998703",
+      "title": "Florida AG charges 10 in wildlife trafficking probe involving protected sea turtles - wtwcfox",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVJMNWpJaE9kZVJJZjIxazA2M1NtS3pLZ3BaUVhvcmM3MjdtRXphWW9HOTZjdENlcjVwSmpzazhRTVhjcHNvN0xVRVh1TWhaZ1ZHc1lBM1NIRWNrZmhCNC1wT1RlWF9JYURvUFQ2X1l3ajRseDZleWpuLVVCa2xkaGdKckNialNmVnpFS3pjVVpJY0ptSWVrM2ZqblcwVk9IWkJlRkNRSXhzYTJCV0wzSQ?oc=5",
+      "date": "2026-10-05T07:00:00Z",
+      "summary": "Florida AG charges 10 in wildlife trafficking probe involving protected sea turtles wtwcfox",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "381856517a18a7a537be",
       "title": "12 animals that help people and the planet - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QUFlUd0VoWGNpdkh4NmxiMkRXWUZ4eVFpQmk0dlVtRm9pVW1sRi1ZYXJnc0hXdUh3cUk3SVU5aUlhd2l1QWZiRkdOd2JBem9BWm9iY2RjNWtyc0E4bnh2WFRhUzFyY25OaHdR?oc=5",
@@ -5553,26 +5625,26 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 8,
+      "count": 7,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 20,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 19,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
@@ -5583,13 +5655,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 28,
+      "count": 26,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 41,
       "ok": true
     },
     {
@@ -5613,8 +5685,8 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -5625,8 +5697,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -5637,26 +5709,14 @@
   ],
   "failures": [
     {
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-08",
-    "id": "d70d9d6d754c5f9c109a"
+    "date": "2026-12-09",
+    "id": "71249043d6963371c1f7"
   }
 }

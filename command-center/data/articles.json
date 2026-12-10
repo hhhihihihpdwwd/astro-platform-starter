@@ -1,7 +1,115 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:52:42.875680Z",
+  "generated_at": "2026-12-10T08:14:41.085932Z",
   "articles": [
+    {
+      "id": "da5d9dce56b90b762ee5",
+      "title": "David Attenborough working on first children’s book ‘about the real world’",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
+      "date": "2026-12-10T07:00:21Z",
+      "summary": "Exclusive: Naturalist, who this year turned 100, will tell story of ‘our last great wilderness: the ocean’ David Attenborough has this year celebrated his 100th birthday and captivated audiences with a new series on wonders beneath the waves. Far…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "024db4056b91f464e6ec",
+      "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+      "date": "2026-12-10T05:57:52Z",
+      "summary": "In a high-altitude volcanic region of the Chilean Andes, researchers have identified a new-to-science species of scorpion that’s currently known only from a small area. Like many other scorpions, the newly described species glows under ultraviolet…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b6280c891710b773d63d",
+      "title": "Ghana could earn millions from verified reductions in deforestation",
+      "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+      "date": "2026-12-10T05:15:52Z",
+      "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "41f6c1d061d2bb9bd151",
+      "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+      "date": "2026-12-10T05:00:18Z",
+      "summary": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean Walking vast stretches of Portugal’s coastline, Andreas Noe would sometimes go hours without seeing another person. He…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "c8b1b79635d5f29f722c",
+      "title": "APP’s expanding pulp mill raises fears of more forest loss and fires in Indonesia",
+      "url": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia/",
+      "date": "2026-12-10T02:26:05Z",
+      "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood could put further pressure on natural forests and peatlands already vulnerable to fires. Asia Pulp and…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4c39c0c558b590247bb5",
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10T00:31:09Z",
+      "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "b2d1e378724df17c0445",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10T00:27:23Z",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "f3a50891b16171db69b5",
+      "title": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking - Traffic.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWZNRlVZeHlQZnBkVXpzYmZPQm9IUTJid00zSzRtbWVwOE1jN2NlbTNpRXh3ZDRvZUJnUkZPUE14QnM3YzZzd1lhWHdleUs1VHd6QXoydjk2ZF9uSlNIeGphekI3QWlvbVJEZGxkNFdGenFhNDFLRWMwN2pBVlRPOEtMYko2VXpRNjNFNlZpSFdiVEx6M1o3NnJCX2NQWFdnUHh3VFVHaVc?oc=5",
+      "date": "2026-12-09T20:40:16Z",
+      "summary": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking Traffic.org",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "f96423aadbe32d2abea1",
+      "title": "Dugongs could play a surprising role in boosting marine carbon storage",
+      "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
+      "date": "2026-12-09T20:37:08Z",
+      "summary": "Dugongs glide through the warm, shallow waters of the Persian Gulf, steering their rotund bodies with smooth sweeps of their paddle-like flippers. Like their manatee cousins, they are often called sea cows and spend much of their days grazing in the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "c9315df064ca781db8e2",
+      "title": "Human rights must be at the center of climate and biodiversity agreements (commentary)",
+      "url": "https://news.mongabay.com/2026/12/human-rights-must-be-at-the-center-of-climate-and-biodiversity-agreements-commentary/",
+      "date": "2026-12-09T20:07:39Z",
+      "summary": "I recently participated at the Conferences of the Parties (COPs) on biodiversity and climate change, and witnessed increasing resistance — and even backward movement from past advances — toward expressly including human rights in these agreements,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "cf6cc7903886eabb84b3",
+      "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+      "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
+      "date": "2026-12-09T18:56:35Z",
+      "summary": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "c4a5c4f2e2a4f8cc936e",
+      "title": "Chemical exposure can change a zebrafish’s personality, study finds",
+      "url": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds/",
+      "date": "2026-12-09T18:48:56Z",
+      "summary": "Exposure to contaminants in wildlife can have a range of impacts from deformities to reduced fertility and death. Now, a recent study of zebrafish has found that chemical exposure can also produce a more subtle impact – changes to personality. “When…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "45db4f5ea50c136e760b",
       "title": "Elephant grave offers rare glimpse into life of early humans",
@@ -9,6 +117,15 @@
       "date": "2026-12-09T16:15:16Z",
       "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
       "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "662f827971c6c1fb9ec5",
+      "title": "Ludwigsburger Weihnachtsmarkt: Dieser Kakaostand setzt auf Genuss und Artenschutz - Ludwigsburger Kreiszeitung",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdlNobXhQV0tveHVhZ1F5ODNwNFhnY29nelhNbnRoWkVfRFA3NDRqQzREcHRhQTZoUkpyXzBfZ2EzaV9xNXFfbDRaYWZpX3YzcjJYaDNpOHJrMVI2SjJUMHNkR1ZlODB0Q0tocHFvYlNVZlNTLU51U0lxR0I5RVBucTBVQ2o2em9EeU5jYXBjdUZseDZkQThDb2REWWdwcTNmSHB6Y184Q0VqMFZUMkdlTW56aW9ZS0lHRzRiOF81VXV4Tk9DY25UT08yY0ZMblhRUnZRSmM2NVE3cFg3WkFVaUw3OTB4bE0?oc=5",
+      "date": "2026-12-09T15:35:00Z",
+      "summary": "Ludwigsburger Weihnachtsmarkt: Dieser Kakaostand setzt auf Genuss und Artenschutz Ludwigsburger Kreiszeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -21,8 +138,8 @@
       "kind": "media"
     },
     {
-      "id": "5dfdb9f046686697b674",
-      "title": "In Brazil, restoration projects helps communities lead on conservation",
+      "id": "dc800af49bc8392d4194",
+      "title": "In Brazil, restoration projects help communities lead on conservation",
       "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
       "date": "2026-12-09T14:00:39Z",
       "summary": "Only the eldest in Tutóia remember the lushness of the mangroves and the wildlife beeming within, before the forests were largely cleared to make way for salt production in the early 20th century. Maria Elena Vieira lives in the municipality on the…",
@@ -111,6 +228,15 @@
       "kind": "media"
     },
     {
+      "id": "e18f3e6dbf671de18d24",
+      "title": "Zwischen Gaumenkitzel und Artenschutz (Reportage): Mittwoch, 09.12., 09:45, Curiosity Channel - tele.at",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnlibFBLNEpudkdCMzFNMldyaGhsaVZJajJZZmlHQXgtc21LaWlVSVk4QUhWYXdzbDlKSjUzUF9uLWRNcTBqYUtCSnZfcFRZeXZNYWpHbnJxazhGOGR2UWlzSG9ITHplcGViNTlIQ0t1WDhOemtTdFdsSEh0MEUwaFVGb1E0RC1XZFVnR2NYNA?oc=5",
+      "date": "2026-12-09T08:55:27Z",
+      "summary": "Zwischen Gaumenkitzel und Artenschutz (Reportage): Mittwoch, 09.12., 09:45, Curiosity Channel tele.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "c7103f20b3de1769aa8a",
       "title": "Nationalpark Hohe Tauern investiert kräftig in Artenschutz und Forschung - osttirol-heute.at",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXhfcTYtenlxS3N0Mkt5NXNFU3A1U0N6QjI5aUFGdnl5VnNFWHEyTGF3aklqVGFvd2JKWkFQMXpFdnBsSDBUYmNCZkdTMExwQWtKVkxVaENlWGFhT3Npc09IcDRPOEVQb1NkY3lSdDhjX0xWNk5MaVBSaktEc2U4djMzWFhmT2JHTUZJV3d1UzVNZ05kYlh2QkladWdzd3hqaVdiODcyTXRsWGhwdF9tdzNYS0JTYXZZMDJqZDJyMkJXUQ?oc=5",
@@ -189,6 +315,15 @@
       "date": "2026-12-09T04:31:29Z",
       "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague,…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "adf5651671f0040089de",
+      "title": "Vogelgrippe bei Wildvögeln – welche Rolle spielen Geflügelhaltung, Handel und Vogelzug? - Wildtierschutz Deutschland e.V.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHZwSlZhMFQ4VE5UeDFFUUhSUmQxeXRiNGRLbXlrbzUzN0dSU2dxbkpNbmlBbnpkd1h3YlJTX2NSbWlkZjJWNG40dmlyUkkwSm54ekRockctSVRLdE9HNkJmSU5WUFNFZzQ3YUlwMG9ZQ05nbTQxXzItYXdMR3hoQ0V3?oc=5",
+      "date": "2026-12-09T03:32:47Z",
+      "summary": "Vogelgrippe bei Wildvögeln – welche Rolle spielen Geflügelhaltung, Handel und Vogelzug? Wildtierschutz Deutschland e.V.",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -372,6 +507,15 @@
       "kind": "media"
     },
     {
+      "id": "7fab310b87d1c91b22ed",
+      "title": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWG9lZ2ZvSmJYSDBKaWp0OUQ1RHdWTlBmVmlNUHFxT0wxVUlvZVktRk9MRUJXbWVQS29xeVYtUnZIMmR2bVl0VTJuUWhnT1c0WnJNSENnNlJMX2oyTjhVNTFVWmZKc3BvalJlZ2JPalBLSWRFcGNjOHV0SFNqMWY4emdXSElSanlHS3Zxbk91YlJSNnV5dXNOVnMyOGVLN1hxcXVObUJ0WHprY2l5SWJtN084Vmc4MHlvV1Y3UElIeGxEZHctNGc?oc=5",
+      "date": "2026-12-08T08:00:00Z",
+      "summary": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "09ad08a1f9f78198e00b",
       "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
       "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
@@ -498,6 +642,15 @@
       "kind": "media"
     },
     {
+      "id": "a4df2a6185e53fa814d2",
+      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjdfWXRFRFo3REN0UE9VZzhFVTJ0SmhvSUE5QkswY1ZaTnd3S093Z1g3RWhCZ3JjRlVTbnNsc2RjeV9FNTBOMjZyLVNXckN5N1ZKTlRScmRhUlpwSVpLdDlFU0JCbjVNVklhc2R1OHZ4T3JTR2hlOVpuMHRva2FqTGUyUmdBWGtCTHRnX0d2cEFVQkVSUFRFWTFhVVRFcnNKQjY0ZnNkdFZncjJkSUhHeEhHSGFFUm9WbDk5a01LMUV2akdyWWVTam1kVDZEdUkzU1V6YTBXczFCR3hmNUs3Y245Vm1vLUlf?oc=5",
+      "date": "2026-12-07T11:58:57Z",
+      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "b15980eacbbc44c8f4bf",
       "title": "Otters returning to Welsh rivers after 50 years",
       "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
@@ -595,6 +748,21 @@
       "summary": "NFIU links wildlife trafficking, illegal logging to official corruption Punch Newspapers",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
+    },
+    {
+      "id": "0e17ad8778c6186a45ec",
+      "title": "Mirnong Maat (Whale Journeys): The Confluence of Noongar Dreaming and Whale Movements.",
+      "date": "2026-12-07T00:00:00Z",
+      "url": "https://doi.org/10.1002/ece3.74741",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Der Abstract nennt Satellitendaten. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Southern right whales ( Eubalaena australis ) remain listed as endangered in Australian waters, and population recovery has yet to reach estimated pre-whaling numbers. Understanding fine-scale movement patterns during the calving season is therefore critical for mitigating contemporary anthropogenic threats in coastal habitats. We combined satellite telemetry and biopsy sampling of individual whales ( n = 14) along the southwest Australian coast to examine their movements. We detail (i) coastal movements, including distance travelled and swim speed; (ii) post-tagging residency and (iii) dive behaviour. Movement patterns di",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Southern right whales (Eubalaena australis) remain listed as endangered in Australian waters, and population recovery has yet to reach estimated pre‐whaling numbers. Understanding fine‐scale movement patterns during the calving season is therefore critical for mitigating contemporary anthropogenic threats in coastal habitats. We combined satellite telemetry and biopsy sampling of individual whales (n = 14) along the southwest Australian coast to examine their movements. We detail (i) coastal movements, including distance travelled and swim speed; (ii) post‐tagging residency and (iii) dive behaviour. Movement patterns differed among individuals. A pregnant female exhibited highly localised movements, remaining within the tagging aggregation area with her newborn for up to 79 days, representing the highest post‐tagging residency observed. In contrast, an adult male undertook extensive coastal movements, travelling 3490 km east and back west along the coast. Swim speeds of all whales were predominantly < 5.5 km/h, with mother‐calf pairs particularly moving more slowly (mean = 1.5 km/h; n = 4). Whales dove to a mean depth of 9.5 m (±4.9 SD, n = 4), with a mean dive duration of 6.5 min (±2.2 SD, n = 5). Following departure from shallow, coastal waters, three pairs of whales migrated offshore into the Southern Ocean along similar trajectories at similar times. As a collective of Western scientists and Australian Aboriginal knowledge holders, we also integrated cultural narratives that connect whales to sea Country. Tagged whales were named in Merningar language, and associated stories highlighted the significance of whales within totemic systems, ancestral storylines, seasonal knowledge, and to the naming of culturally important people and places. Together, these findings demonstrate how integrating Indigenous and Western knowledge systems can deepen the understanding of both the cultural significance and ecological role of E. australis, enriching the story of this recovering species on sea Country.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "bc2a9870bd590264c8f8",
@@ -845,15 +1013,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVFvREVnTGoyNXNXdVphcG9zeVc3cVRSQzY3SW1kWGhfdjZUaXV2TS1tSVhJREJHUUJVejQ1TElHRy0zelpPTTk2OVY2MnNQR2JBQ0VoekZBQjE5QmxlQ18zbnNkWTFvUmY4VDFweGQ0anRDWE1MYW1nbndweDZwZlI3NzZlRkd0b29sMExkX1dSYTh0S1RpYlFERnpscGVvRVhSOEdiUGRIYU8xOWttU29XRQ?oc=5",
       "date": "2026-12-04T07:04:47Z",
       "summary": "Beyond the poacher: Kenya targets financiers behind wildlife trafficking networks People Daily",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f3a50891b16171db69b5",
-      "title": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking - Traffic.org",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWZNRlVZeHlQZnBkVXpzYmZPQm9IUTJid00zSzRtbWVwOE1jN2NlbTNpRXh3ZDRvZUJnUkZPUE14QnM3YzZzd1lhWHdleUs1VHd6QXoydjk2ZF9uSlNIeGphekI3QWlvbVJEZGxkNFdGenFhNDFLRWMwN2pBVlRPOEtMYko2VXpRNjNFNlZpSFdiVEx6M1o3NnJCX2NQWFdnUHh3VFVHaVc?oc=5",
-      "date": "2026-12-04T07:03:04Z",
-      "summary": "Training Delivers Results in Philippines’ Fight Against Wildlife Trafficking Traffic.org",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -1851,6 +2010,21 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "04625a58fa9330f073a9",
+      "title": "Body size of Antarctic killer whale (Orcinus orca) types in relation to caloric density of prey.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1098/rspb.2026.2020",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Killer whales (Orcinus orca, KW) are cosmopolitan apex predators presenting as distinctive types. Two sympatric Eastern North Pacific KW types show stenotrophic dietary specialization and differ in adult body size, with piscivore whales being smaller than mammalivore whales. Southern Ocean KW are classified into four types that vary in adult body length and hunt fish, penguins, seals and whales, respectively, and offer an opportunity to examine the relationship between diet and size further. Length, mass and predicted energy expenditure of stenotrophic Antarctic (n = 4) and non-Antarctic KW types (n = 5) were compared with",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Killer whales (Orcinus orca, KW) are cosmopolitan apex predators presenting as distinctive types. Two sympatric Eastern North Pacific KW types show stenotrophic dietary specialization and differ in adult body size, with piscivore whales being smaller than mammalivore whales. Southern Ocean KW are classified into four types that vary in adult body length and hunt fish, penguins, seals and whales, respectively, and offer an opportunity to examine the relationship between diet and size further. Length, mass and predicted energy expenditure of stenotrophic Antarctic (n = 4) and non-Antarctic KW types (n = 5) were compared with the energy density of their reported diets. Relative energy expenditure was closely correlated with diet energy density for Antarctic types only. However, consideration of heat loss and adjustment of energy expenditure for mean annual sea surface temperature resulted in a highly significant linear relationship across all types (r = 0.995, p < 0.0001, n = 9). This result, and the likely underestimation of heat loss in whales, point to temperature as a significant factor in KW ecology. Additionally, piscivore KW and in particular lactating females may be operating close to their critical threshold for dietary energy density, increasing their vulnerability to impacts from fisheries and climate change.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
       "id": "2414eb0dba81fb89a632",
       "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
       "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
@@ -2781,30 +2955,12 @@
       "kind": "media"
     },
     {
-      "id": "369e4c9f4a1f82a21f04",
-      "title": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation - cbs8.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRW9HbmZfd3hQQ2dLQnZocjNjWUQ0VTZZbEJST2ctNFNTMVU5Mk9lVks2cHRnM3BGTWpoSFFsRmJYbU1WVjVSZDFvVVRvZGg4S184RWdjNWt3RXp0RExMWFZYcGVtTVZCUURCbTc5VUlHejlpMU1ZY1ZEWW1kNmVZVVpTSmRNZGJZTkR1MzEzNjdDQ25BcU9yZ0s3Vk1rY1plQlMyVXEyVGRGUk1ZR2RUbURnMWdvQmRjNmpsSFV5U0lZNzFDX3pGLWtwbEFvVFFRRWJFWlFmbmtmZ2llUWkydTB3YWJfM2xNUGsxNVVwVk1sQ2FWeUNQazBVaFo1Rk53RTMtbHFjUE8?oc=5",
-      "date": "2026-11-25T00:53:00Z",
-      "summary": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation cbs8.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "aef49cde83dafa689aad",
       "title": "Species down to the last 50 animals can recover, but rarely without help",
       "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
       "date": "2026-11-25T00:17:59Z",
       "summary": "In 1974, the Mauritius kestrel was down to four birds in the wild. In 1979, Norman Myers, a prominent environmentalist, argued that the money might be better spent protecting birds with better prospects. Nevertheless, conservationists pursued…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "c4dbce87fe3639bee44f",
-      "title": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins - World Animal News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWdqS0h0NnJzbzZFNklpN1NkRmlwd1Z3Z2ZSODdISnZDY0dGRUJ0UjFRVjFQN3R3WGR6cHV1WEp3VkRqSFlyV0tDTW0zQVNVXzl3OFlxTjFtdjJxOW1pVHZqSFVBX3hQbXV5LVZDNjg1SWVMcFVJVXNQektiVW9sb19OclRDUlJGYk1UNEJvZmR0czV6Wl9xbF92UURnQzFzQkREMXYzVWlXUVo3RS1MLWgyLUFRRE00WGFxYzV5Yjd6MkFsUmhQVDdrVlVHVk5nWHEtMg?oc=5",
-      "date": "2026-11-25T00:06:03Z",
-      "summary": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins World Animal News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3069,9 +3225,27 @@
       "kind": "media"
     },
     {
-      "id": "e5595b030904f7ee75ac",
+      "id": "369e4c9f4a1f82a21f04",
+      "title": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation - cbs8.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRW9HbmZfd3hQQ2dLQnZocjNjWUQ0VTZZbEJST2ctNFNTMVU5Mk9lVks2cHRnM3BGTWpoSFFsRmJYbU1WVjVSZDFvVVRvZGg4S184RWdjNWt3RXp0RExMWFZYcGVtTVZCUURCbTc5VUlHejlpMU1ZY1ZEWW1kNmVZVVpTSmRNZGJZTkR1MzEzNjdDQ25BcU9yZ0s3Vk1rY1plQlMyVXEyVGRGUk1ZR2RUbURnMWdvQmRjNmpsSFV5U0lZNzFDX3pGLWtwbEFvVFFRRWJFWlFmbmtmZ2llUWkydTB3YWJfM2xNUGsxNVVwVk1sQ2FWeUNQazBVaFo1Rk53RTMtbHFjUE8?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation cbs8.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "c4dbce87fe3639bee44f",
+      "title": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins - World Animal News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWdqS0h0NnJzbzZFNklpN1NkRmlwd1Z3Z2ZSODdISnZDY0dGRUJ0UjFRVjFQN3R3WGR6cHV1WEp3VkRqSFlyV0tDTW0zQVNVXzl3OFlxTjFtdjJxOW1pVHZqSFVBX3hQbXV5LVZDNjg1SWVMcFVJVXNQektiVW9sb19OclRDUlJGYk1UNEJvZmR0czV6Wl9xbF92UURnQzFzQkREMXYzVWlXUVo3RS1MLWgyLUFRRE00WGFxYzV5Yjd6MkFsUmhQVDdrVlVHVk5nWHEtMg?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins World Animal News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1af7f2382229a35675ed",
       "title": "Stopping wildlife trafficking through Ethiopia’s busiest airport - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVngwRElYUFRIS1JxbXhoX2U2RFdFbEtIZ3pPbUhoSjBTcF9xY3hVV0dySm8xM2E2Q3hZYWVvVG1JQ09DWjBSZzY5VDBCdWV3VUZlbXo4Zm9IeDBUMHJDMS1EUzVZT2dTeTVYQ0QzaGd3amljZngydWR6ZkdBWk83UmhpOHp1YkNqYmxEODBMTVFZT0Y4UHRGY1pzNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSk9Hd0U1TkF6bUg3NUR2MDFhcXhZNzVKNm9yb09xVGZyT0FXeTFhNGE5UDZsZHctOGlPYU5RbUM1V3Fzc1pUX0d2SnFFQjJRQ0cwa3FpcC1RMlh2R3ZoZTB4MU8xc3A4Tll2c3VqS0RnaUVDSU9reTVOVXdhbWJYaWJkOXN4TXNuTEwxYTNFbi02MkdfZ0Jr?oc=5",
       "date": "2026-11-24T08:00:00Z",
       "summary": "Stopping wildlife trafficking through Ethiopia’s busiest airport International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
@@ -3924,11 +4098,11 @@
       "kind": "media"
     },
     {
-      "id": "58b03183a390d06872c5",
-      "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report - Mongabay",
+      "id": "cf403857590b45eed359",
+      "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report - news - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnZsMUFvS0ttMEo1aHpOYUpDZWkxWjdyc3FON2xvQlRBanBTRlhDRmwtamhUWGlLV3RSSGNUaEhDa3NzQ2ZTNjIxZUJVMWNGTGdwSmZqVnN0LWFYOWFfSFgxN2hfQnJKNVhINl92dncyMlNBMHZUUHd0b1JKSkluRWNmSGpXbVNQVkRjU1N1dF9MZ0Q1ejBBNVdFbDQxc0FsN2xYRWxzWlFHWW44aWUzWVA2RdIBuAFBVV95cUxOdmdtZVEydVEtczdfWmVib2lxOWpOZngzeEJmckFBSkd2VlRmdXB0c3BiTTZPWFZ3SEtDNWRDZFVVTmdjUzJuMEx6T0tDZzREVkIyVWRRVmR3U1ZoeVFVNUpsTGRkRUtGdFBJMWluVzRPSmJBNm55SHJUbUFqTlRPNF9LNzJsSGxYRjF3QUlvNzdYZ1lWbHNfQktaVHp3cXNpcjhyVlE2Nnl4VXVteWV2c2J5VzI0aEZf?oc=5",
       "date": "2026-11-18T08:00:00Z",
-      "summary": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report Mongabay",
+      "summary": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report news - Mongabay",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -5624,6 +5798,15 @@
       "kind": "media"
     },
     {
+      "id": "2e2925f12ac1decd0904",
+      "title": "Studie: Bürokratie bremst Forstleute beim Artenschutz - Forstpraxis",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTZESmNSeXoyXzJlc3NwazljSEQ1SlpkbHFkX2EtMGdTWnhmcmJKLVBWODVJOENVZWFpTUFOaXQtQUZ5MlVCWDBWUnp1Wi1aVHBSeFQtZmQ4eHFVRU9USFhhc2xHT2l1MEFGUVFjRDliX1N4VXFtRmYzRWhzQ002Q3BDazRZb2ZNdENEd2Jxaw?oc=5",
+      "date": "2026-09-14T07:00:00Z",
+      "summary": "Studie: Bürokratie bremst Forstleute beim Artenschutz Forstpraxis",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "b30977831ed00f4464d7",
       "title": "Hoffnungsschimmer für den Artenschutz: Island erwägt Verbot kommerziellen Walfangs - taz.de",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQelRaTkVHekZyRk1DZ3NpYjdBbVJGbUEyNk9NaTRsRHM1YVdzdjk4c3RQcVZ4V1dvRlluZjVKcTdPVXJmc1RMMTVDOFJJM2lfUDk4SHFWQk5KZWNrRVpmbmdlUi0tT19sUGw4Z3JDQkY?oc=5",
@@ -5684,42 +5867,6 @@
       "date": "2026-09-10T04:03:59Z",
       "summary": "Meeresschutz: Meeresschutzgebiete ermöglichen weniger Vorteile für den Artenschutz als gedacht energiezukunft",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "02c8e0e239f2ccd962f6",
-      "title": "Löwenbabys im Dortmunder Zoo: Warum ein Influencer ihren Wert für den Artenschutz anzweifelt - WDR",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVCY256bkF4VjRWRGpPZkxtN2QxZjZUS3Q5RDhWempVck9KbTZSNEIyQWdCS3VzREQxY0ZxN0xDQm9qNlZ0TEZnMm1VN29oRFdXdkkzQU9pbkRsbFNZUERVd3k0UmY1aS0wZE9KYks4MnRjQWtvY05jX2I0UlJwSUhGVGVKaWxZN0E?oc=5",
-      "date": "2026-09-09T07:00:00Z",
-      "summary": "Löwenbabys im Dortmunder Zoo: Warum ein Influencer ihren Wert für den Artenschutz anzweifelt WDR",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "4446b92e575b27b622da",
-      "title": "Artenschutz: Warum Luchs «Nero» besonders ist - und welche Mission er hat - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU25aVndNRHJSXzZMaHphTEVEUWNtNXNBaEYyUGYxSXF3N2VvT3JtVW9pUGJaMGdMZGFWQ3hLTlJqZ3NwOEJiZU1ERHNRVmd6cXYwcFhCMWZ4TWJDZUJVdjRGbklKQllXRHZzZU9RM1hJY3lrdDNkQ0I5c1RPYWtTNUNNdlhBTHJyVDBvTnlITjV5dTdteEFB?oc=5",
-      "date": "2026-09-09T07:00:00Z",
-      "summary": "Artenschutz: Warum Luchs «Nero» besonders ist - und welche Mission er hat DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "1e8dd5bae9c45a618195",
-      "title": "Artenschutz: Erst ausgewildert, dann ausgeflogen – darum sind Wisente plötzlich unerwünscht - WELT",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObmFENFdUVlFrampwV2RZeTIxUTd2b2xJRm5GcmtocERad3FBazJiZVdWREttbEk5RE1wTFY5eGhtSXlsWFpjcHhFNjR3VUg4b0dRbWlpZm4tazRsbjlJMFBkUEJ3MDE1eVY3WkxnZEtLTzY1Nmg1dXpoVTR4N1lfU184T1VYUXhVdGFHTTk3LXpaOWZIcy1ueGZ4X0tXTVNTSk03ZTNNTFlQVURqdTYyUkRWZVVicHJTT2RKU003OVF5c3VockQ3UFlGT0hkY0lmdmhGRlVXY21tZXRPQlJTNFdKektFTW8?oc=5",
-      "date": "2026-09-09T07:00:00Z",
-      "summary": "Artenschutz: Erst ausgewildert, dann ausgeflogen – darum sind Wisente plötzlich unerwünscht WELT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "055e0d928d6c875ccb9b",
-      "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
-      "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-09-08T23:11:52Z",
-      "summary": "A curious online row over this summer's heatwaves points to a wider - and worrying - shift in climate science.",
-      "source": "BBC – Wissenschaft & Umwelt",
       "kind": "media"
     },
     {
@@ -5859,7 +6006,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 9,
+      "count": 11,
       "ok": true
     },
     {
@@ -5871,7 +6018,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 20,
+      "count": 21,
       "ok": true
     },
     {
@@ -5883,25 +6030,25 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 9,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 43,
+      "count": 31,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 47,
+      "count": 55,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 8,
+      "count": 9,
       "ok": true
     },
     {
@@ -5913,14 +6060,14 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -5931,32 +6078,21 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
+    },
+    {
+      "name": "Europe PMC – Studien & Abstracts",
+      "kind": "study",
+      "count": 30,
+      "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Europe PMC",
-      "error": "The read operation timed out"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "id": "71249043d6963371c1f7"
   }
 }

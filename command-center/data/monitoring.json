@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T18:53:13.650932Z",
-  "last_successful_at": "2026-12-09T18:53:13.650932Z",
+  "checked_at": "2026-12-10T08:15:02.820192Z",
+  "last_successful_at": "2026-12-10T08:15:02.820192Z",
   "articles": [
+    {
+      "id": "37e3d54a0b1657532a52",
+      "title": "How community rangers protect Asian elephants in China - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXlFUUJSbUpLOFJjaWNUd0Z2NnBiZDlSYlpDYy1Ra0ZFbmxpYzFTbWxCUTNQS09fY2sybUtyR3B6S3hWcktuT21wRlh6QkFYR21ISUVqaWFiQXJscDFObWZJbl8yd1VZNjd0bUY1bHR3emlyVjh2VmpzdnZkbXk4eDRIdnlPN2ZaRGc?oc=5",
+      "date": "2026-12-09T22:44:23Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "cbd1849f25cd9d78044d",
+      "title": "The future of the EU Action Plan against Wildlife Trafficking: Priorities for 2027 & recommendations for renewal - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORlptclVYcTFKQWxMaUlHdWtWUU1RQlJZNi1iTE9WUmh5d1NRZ20wZVNiTEJNaUhyWEFSUXFVaXB6NEV5MHNfdTlma2lIcTczQnpzX0pQcUhJQW5fdDlFamhjWThPVlhrNXJaTklJU3g2UDJrOGdKWUJqNWw4Y0tWSzhXM3g0ZGYxVVh6cHllYk50TTlleW5kSmtvZlF0bWk1YTIyQmpxOGpIOU4wWFBfVmxjaUNXeWFPbVNnQWFfSF9uaVV3ekE?oc=5",
+      "date": "2026-12-09T01:10:48Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "3d1493ba3c45ededd991",
       "title": "Gemeinden in Kasungu profitieren von nachhaltiger Bienenzucht - International Fund for Animal Welfare | IFAW",
@@ -27,6 +65,25 @@
       "title": "Küstengemeinden in Kenia helfen Meeresschildkröten beim Überleben - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1dDT0RjUnlpamtpM1hya3kxRE0yWnBHWGFYTTZNWjNwOGFYV2ZGb3hKc3Y1T3lLdUpDMTZyd0s4b0c1OW5UYXB5aVJyNzJ6Z1dpaHZuemZ5VC1UVG01UXFxMkVucDE3eXJxT2VjaWJ4QjhoSFhkNTZ0Y0oxUEVZZ2VWZGt0bERWV1V5Y2xuUFRsenZGN1ZlUmc5bGZuUQ?oc=5",
       "date": "2026-12-08T16:09:53Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "7fab310b87d1c91b22ed",
+      "title": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWG9lZ2ZvSmJYSDBKaWp0OUQ1RHdWTlBmVmlNUHFxT0wxVUlvZVktRk9MRUJXbWVQS29xeVYtUnZIMmR2bVl0VTJuUWhnT1c0WnJNSENnNlJMX2oyTjhVNTFVWmZKc3BvalJlZ2JPalBLSWRFcGNjOHV0SFNqMWY4emdXSElSanlHS3Zxbk91YlJSNnV5dXNOVnMyOGVLN1hxcXVObUJ0WHprY2l5SWJtN084Vmc4MHlvV1Y3UElIeGxEZHctNGc?oc=5",
+      "date": "2026-12-08T08:00:00Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1225,17 +1282,17 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 33
+      "count": 35
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",

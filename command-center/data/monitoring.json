@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T01:58:56.480467Z",
-  "last_successful_at": "2026-12-11T01:58:56.480467Z",
+  "checked_at": "2026-12-11T18:02:38.269622Z",
+  "last_successful_at": "2026-12-11T18:02:38.269622Z",
   "articles": [
     {
-      "id": "9114e1994ee78e952edf",
+      "id": "43013023f8aadcc4165c",
       "title": "What happens when we give young people room to lead? - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTgxaWkydndaUHBUU2o1b3lISHZfLWh1bktybHRiZGdOdnhqR3AxTXFyOExnWm5GbWxEMHZqMUw5T3J5Sml3NWpOcnpKVzZsejc3THhDZ08tOGxuZU5GeEZsRUE4aWxPMkhZdlZLZFBSUmtITVYtbjd5WXlMbXJjdi1vR0haMXRyVGtJ?oc=5",
-      "date": "2026-12-10T20:10:07Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHZIV2FNWlJHQUlWbGVmSHRYVEJENkxWbFkwMlJ5R3VZLUxCT040RGhzSUdVdUkzeHF2d1R0Y256Z3R6YmVsVURaZWN0RkZjR04tS0JxT0ZnMkc1akVscnFQUGZuNFZISGNKc2cyME1wTDBvYU0wZWVDRlBEWDBxT2JlTlB4Tk8xVUdqZlRTdU5MQUJrM0R0QnRR?oc=5",
+      "date": "2026-12-11T02:16:59Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1306,12 +1306,12 @@
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",

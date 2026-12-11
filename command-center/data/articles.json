@@ -1,7 +1,115 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T01:58:44.914553Z",
+  "generated_at": "2026-12-11T18:02:03.318240Z",
   "articles": [
+    {
+      "id": "53d5d31c42bb19b28613",
+      "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+      "date": "2026-12-11T17:16:48Z",
+      "summary": "Exotic fish, turtles and cephalopods are the visible signs of a warming ocean ecosystem that adapting in ways both fascinating and worrying Matt Wilbur has known for months that this El Niño would be different. The recurring weather pattern always…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "35ea950240fc59dd5889",
+      "title": "Media advisory - Agriculture and Fisheries Council of 14 and 15 December 2026",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-agriculture-and-fisheries-council-of-14-and-15-december-2026/",
+      "date": "2026-12-11T16:30:00Z",
+      "summary": "Main agenda items, approximate timing, public sessions and press opportunities.",
+      "source": "EU-Rat – Pressemitteilungen",
+      "kind": "policy"
+    },
+    {
+      "id": "9d9822287ff9c6588ca1",
+      "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+      "date": "2026-12-11T16:00:10Z",
+      "summary": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates A marsh tit that has had 10 mates and may have fathered up to 70 chicks has become the oldest bird of any tit species recorded in…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "da472e0a29191de31145",
+      "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
+      "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
+      "date": "2026-12-11T13:52:24Z",
+      "summary": "New social media trade and demand push investigators beyond seizures to track animal smuggling.",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "845d1deed2c9070b333f",
+      "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
+      "url": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/",
+      "date": "2026-12-11T13:00:35Z",
+      "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’ work overseas. Then…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "0a249270c75b2a7eccd9",
+      "title": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
+      "url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
+      "date": "2026-12-11T12:11:27Z",
+      "summary": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5a63b0575491c6add4cc",
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "date": "2026-12-11T09:37:53Z",
+      "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "5956c9a4faec05f791e0",
+      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+      "date": "2026-12-11T08:00:08Z",
+      "summary": "This week’s best wildlife photographs from around the world Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "3523ca430c38db88c6c8",
+      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+      "date": "2026-12-11T07:00:30Z",
+      "summary": "Ursula Rakova has been to six U.N. climate summits. She skipped the seventh. As delegates flew to Antalya, Türkiye, in November for the 2026 U.N. climate conference, known as COP31, she stayed home in Bougainville, Papua New Guinea. A seat at the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "dd5b632de46b075199a3",
+      "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
+      "url": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/",
+      "date": "2026-12-11T05:09:24Z",
+      "summary": "The rapid expansion of unregulated rare earth mining in Myanmar’s northern Kachin state is destroying the fragile habitats of endangered red pandas, report contributors Esther J. Jauman Naw and Emily Fishbein for Mongabay. In Myanmar, red pandas…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4128db619a335ed25b83",
+      "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
+      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+      "date": "2026-12-11T04:58:15Z",
+      "summary": "Scientists in Tanzania have confirmed that southern patas monkeys are alive in the western Serengeti, following fears the critically endangered species was close to extinction in the region. No individual monkey had been spotted in the western…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4adb33d714d82dccfcc5",
+      "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+      "date": "2026-12-11T03:44:57Z",
+      "summary": "A wildlife rescue center on Indonesia’s Bangka Island is opening a dedicated rehabilitation facility for a rare venomous primate, following research showing that the species still survives in the wild despite being listed as possibly extinct. The…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "45a1370099ee9d2e5e6b",
       "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
@@ -550,7 +658,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Hepatic encephalopathy (HE) is a neurological disorder from liver dysfunction causing ammonia build-up, altered neurotransmission, astrocyte swelling, and cerebral edema. A 35-year-old female Asian elephant was presented with the symptoms of dullness and decreased appetite with the history of geophagy. The elephant developed behavioral abnormalities by the next day. Based on clinical signs and lab results from the blood analysis such as markedly high levels of blood ammonia (406 μg/dL) and increased liver function test (LFT) parameters [Glutamic oxaloacetic transaminase (GOT), Glutamic pyruvic transaminase (GPT), total bil",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Hepatic encephalopathy (HE) is a neurological disorder from liver dysfunction causing ammonia build-up, altered neurotransmission, astrocyte swelling, and cerebral edema. A 35-year-old female Asian elephant was presented with the symptoms of dullness and decreased appetite with the history of geophagy. The elephant developed behavioral abnormalities by the next day. Based on clinical signs and lab results from the blood analysis such as markedly high levels of blood ammonia (406 μg/dL) and increased liver function test (LFT) parameters [Glutamic oxaloacetic transaminase (GOT), Glutamic pyruvic transaminase (GPT), total bilirubin (TBIL), direct bilirubin (DBIL)], the case was diagnosed as acute hepatitis with suspected HE, and the treatment was carried out accordingly. The behavioral abnormalities were tracked using Qualitative Behavior Assessment (QBA) analysis. The elephant in the following days developed icterus with eyes, oral, rectal and vulval mucosa, and the pigmentations on trunk, tail and shoulders turning yellow. During the sickness, urinalysis showed elevated bilirubin, glucose, protein, albumin, leukocyte, pH & specific gravity, with cloudy and amber colored urine. The elephant was treated for 45 days for the complete recovery. We describe here in detail the symptoms, progression of the sickness, treatment, lab monitoring and recovery of this rare clinical presentation of acute hepatitis and suspected hepatic encephalopathy in Asian elephant.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "3a77ef9624b5809382db",
@@ -868,15 +978,6 @@
       "kind": "media"
     },
     {
-      "id": "a4df2a6185e53fa814d2",
-      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjdfWXRFRFo3REN0UE9VZzhFVTJ0SmhvSUE5QkswY1ZaTnd3S093Z1g3RWhCZ3JjRlVTbnNsc2RjeV9FNTBOMjZyLVNXckN5N1ZKTlRScmRhUlpwSVpLdDlFU0JCbjVNVklhc2R1OHZ4T3JTR2hlOVpuMHRva2FqTGUyUmdBWGtCTHRnX0d2cEFVQkVSUFRFWTFhVVRFcnNKQjY0ZnNkdFZncjJkSUhHeEhHSGFFUm9WbDk5a01LMUV2akdyWWVTam1kVDZEdUkzU1V6YTBXczFCR3hmNUs3Y245Vm1vLUlf?oc=5",
-      "date": "2026-12-07T11:58:57Z",
-      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "b15980eacbbc44c8f4bf",
       "title": "Otters returning to Welsh rivers after 50 years",
       "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
@@ -901,6 +1002,15 @@
       "date": "2026-12-07T10:11:49Z",
       "summary": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate into hunting concessions from protected areas, a new study suggests. At 140,000,…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ad83ef10bfc14923fd20",
+      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVhFWFZWczVhdElsVVV4YjlNaTZ5UVFpOFIyeTVEZ2w1ZzU2YTBzczhUQzlIRS01cks4OGtyN29XanVwcTRLeVpXV2xnc0lVOVJsTFNRSXlrdDRFTzRnUDA0SHoydnduRTZwV05BU3JlS2JvaEcyNy1XYXVGRFg3eXJtbVpnYzJndXp2RWlBblc1SkJ6djJldzRuVHQ2Z2JPamNtMzF3MEJRUWhtQlBzT1QxeW5ta1dTT1NCa0xXS0lqVXJLVmJxY3NxSlFWWDNJSGVxOVpTQQ?oc=5",
+      "date": "2026-12-07T09:55:25Z",
+      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1543,21 +1653,21 @@
       "kind": "media"
     },
     {
+      "id": "76edfab8b20a0f3bf415",
+      "title": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ZUtYWF9hVzNBZjNtaGdYeVhFWHhOMVljTU5aZ2h2TkJ3VFdnaEZQbU01bUVJa013WXA0RmNRdnVQWktVZnJFS1NGZF9GNEFfVEJNS3lYUVZoSWZaX1NRelpZUzVhd1pNSHBOZW9B?oc=5",
+      "date": "2026-12-03T08:00:00Z",
+      "summary": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie tagesschau.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "c9d1e660d5b6b110a4a5",
       "title": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
       "url": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections",
       "date": "2026-12-03T06:00:43Z",
       "summary": "Research by Animal Law Foundation finds only 24 farms were prosecuted despite more than 1,400 breaching legislation More than 90% of British farms were not inspected by authorities last year, according to a new report that warns that the current…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "76edfab8b20a0f3bf415",
-      "title": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie - tagesschau.de",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ZUtYWF9hVzNBZjNtaGdYeVhFWHhOMVljTU5aZ2h2TkJ3VFdnaEZQbU01bUVJa013WXA0RmNRdnVQWktVZnJFS1NGZF9GNEFfVEJNS3lYUVZoSWZaX1NRelpZUzVhd1pNSHBOZW9B?oc=5",
-      "date": "2026-12-03T05:46:11Z",
-      "summary": "Chinas Panda-Leihgaben: Zwischen Artenschutz und Diplomatie tagesschau.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1925,7 +2035,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Sarcoptic mange is one of the most common causes of morbidity among free-ranging raccoon dogs (Nyctereutes procyonoides) in the Republic of Korea, yet long-term epidemiologic information remains limited. We analyzed 11 yr (2012-22) of admissions to a regional wildlife rescue center to characterize broad temporal trends, seasonal patterns, demographic variation, and clinical severity among mange-suspected cases. Overall, 63.7% of raccoon dog admissions were classified as suspected mange, and both overall admissions and mange-suspected cases increased markedly after 2019. A pronounced and consistent seasonal pattern was obse",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Sarcoptic mange is one of the most common causes of morbidity among free-ranging raccoon dogs (Nyctereutes procyonoides) in the Republic of Korea, yet long-term epidemiologic information remains limited. We analyzed 11 yr (2012-22) of admissions to a regional wildlife rescue center to characterize broad temporal trends, seasonal patterns, demographic variation, and clinical severity among mange-suspected cases. Overall, 63.7% of raccoon dog admissions were classified as suspected mange, and both overall admissions and mange-suspected cases increased markedly after 2019. A pronounced and consistent seasonal pattern was observed: monthly proportions of mange-suspected admissions among total raccoon dog admissions were highest from November through April, frequently >90% during winter, and lowest in summer. Clinical severity also showed clear seasonality, with severe (grade 4-5) cases concentrated in winter and milder presentations more common in spring and summer. Subadults exhibited the highest prevalence, particularly during late autumn and winter, whereas juveniles admitted in late autumn showed disproportionately poor outcomes. Mange-suspected animals had much lower release rates than nonmange admissions, and release probability declined sharply with increasing severity. Despite the inherent biases of rescue-based datasets, these results demonstrate that long-term rescue records capture epidemiologic signals. Strengthened winter surveillance, earlier public reporting of mildly affected individuals, and integration of rescue data with field-based monitoring may improve case management and support raccoon dog population health assessment in Korea.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "7ce794486cbfbe269d06",
@@ -4355,11 +4467,11 @@
       "kind": "media"
     },
     {
-      "id": "ac7fc3e45666b4dac846",
-      "title": "Young artists invited to reimagine how people and wildlife share the planet - International Fund for Animal Welfare | IFAW",
+      "id": "c89f41e9f27d1e8c908d",
+      "title": "Young artists to reimagine people & wildlife sharing the planet - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUG9zb2FsSFRRbHpzSVZqLWl3WXUyeHFoQjRuWmNTbV9XMG0zWFh2dEs3bnB2M2cyRXZiNEh1b3BHenJuTnpRd2l1ZDJJek5pcnl2NDJNYS1FUWctS2lnSXFiZHdmRGEtQ3dXd1hURDk5Z0hBR3VBOTdwV2F0MkFNVXllUUNHNHRiMEZn?oc=5",
       "date": "2026-11-18T08:00:00Z",
-      "summary": "Young artists invited to reimagine how people and wildlife share the planet International Fund for Animal Welfare | IFAW",
+      "summary": "Young artists to reimagine people & wildlife sharing the planet International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
@@ -5470,11 +5582,11 @@
       "kind": "media"
     },
     {
-      "id": "034b56f9cdc224497694",
-      "title": "SLOTHS Act aims to protect sloths from wildlife trade | IFAW - International Fund for Animal Welfare | IFAW",
+      "id": "096c7fdf17a1d39c368c",
+      "title": "SLOTHS Act aims to protect sloths from wildlife trade - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qOHlyM1lWMEk2a0J6RkktdUxUWlpDN2Q2SHZfQUV3ZzhKa0RMcTRBazJJY055aGk4X0pJS0hvZEFCOGxQZjVuZlpPTWNqSlN2ZWtsU3ZLdlI2RUZFeWlaVkVhckxqSGhBTWo2MlgydUlVT2xi?oc=5",
       "date": "2026-10-20T07:00:00Z",
-      "summary": "SLOTHS Act aims to protect sloths from wildlife trade | IFAW International Fund for Animal Welfare | IFAW",
+      "summary": "SLOTHS Act aims to protect sloths from wildlife trade International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
@@ -6082,42 +6194,6 @@
       "kind": "media"
     },
     {
-      "id": "92ab28230e23373edba8",
-      "title": "Ministerpräsident Rhein lobt Opel-Zoo als Partner für Artenschutz, Forschung und Bildung - HESSEN Landesregierung",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2hMTktEUTNkS2F4MzZFQlJQbGhCV1B6RzVPTE9qZ2JwMnJUNGl2ZENiSnBMSEI2UGlnLVlKY1YybWZuOHNFcEZIUWgwekZrUFpJV2xkNF9zRGpzYTZDcVhGcjVxQ2FoQU9rTko0V2doaDYzZ3R1a0RSem1uQmFXNThEYmpPd1QtbURGNUh2OXNCNFJRNjQ1RmhtUjIwc3dFdktyYzZIZ0t6UFRLVUhmb0RoMUE?oc=5",
-      "date": "2026-09-10T07:00:00Z",
-      "summary": "Ministerpräsident Rhein lobt Opel-Zoo als Partner für Artenschutz, Forschung und Bildung HESSEN Landesregierung",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ad3657f202f9d282eb3c",
-      "title": "Artenschutz: Artensterben in Sachsen: Rebhuhn und Kiebitz stark bedroht - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzZwOGFQcU1mRFZjSXZvMzlDZThIeVFyQ1RxdjZMQmFGZzdtY05LLTNVdzc5MXQ4SVZXYXB4TGVYOGttVzFpanU2UEFnOGUxVmtMSmpxdWhvd0ZzVGptdkpLMnNPOVR3U2h1Z1Y3VWVoWmh0d092c2F5MmMtdVNza2FXZHE2eTZoamY5YWRjdmg0QmdkbUhCLQ?oc=5",
-      "date": "2026-09-10T07:00:00Z",
-      "summary": "Artenschutz: Artensterben in Sachsen: Rebhuhn und Kiebitz stark bedroht DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "30c46de8b0d409c0b446",
-      "title": "Tackling illegal wildlife trade, from Cartimar to the internet - Inquirer.net",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXhxeHlEdzJrTkxlYzF0MHJIVVJicTBOZ3lJR25neTBZOTZzQ1dBcXN4Q1V5ZFVicktZWGxVaURXOWRIS2trQm9WTjUtdUNWak9nZU5IbkN1Y3M2c3k2T3MteXZid2NBUHVwd3o2ZmtheEFWNkQtS0xWcS1Vc01vYkFqTVVQS19iaUFleHNTTkE4VnBLeFMza1oxcm83a1Fu0gGmAUFVX3lxTE9hemllN1hOM1ktMVRiSE9OQmM4cGw3ekkyc2FJWGRucnp6aDc1OFMzM2NLUGgxRWI0UHRvaVpuVFBtLVFZb0Vuc2ZBN2ZqVjFmV05HVVhta29RSzA1VHBiVGF2bWg3S0JpTjFRS2h1dW1VZks1YVFOMHA5LUUxc19JdWtVaXAySHRHdkwwQjY4QVd3dV8xQW9TZEs0MjNrZV9SdjJQWHc?oc=5",
-      "date": "2026-09-10T07:00:00Z",
-      "summary": "Tackling illegal wildlife trade, from Cartimar to the internet Inquirer.net",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ae34a07b8caa93422443",
-      "title": "Meeresschutz: Meeresschutzgebiete ermöglichen weniger Vorteile für den Artenschutz als gedacht - energiezukunft",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEVnaExySEVNQ1FOMTFlN1BkRmxFWFZqNTFzcHdfMmdQMThmWTlnVGs0cUJBQ2t4M0ZkZlgtNVJNNXJKLW5odzhFU0RoMVJ2NUtZVGJHS3BIaHgyNHJOenNtNUU0SnBRNnNqY1U4SUtsdjlPTUc2STZEWnE0cVI2b0lJd0MzYU94MjhTajlQVmgtWDZEY2JQRFJmY0tWdS1IUDRFSkZNUkwzMy1IVGJYaDdn?oc=5",
-      "date": "2026-09-10T04:03:59Z",
-      "summary": "Meeresschutz: Meeresschutzgebiete ermöglichen weniger Vorteile für den Artenschutz als gedacht energiezukunft",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "470d5290e0403ffd1302",
       "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
       "date": "2026-07-07T00:00:00Z",
@@ -6242,19 +6318,19 @@
     {
       "name": "EU-Rat – Pressemitteilungen",
       "kind": "policy",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
       "name": "EU-Rat – Umweltrat",
       "kind": "policy",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 14,
+      "count": 12,
       "ok": true
     },
     {
@@ -6266,7 +6342,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 16,
+      "count": 17,
       "ok": true
     },
     {
@@ -6278,19 +6354,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 8,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 31,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 58,
+      "count": 51,
       "ok": true
     },
     {
@@ -6314,40 +6390,30 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
+      "count": 2,
       "ok": true
     }
   ],
   "failures": [
     {
-      "source": "Crossref: elephant conservation",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],

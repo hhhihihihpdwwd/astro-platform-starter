@@ -1,13 +1,32 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T08:15:02.820192Z",
-  "last_successful_at": "2026-12-10T08:15:02.820192Z",
+  "checked_at": "2026-12-11T01:58:56.480467Z",
+  "last_successful_at": "2026-12-11T01:58:56.480467Z",
   "articles": [
     {
-      "id": "37e3d54a0b1657532a52",
+      "id": "9114e1994ee78e952edf",
+      "title": "What happens when we give young people room to lead? - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTgxaWkydndaUHBUU2o1b3lISHZfLWh1bktybHRiZGdOdnhqR3AxTXFyOExnWm5GbWxEMHZqMUw5T3J5Sml3NWpOcnpKVzZsejc3THhDZ08tOGxuZU5GeEZsRUE4aWxPMkhZdlZLZFBSUmtITVYtbjd5WXlMbXJjdi1vR0haMXRyVGtJ?oc=5",
+      "date": "2026-12-10T20:10:07Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "9093d45c0b6a826f8aee",
       "title": "How community rangers protect Asian elephants in China - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXlFUUJSbUpLOFJjaWNUd0Z2NnBiZDlSYlpDYy1Ra0ZFbmxpYzFTbWxCUTNQS09fY2sybUtyR3B6S3hWcktuT21wRlh6QkFYR21ISUVqaWFiQXJscDFObWZJbl8yd1VZNjd0bUY1bHR3emlyVjh2VmpzdnZkbXk4eDRIdnlPN2ZaRGc?oc=5",
-      "date": "2026-12-09T22:44:23Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0FnMm84aWJrOVVrbG1nQ1lONU9yNEJ1YmMwLVRJQ1VSdnR6RUlFLWRaRWdGVldnVEdBdEJaaFZmVkRxdHRjSEI5aWx1Ui0tQmkwcjBlNklLYXNZdjY2RDN4dVNKb2MxUGdCUTlZVk9ma3UwQzBFcFFyUGJzRmxPZ0RmUU1hQnVKMVU4RWxaNWNmcmhkajRtTQ?oc=5",
+      "date": "2026-12-10T02:14:58Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1282,7 +1301,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 35
+      "count": 36
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -1292,12 +1311,12 @@
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",

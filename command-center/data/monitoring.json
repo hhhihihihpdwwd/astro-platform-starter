@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T01:33:25.331597Z",
-  "last_successful_at": "2026-12-13T01:33:25.331597Z",
+  "checked_at": "2026-12-13T15:00:19.688341Z",
+  "last_successful_at": "2026-12-13T15:00:19.688341Z",
   "articles": [
     {
       "id": "02125676d83f57fc3362",
@@ -1193,23 +1193,6 @@
       "summary": "",
       "collected_via": "Google News RSS",
       "market": "International · IFAW"
-    },
-    {
-      "id": "4bf90da08b8cbd351aca",
-      "title": "African traditional leaders unite to strengthen wildlife conservation - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVhjQUFaMy1saUxFT1NOWnJMZ1JRaGswM2d2S3lQMTRaNm04YnZzTVh6T0tkUzlWV1VKVWdCSWlIV2NFU2dDZmdDQjVSanRZamVkbXFpSEgzVXQxU004eTBiejNhX19SNHNSTFRHcmRVLXVpWEZqeGJJR1ByNjB0bWRYb3lOUjYyOEJmYm5HTzNpYjZQS0loQS1n?oc=5",
-      "date": "2026-10-28T07:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "summary": "",
-      "collected_via": "Google News RSS",
-      "market": "International · IFAW"
     }
   ],
   "profiles": [
@@ -1283,7 +1266,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 39
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

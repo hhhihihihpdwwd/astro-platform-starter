@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T09:27:43.363231Z",
+  "generated_at": "2026-12-13T01:32:49.119404Z",
   "articles": [
+    {
+      "id": "653699361652c3550d6e",
+      "title": "Investigation after hundreds of fish found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12T15:02:22Z",
+      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
     {
       "id": "3aad9a3044b4d1f947d6",
       "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
@@ -36,15 +45,6 @@
       "date": "2026-12-12T06:00:33Z",
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-12T01:12:51Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -172,6 +172,79 @@
       "summary": "A wildlife rescue center on Indonesia’s Bangka Island is opening a dedicated rehabilitation facility for a rare venomous primate, following research showing that the species still survives in the wild despite being listed as possibly extinct. The…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
+    },
+    {
+      "id": "5c1daa26f6c1b17e667a",
+      "title": "Private forest owners prefer public involvement in financing biodiversity conservation.",
+      "date": "2026-12-11T00:00:00Z",
+      "url": "https://doi.org/10.1038/s41467-026-80047-0",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Halting biodiversity loss requires substantial additional financing, yet fiscal pressures and competing priorities constrain public spending. We examine whether financing sources influence private forest owners' willingness to supply conservation, using a discrete choice experiment with 1,674 Swedish forest owners. We test preferences for contract design, conservation measures, and financing sources in a high-productivity land-use setting where conservation entails substantial opportunity costs. Financing with public involvement is preferred to purely private financing. Depending on model specification, private schemes mus",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Halting biodiversity loss requires substantial additional financing, yet fiscal pressures and competing priorities constrain public spending. We examine whether financing sources influence private forest owners’ willingness to supply conservation, using a discrete choice experiment with 1,674 Swedish forest owners. We test preferences for contract design, conservation measures, and financing sources in a high-productivity land-use setting where conservation entails substantial opportunity costs. Financing with public involvement is preferred to purely private financing. Depending on model specification, private schemes must offer USD30.5–77.3 more per hectare per year to match the acceptability of public financing. Preferences for public-only and blended financing do not differ significantly. In open-ended responses, owners associate public funders with trust and reliability. These findings suggest that public funds could be targeted toward costly, high-impact conservation practices, such as forest rewetting and enhancing bird diversity. Blended financing and government de-risking may also help scale conservation efforts.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "f029275fc073b316f919",
+      "title": "Correlation between Rabies Infection and Embedded North American Porcupine (Erethizon dorsatum) Quills in Terrestrial Wildlife in the USA.",
+      "date": "2026-12-11T00:00:00Z",
+      "url": "https://doi.org/10.7589/jwd-d-26-00088",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Rabid wildlife may exhibit uncharacteristic behavior, including attacking species that they may usually avoid, such as North American porcupines (Erethizon dorsatum). An association between rabies positivity and embedded porcupine quills in wildlife in North America has been observed for decades, yet most reports of this relationship are anecdotal or on the basis of small datasets. We reviewed rabies testing data for terrestrial wildlife specimens submitted to the Vermont Department of Health Laboratory (VDHL) and the New York State Department of Health Rabies Laboratory between 1 January 2018 and 15 September 2025. A tota",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
+      "id": "b7cf8a48d74e443999c0",
+      "title": "The most archaic toothed whale from the Southern Hemisphere.",
+      "date": "2026-12-11T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.cub.2026.11.034",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "The origin of toothed whales (odontocetes) is focused on the Northern Hemisphere, with fossils of the four basalmost families-Xenorophidae, Simocetidae, Agorophiidae, and Patriocetidae-currently limited to north of the equator.1 A new find from the Oligocene of Aotearoa New Zealand now challenges this pattern and shows that early odontocete evolution occurred on a global scale. Olympicetus kahurangi sp. nov. is the first simocetid from outside the North Pacific. Like other members of the family, it was likely incapable of ultrasonic hearing and corroborates the dual emergence of this ability among basal odontocetes.2 Previ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The origin of toothed whales (odontocetes) is focused on the Northern Hemisphere, with fossils of the four basalmost families—Xenorophidae, Simocetidae, Agorophiidae, and Patriocetidae—currently limited to north of the equator. 1 1. Velez-Juarbe, J. New heterodont odontocetes from the Oligocene Pysht Formation in Washington State, U.S.A., and a reevaluation of Simocetidae (Cetacea, Odontoceti) PeerJ. 2023; 11 , e15576 Crossref Scopus (9) PubMed Google Scholar A new find from the Oligocene of Aotearoa New Zealand now challenges this pattern and shows that early odontocete evolution occurred on a global scale. Olympicetus kahurangi sp. nov. is the first simocetid from outside the North Pacific. Like other members of the family, it was likely incapable of ultrasonic hearing and corroborates the dual emergence of this ability among basal odontocetes. 2 2. Racicot, R.A. ∙ Boessenecker, R.W. ∙ Darroch, S.A.F. ... Evidence for convergent evolution of ultrasonic hearing in toothed whales (Cetacea: Odontoceti) Biol. Lett. 2019; 15 , 20190083 Crossref Scopus (29) PubMed Google Scholar Previous explanations for the initial diversification of odontocetes and mysticetes (baleen whales), such as the emergence of kelp forests 3 3. Tsai, C.-H. ∙ Goedert, J.L. ∙ Boessenecker, R.W. The oldest mysticete in the Northern Hemisphere Curr. Biol. 2024; 34 :1794-1800.e3 Full Text Full Text (PDF) Scopus (15) PubMed Google Scholar or the Antarctic Circumpolar Current, 4 4. Fordyce, R.E. Whale evolution and Oligocene southern ocean environments Palaeogeogr. Palaeoclimatol. Palaeoecol. 1980; 31 :319-336 Crossref Scopus (105) Google Scholar fail to explain their global fossil record. We suggest that the latter reflects an abrupt reduction of previously extensive shelf habitats during Eocene-Oligocene transition, 5 5. De Lira Mota, M.A. ∙ Dunkley Jones, T. ∙ Sulaiman, N. ... Multi-proxy evidence for sea level fall at the onset of the Eocene-Oligocene transition Nat. Commun. 2023; 14 , 4748 Crossref Scopus (20) PubMed Google Scholar which led to the demise of large archaeocetes and created favorable conditions for smaller-bodied baleen and toothed whales.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "2452ca504ce5f5830430",
+      "title": "Coordinated forest and wildlife management promotes abundance and richness in natural forest regeneration.",
+      "date": "2026-12-11T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131572",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Natural regeneration of temperate forests results from interactions of environmental conditions and disturbance events with the decisions of forest and wildlife managers. In Europe however, divergent management priorities of forest and wildlife management often result in regeneration failure, with high densities of ungulate herbivores limiting the abundance and diversity of regeneration. To understand drivers of regeneration dynamics and to address management conflicts, here we aim to quantify the relative importance and joint influence of environmental conditions, forest management, game management, and practitioners' per",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Natural regeneration of temperate forests results from interactions of environmental conditions and disturbance events with the decisions of forest and wildlife managers. In Europe however, divergent management priorities of forest and wildlife management often result in regeneration failure, with high densities of ungulate herbivores limiting the abundance and diversity of regeneration. To understand drivers of regeneration dynamics and to address management conflicts, here we aim to quantify the relative importance and joint influence of environmental conditions, forest management, game management, and practitioners' perceptions on regeneration abundance and diversity within three regeneration stages. Data on regeneration, forest structure, wildlife densities as well as on forest and game management were collected within 18 study regions on 868 forest plots in Austria and analysed using Bayesian networks and Bayesian generalised linear regression. Regeneration showed strong spatial heterogeneity, with abundant seedling cohorts but consistently lower sapling and juvenile densities and richness. With progressing regeneration stage, the explanatory power of the models declined, as did the number of drivers detectably associated with regeneration. Wildlife density was credibly associated with reduced regeneration abundance and richness at the sapling stage, in which regeneration is most sensitive to browsing. Practitioners’ perception of the role of forest functions was itself associated with sapling richness and abundance. Forest management accounted for the larger share of the explained variation at every stage, but its credible interval was separated from that of game management in only two of six models, so neither family dominates. Together with the concentration of the game-management signal at the sapling transition, this indicates that successful regeneration in European temperate forests requires forest and wildlife management to be coordinated, and that coordination matters most at the regeneration stage where a cohort grows into the browsing layer.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "1348a5c9786d5fb18495",
+      "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
+      "date": "2026-12-11T00:00:00Z",
+      "url": "https://doi.org/10.1080/22221751.2026.2776304",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "45a1370099ee9d2e5e6b",
@@ -363,6 +436,15 @@
       "kind": "media"
     },
     {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "da5d9dce56b90b762ee5",
       "title": "David Attenborough working on first children’s book ‘about the real world’",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
@@ -456,6 +538,21 @@
       "abstract_excerpt": "Small-brained hominins already show surprisingly sophisticated tool use and behaviour.",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_unavailable": true
+    },
+    {
+      "id": "79f88e3c5d355f31aef0",
+      "title": "Northern elephant seal gammaherpesviruses and anelloviruses share an evolutionary history with other phocid and otariid viruses.",
+      "date": "2026-12-10T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.virol.2026.111173",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Northern elephant seals (Mirounga angustirostris) offer a valuable mammalian system for studying viral dynamics due to their seasonal congregation in dense colonies during physiologically stressful periods (molting, breeding), complemented by 60 years of population monitoring at Año Nuevo State Park (California, USA). Despite links between viruses and seal health in wild and captive populations, quality genomic sequences of phocid-infecting DNA viruses remain scarce. Using metagenomics, we characterized gammaherpesvirus (n = 4) and anellovirus (n = 95) genome sequences from nasal and rectal swabs of 86 northern elephant se",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Northern elephant seals (Mirounga angustirostris) offer a valuable mammalian system for studying viral dynamics due to their seasonal congregation in dense colonies during physiologically stressful periods (molting, breeding), complemented by 60 years of population monitoring at Año Nuevo State Park (California, USA). Despite links between viruses and seal health in wild and captive populations, quality genomic sequences of phocid-infecting DNA viruses remain scarce. Using metagenomics, we characterized gammaherpesvirus (n = 4) and anellovirus (n = 95) genome sequences from nasal and rectal swabs of 86 northern elephant se",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "f3a50891b16171db69b5",
@@ -4595,6 +4692,15 @@
       "kind": "media"
     },
     {
+      "id": "2f47c76cd1ee5a73d363",
+      "title": "100 Bäume für den Klima- und Artenschutz verschenkt - Stadt Versmold",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOFd5cEk5R2xxWDRLR0IwYUJNR0ZJSFRUZmkyNS0zY2lSM21lS3hMeVEtZHhleFloMGpzVm9nQlpHOTZZQ0hzUmZ1Q2pZc2ZaRGdxdFhqSHlsamhYSUdUXy1OaEVEakRQTzg0RDBqY3pUaXA2?oc=5",
+      "date": "2026-11-18T08:00:00Z",
+      "summary": "100 Bäume für den Klima- und Artenschutz verschenkt Stadt Versmold",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "9e615a83da2c07a78849",
       "title": "Eleven animals rescued following bust for illegal wildlife trade - Algoa FM",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnlESU9UbjhJR0NER3FqM2JrTU1wUHFreE5ReVR1MkNGZUROQkJjb0lEUk1jaXoySGJzRVFkdGs1RUstS21CUkR6U19abW9yM3RJVHl1N2Fva0FHb05yMkZxUE9WNUl6QXF0WFRiRndldzZLRVVaM3IwVTI0MVFwYnhaRWxZbldiNlBaTnZFWG9HOGd6S3hORHF2RDdMZTBu?oc=5",
@@ -6250,6 +6356,15 @@
       "kind": "media"
     },
     {
+      "id": "b4612db10ae810ef8745",
+      "title": "Wildlife caught in Spain’s devastating wildfires - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDhvUTZsdE96aDdGSWZyTWlYenNHeUg4dThZMUFOcE1qTklrQ0NVeXljemJyQWhMdFZvRUV3ZzFwVWtoSDM2WkxTM2s3UldWelo5UTNQenp6SlB1QVBLZFFxdW50NjBEQTNGY29CbHFfUnV4b250dUV3VEpCYkFtV0k2eVo2OHRBYUVz?oc=5",
+      "date": "2026-09-16T07:00:00Z",
+      "summary": "Wildlife caught in Spain’s devastating wildfires International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
+      "kind": "ifaw"
+    },
+    {
       "id": "b7f23ee48e1927c56781",
       "title": "IFAW expands support as wildlife rescue centers remain under pressure in France - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWY1ZjNDVUd3VG9aazIzeVVxaENzZ2tEZXA4bTlsUE05d1JaZ3FOTi1Cd1ZOWEhPQkJkTDdhUkVTdnVJVE5uOXRaQXNCU2xIakFwQlFUd3FNQjJYUWt4eDdIaW96WjlVLTRZUzJWdU51REZDRkF6SWkwc2xaX0pHMWtVZEZjYjNHWHNxTVpqeGdrWVZ0SGc?oc=5",
@@ -6257,132 +6372,6 @@
       "summary": "IFAW expands support as wildlife rescue centers remain under pressure in France International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "8bd5007690a16c19e4d0",
-      "title": "Global Reptile & Amphibian Pet Trade Is Fueling Wildlife Trafficking & Threatening Species With Extinction - World Animal News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdmFRVnZfNG1JTl9tRVViNTlFdEI1VHZwVk9WWElncHJoSlFPQ0FYd19KYWtkTXFaU0hzNk83NlVPczZCMXVpQWN2MkVodHZROWJFNjFuTEVvelQtcEtrWW9UcmxNeU5ZdElJc20zLTVhUlg4Yi05QTEzQnJzTnRueThCNkRSeTlYa2dTX1dud0VJT1dzcnRTZUgwLUd0Uk9zSTRJTUltYl80QnRtYndMbVNvZzJ6MWwzYTB1ZWtrUF9hcU9jNFNoblRWbGJNdVZRdDF5aVpsWXh0UQ?oc=5",
-      "date": "2026-09-15T07:00:00Z",
-      "summary": "Global Reptile & Amphibian Pet Trade Is Fueling Wildlife Trafficking & Threatening Species With Extinction World Animal News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "8149c605ea467a13a643",
-      "title": "Lernen und Schlemmen in außergewöhnlichem Ambiente: „Artenschutz für die Zukunft“ - Tiergarten Nürnberg",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU0hfZlJxcW5CcU56TWFjZnRJR0FfWmxyS0FPMmJfNjdlWFJneURlckNZOUJWQU9vMG9BLW53Z3dfWkJ0cjN6OHV5LXJ4RUdTTGJBSXR2VDB6UndtNnhIb2pRYWdGX3FDSDgwbUlLbVh5a3FBRWxYRVhEanBOQXBTbXBrR3lOc3B4NmtsZVlpMXFYekY5a0V0LUZFZmpiaEYtdkl0b0NIVjVEZmVlTk5pRnMwUm4yVnowYTFDNmZCc0U0MWRreV9ING9PLUhQMFJGNnYzRFV2VndfU28?oc=5",
-      "date": "2026-09-14T10:20:14Z",
-      "summary": "Lernen und Schlemmen in außergewöhnlichem Ambiente: „Artenschutz für die Zukunft“ Tiergarten Nürnberg",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2e2925f12ac1decd0904",
-      "title": "Studie: Bürokratie bremst Forstleute beim Artenschutz - Forstpraxis",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTZESmNSeXoyXzJlc3NwazljSEQ1SlpkbHFkX2EtMGdTWnhmcmJKLVBWODVJOENVZWFpTUFOaXQtQUZ5MlVCWDBWUnp1Wi1aVHBSeFQtZmQ4eHFVRU9USFhhc2xHT2l1MEFGUVFjRDliX1N4VXFtRmYzRWhzQ002Q3BDazRZb2ZNdENEd2Jxaw?oc=5",
-      "date": "2026-09-14T07:00:00Z",
-      "summary": "Studie: Bürokratie bremst Forstleute beim Artenschutz Forstpraxis",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "b30977831ed00f4464d7",
-      "title": "Hoffnungsschimmer für den Artenschutz: Island erwägt Verbot kommerziellen Walfangs - taz.de",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQelRaTkVHekZyRk1DZ3NpYjdBbVJGbUEyNk9NaTRsRHM1YVdzdjk4c3RQcVZ4V1dvRlluZjVKcTdPVXJmc1RMMTVDOFJJM2lfUDk4SHFWQk5KZWNrRVpmbmdlUi0tT19sUGw4Z3JDQkY?oc=5",
-      "date": "2026-09-13T07:00:00Z",
-      "summary": "Hoffnungsschimmer für den Artenschutz: Island erwägt Verbot kommerziellen Walfangs taz.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "470d5290e0403ffd1302",
-      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
-      "date": "2026-07-07T00:00:00Z",
-      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
-      "source": "PNAS Nexus",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
-        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
-        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
-      ],
-      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "5e6a2eb15c9412692a28",
-      "title": "Ship strikes of fin whales in the north-east atlantic: identifying hotspots and simulating mitigation measures",
-      "date": "2026-03-02T00:00:00Z",
-      "url": "https://doi.org/10.1007/s10531-026-03262-7",
-      "source": "Biodiversity and Conservation",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Studie untersucht Kollisionsrisiken für Finnwale im Nordostatlantik und simuliert unterschiedliche Möglichkeiten, diese Risiken zu verringern. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wo treten im Nordostatlantik besonders hohe Risiken für Kollisionen zwischen Finnwalen und Schiffen auf?",
-        "Vorgehen: Die Veröffentlichung identifiziert räumliche Risikoschwerpunkte und vergleicht modellierte Möglichkeiten, das Kollisionsrisiko zu verringern.",
-        "Einordnung: Für die Pressearbeit wäre die Verbindung von Meeresarten-Schutz und konkreten Schifffahrtsmaßnahmen relevant. Regionale Übertragbarkeit und Modellannahmen müssen im Original geprüft werden."
-      ],
-      "abstract_source_text": "Large whales are likely the marine megafauna most at risk from vessel collisions. However, studies often identify areas of greatest risk by calculating two-dimensional overlap metrics, overlooking vertical overlap in the three-dimensional water column. This study quantifies collision risk for fin whales in the north-east Atlantic by including dynamic parameters in collision risk models and simulates potential mitigation measures. Dive profiles of 21 fin whales instrumented with time-depth recorders in the Azores were used to estimate the proportion of time spent within reach of vessel draughts across the north-east Atlantic. Fin whales were at greater vertical risk at night, with a median dive depth of 5 m compared to 12 m during daylight hours. When dive depths (vertical risk) was integrated into spatio-temporal variation of vessel characteristics and animal distribution, 972 (796–1200 when incorporating uncertainty in animal density estimates) collisions were estimated to occur annually, of which 641 (525–791) were likely to be fatal – when assuming no avoidance response. This is well above the estimated sustainable potential biological removal level of 131 individuals a year in this region. Simulation of potential mitigation measures indicated that re-routeing shipping lanes may be largely infeasible, whereas vessel slowdowns may be more practical and effective to minimize population-level impacts to a vulnerable species. However, how such measures would be accepted by the shipping industry remains to be seen. These findings provide a quantitative assessment of ship-strike risk and inform mitigation methods, providing an invaluable basis for discussions with environmental managers and maritime authorities.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "8ee99df671227bd8b0ba",
-      "title": "Two decades of changes in the global network of illegal wildlife trade",
-      "date": "2025-12-13T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70196",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Studie analysiert Veränderungen im internationalen illegalen Wildtierhandel zwischen 2000 und 2022 und nutzt dafür Handelsdaten sowie Netzwerkanalysen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie hat sich das internationale Netzwerk des illegalen Wildtierhandels zwischen 2000 und 2022 verändert?",
-        "Vorgehen: Das Forschungsteam nutzt Daten des Wildlife Trade Portal von TRAFFIC, Daten über legalen Handel aus der CITES-Datenbank als Vergleichsmaßstab sowie Netzwerkanalysen. Untersucht werden Veränderungen bei Handelsbeziehungen und der Rolle einzelner Länder.",
-        "Einordnung: Die Studie betrachtet dokumentierte Handelsdaten, nicht den gesamten unentdeckten illegalen Handel. Meldeverhalten und Datenlücken können die Ergebnisse beeinflussen. Die Originalstudie muss vor einer Pressemitteilung für konkrete Länderangaben und Zahlen geprüft werden."
-      ],
-      "abstract_source_text": "Understanding how illegal wildlife trade (IWT) has changed over time is fundamental for biodiversity conservation; however, knowledge of the network remains limited. We used TRAFFIC's IWT dataset, legal trade data from the CITES legal wildlife trade database as a benchmark, and network analysis to identify changes in IWT from 2000 to 2022. The center of IWT shifted from Europe to Asia around the 2010s, especially through the direct flow of some species, such as rhinoceroses and pangolins, from Africa to Asia and within Asia. Despite the prominence of Africa and Asia, the network remained global and involved players on all continents, as demonstrated by a low tendency of high-degree nodes to connect to each other and a large core of about 50% of the nodes. The IWT network expanded significantly from 49 countries in 2000 to 110 countries in 2018. There was a similarly dramatic increase in the number of trade connections, from 52 edges in 2000 to 266 in 2018, highlighting the growing complexity of the trade. During the COVID-19 pandemic, the IWT network exhibited resiliency; there was only a gradual decline in participating countries from 90 in 2020 to 72 in 2021. Also, during the pandemic, network clustering and geodesic distance were maintained, underscoring IWT's adaptability despite global disruptions. These network properties explain the persistent nature of IWT and suggest constant monitoring is necessary to keep up with changes in the network.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "5d44d0a1f12529db7c01",
-      "title": "Promoting human–elephant coexistence through integration of AI, real-time alerts, and rapid response",
-      "date": "2025-11-11T00:00:00Z",
-      "url": "https://doi.org/10.1111/csp2.70186",
-      "source": "Conservation Science and Practice",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung beschreibt einen Ansatz zur Verringerung von Mensch-Elefant-Konflikten, der automatisierte Warnungen mit schnellen Einsätzen vor Ort kombiniert. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Können KI-Kameras und schnelle Warnmeldungen helfen, gefährliche Begegnungen zwischen Menschen und Elefanten zu verhindern?",
-        "Vorgehen: In Westbengalen in Indien lösten Kameras bei Elefanten-Nachweisen Meldungen an Einsatzteams aus. Im Untersuchungszeitraum wurden laut Studie 266 Elefanten-Ereignisse erfasst; Warnungen erreichten die Empfänger im Mittel nach rund 42 Sekunden.",
-        "Einordnung: Die Autoren berichten von kürzeren Reaktionszeiten. Das ist ein vielversprechender Ansatz, aber keine Garantie für denselben Effekt in anderen Regionen; lokale Bedingungen und die Einbindung von Einsatzteams sind entscheidend."
-      ],
-      "abstract_source_text": "Human–elephant conflict has become a conservation challenge in Asia and Africa resulting in considerable human fatalities annually. We deployed an AI‐embedded camera‐alert system in a conflict hotspot in West Bengal, India to determine if AI algorithms could accurately detect elephants and if real‐time alerts that triggered a rapid response could prevent serious incidents. The system successfully detected elephants near villages (266 events) and transmitted real‐time alerts () permitting quick response by field personnel to prevent conflict (, SD = 12.4 min to arrival). Matriarch herds of elephants were detected mostly at night when human traffic was minimal; lone adult bulls, the class most prone to conflict, were detected day and night. Frequent detections of humans (33,217 events) on routes used by elephants highlighted the value of real‐time monitoring especially during daytime. Twelve human fatalities and eighteen serious injuries occurred in the study area between 2019 and 2023 but none during deployment of the AI system, supporting the hypothesis that alerts integrated with rapid response can reduce conflict. Loss of lives and livelihoods underscore the urgency of applying this approach to other elephant ranges and adapting AI models to conflict‐prone species to provide early warning and promote coexistence.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "bb0591d4b410e25441cc",
-      "title": "A multi-model analysis of global pangolin trade from CITES records (1977–2024): Implications for species conservation",
-      "date": null,
-      "url": "https://doi.org/10.1016/j.gecco.2026.e04117",
-      "source": "Global Ecology and Conservation",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Arbeit wertet internationale CITES-Handelsdaten über Schuppentiere von 1977 bis 2024 aus, um Trends und Handelsmuster zu untersuchen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Welche zeitlichen und räumlichen Muster zeigt der internationale Handel mit Schuppentieren?",
-        "Vorgehen: Die Arbeit analysiert Handelsinformationen aus CITES-Aufzeichnungen für den Zeitraum 1977 bis 2024 mit mehreren Auswertungsmodellen.",
-        "Einordnung: Solche Daten helfen, Handelsstrukturen zu beschreiben. Weil gemeldeter Handel nicht mit dem gesamten illegalen Handel gleichzusetzen ist, sollten Aussagen zu Trends immer auf die genauen Definitionen der Studie gestützt werden."
-      ],
-      "abstract_source_text": "Pangolins are the world’s most intensively traded mammals, primarily targeted for their scales, meat, and body parts. Consequently, international trade continues to threaten their existence, despite legal protection. Using CITES trade records from 1977 to 2024, we examined temporal, geographic, and taxonomic patterns of pangolin trade after rigorous data cleaning and standardization. Poisson regression generalized linear mixed models (GLMM), and a zero-inflated negative binomial (ZINB) model were employed to examine trade trends, accounting for overdispersion and excess zeros. Our findings reveal a long-term decline in reported legal trade, yet a marked shift in species and trade dynamics. Historically dominated by Asian species such as Manis javanica, M. crassicaudata, and M. pentadactyla, the trade has increasingly involved African species, including M. gigantea and M. tricuspis, in recent years. Since 2000, reported exports from and imports to China have declined significantly and are now comparable to those of other major countries, indicating substantial progress in controlling the pangolin trade. Following the 2016 uplisting of all eight species pangolin to Appendix I, the legal international trade declined sharply, although unreported trafficking may persist beyond CITES records. Overall, this shift reveals the depletion of Asian populations and the rising exploitation pressure on African species. Our findings highlight a clear shift in global pangolin trade, with African pangolins now replacing Asian pangolins, and highlight the vital need for stronger enforcement measures and monitoring that directly target commercial demand.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6413,13 +6402,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 14,
+      "count": 15,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
@@ -6431,7 +6420,7 @@
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -6449,7 +6438,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 50,
+      "count": 52,
       "ok": true
     },
     {
@@ -6473,20 +6462,20 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6495,24 +6484,11 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-12",
-    "id": "d70d9d6d754c5f9c109a"
+    "date": "2026-12-13",
+    "id": "91361192fe23fcaade55"
   }
 }

@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T23:24:46.571649Z",
-  "last_successful_at": "2026-12-14T23:24:46.571649Z",
+  "checked_at": "2026-12-15T17:02:14.864044Z",
+  "last_successful_at": "2026-12-15T17:02:14.864044Z",
   "articles": [
+    {
+      "id": "038de41332dccac5feb5",
+      "title": "‘Bird Shazam’ reveals nature’s bounce back after Black Summer - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUjVuZkRfazA2WTFNQjJBNmJXZDFXWG9BMWZQUEE4UjVRV3ZoaVFzR2lzMElzOHJ0ZVJIM2ZCWnBfVmJJT3AtZ01jYVJnQ1VEZ0E4YnE1clhidzE0TTZ3cktDamNMa01EUEIwRUJPRjRtNVRueUZud244ODNBX2lmRzVqcVUtSFBGQ2hyVTZpZ3ZXRkROOUNSMQ?oc=5",
+      "date": "2026-12-15T10:17:16Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "edf1c5f6192074f612d5",
+      "title": "News - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUklER1FKejBVbmEwZmJqUDZiOE1kSXdZb2tXRk1KdVBxVy1SY0JIcDJ0bi1falV6cFJEaVl6N1ZBejd5bXkzSjdBeVhScGQxM0ZWMnczMzJYd2J3eXNz?oc=5",
+      "date": "2026-12-15T09:25:02Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "3f6dabd44f24c7f59f5b",
       "title": "How the high seas connect migratory marine animals - International Fund for Animal Welfare | IFAW",
@@ -1270,23 +1308,6 @@
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
-    },
-    {
-      "id": "f38d58ec8c0e7cbd88eb",
-      "title": "African traditional leaders sign Lusaka declaration - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXZTbVd2aTVCWVJybVRpQU16QXBVUlNUakpnbzV2Y0pjdGo1RmZQTVVVUFAzakpGUlNLdjdyRUtqazJuOWt6bXJaa01LWEt2N2dUZllFNkFYVkwxR0JEdjRkb2dmTmQ5X2RJcWt6T3lvVFBJRHMweC1JM1pJXzI2cWRrOHlOZmNsRmFJZUZnYTJSbXFsdTJhZ3Uzek9xWjRyZnFNUUd1MnEtRm5Ic3c?oc=5",
-      "date": "2026-10-30T07:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "summary": "",
-      "collected_via": "Google News RSS",
-      "market": "International · IFAW"
     }
   ],
   "profiles": [
@@ -1360,7 +1381,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -1370,12 +1391,12 @@
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",

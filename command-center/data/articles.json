@@ -1,7 +1,124 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T23:24:25.575752Z",
+  "generated_at": "2026-12-15T17:01:54.223145Z",
   "articles": [
+    {
+      "id": "35b3787ac98247d482ec",
+      "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+      "date": "2026-12-15T16:00:01Z",
+      "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice The US Environmental Protection Agency (EPA) is planning to shut down a huge public…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "4073337cf00598531eef",
+      "title": "Jane Goodall’s legacy lives on in new grants through her foundation",
+      "url": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/",
+      "date": "2026-12-15T15:43:06Z",
+      "summary": "Jane Goodall, one of the most famous and lauded conservationists of all time, died on Oct. 1, 2025, but her life’s work continues on. The Jane Goodall Legacy Foundation (JGLF), based in Geneva, has recently awarded grants to 10 projects around the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6720dfd30c213bd60fc7",
+      "title": "New dog-faced bat species adds to Atlantic Forest’s remarkable biodiversity",
+      "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
+      "date": "2026-12-15T15:02:57Z",
+      "summary": "A new bat species in South America is a member of a genus colorfully known as the dog-faced bats, for their dog-shaped heads and snouts. Dubbed the southern rufous dog-faced bat or Molossops olrogi, the new species is found primarily in the Atlantic…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "7956a31172fabae835bd",
+      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T14:10:23Z",
+      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "dc7a7033bde78dd4d9c0",
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T13:46:54Z",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "7eec3c443d5178e34ec0",
+      "title": "Naturpark Weißbach: Mit einem Weihnachtsgeschenk zum Artenschutz beitragen - MeinBezirk.at",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDlyZ1BaUGo3a0Z5eHhJOWNubThRMUFHRFZuZ0JSVE5COTFsWkE4cFVyUmprVDM5YVZnajVGNTZ6WmVEcWR5RnhOb0NDOHRfM24xOXJUaDJiYUdFR1cyZ2JiRlRoeFlmbVB2RkxiNzRqMXlvWFFlbEdwWmZUUmpMNlZYZkVpZTBzckdfTkNwU3V4TzFjOERPT3hDZDhveWZGZkxUVFpqWFFSVUU?oc=5",
+      "date": "2026-12-15T12:13:48Z",
+      "summary": "Naturpark Weißbach: Mit einem Weihnachtsgeschenk zum Artenschutz beitragen MeinBezirk.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "58966f69a21d5be52a3b",
+      "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+      "date": "2026-12-15T10:00:18Z",
+      "summary": "We pay dearly for short-termism and cuts on climate, employment, defence and health. Prevention isn’t just better than cure – it’s vastly cheaper Chancellor John Healey did something bold in his budget – he created a new category of public spending…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "7192ed702a53f8a26921",
+      "title": "Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/",
+      "date": "2026-12-15T08:26:00Z",
+      "summary": "The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13).",
+      "source": "EU-Rat – Pressemitteilungen",
+      "kind": "policy"
+    },
+    {
+      "id": "c6eb3dd65a3f18f4d64f",
+      "title": "Artenschutz bei Minusgraden: LBV pflegt Lebensraum des Großen Brachvogels - Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa25VaFpfbnlvbVBsUlRHZVhGUkhfeng4X1djYWZ2NWVNVG8tcUlHSUtKMFpUUU9rNW5pT0VrdW9ZanpZanQxczhGNGU2Z2ZlUDVXb3FjZ0Q1RTJfTzJHZ25ZMkFlcm03dkRnLTAtbzctcUszVEhlQnJmdl84d2xqQUUzTVY3anZ6RjNMdjNGcEJkSWx1TDRQM2NMeEhUZTlBeWVTOE5tU0pCSHBoYXYxSEIyRkRoNkV3V0kyNjlrRVZJNDlJTUh6UjFoSjh1RUtnWkptZXRQRlA2Zw?oc=5",
+      "date": "2026-12-15T08:25:48Z",
+      "summary": "Artenschutz bei Minusgraden: LBV pflegt Lebensraum des Großen Brachvogels Augsburger Allgemeine",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1231f804738295cbe111",
+      "title": "The women tracking jaguars in Mexico’s last rainforests",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+      "date": "2026-12-15T07:44:14Z",
+      "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Using camera traps and their knowledge of the landscape, they’ve documented at least 24 mammal…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "2fac69f080137da7a209",
+      "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+      "date": "2026-12-15T06:00:14Z",
+      "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said. Seventy-five…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "f247a40024234b8a2306",
+      "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
+      "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+      "date": "2026-12-15T03:00:01Z",
+      "summary": "KANCHANABURI & RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu Nam Ron border checkpoint in Kanchanaburi province, Thailand, 2 kilometers, or just over a mile, east…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "34a783ab73e3110f33a3",
+      "title": "Protecting wildlife in DRC amid conflict",
+      "url": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
+      "date": "2026-12-14T23:35:01Z",
+      "summary": "Aline is a 22-year-old ranger at Kahuzi-Biega National Park in Democratic Republic of Congo. While walking through the dense forest where she used to work for three years before rebels attacked, she notices that none of the things she knows should…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "15eb48f6332c653d25f8",
       "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
@@ -25,7 +142,7 @@
       "title": "New environment minister appointed to tackle climate change challenge",
       "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-14T19:30:30Z",
-      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
       "source": "BBC – Wissenschaft & Umwelt",
       "kind": "media"
     },
@@ -165,6 +282,51 @@
       "kind": "media"
     },
     {
+      "id": "ded5ae3392f926277b59",
+      "title": "Natural temporal variation drives biodiversity and coupled ecosystem shifts in abyssal benthos targeted for mining.",
+      "date": "2026-12-14T00:00:00Z",
+      "url": "https://doi.org/10.1038/s41467-026-79807-9",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Polymetallic nodule mining is being explored commercially in the Clarion-Clipperton Fracture Zone (CCZ), central-eastern Pacific, yet detecting its impacts requires reference conditions that capture natural ecological variability. Most CCZ surveys are spatial snapshots with limited temporal replication, so natural variability cannot be separated from anthropogenic change. Here we present an integrated three-year baseline across microbes, foraminifera, meiofauna, and macrofauna in the NORI-D area ( ~ 1700 samples, ~360,000 specimens). Temporal variability dominated community change, explaining ~30% of total variation versus",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Polymetallic nodule mining is being explored commercially in the Clarion-Clipperton Fracture Zone (CCZ), central-eastern Pacific, yet detecting its impacts requires reference conditions that capture natural ecological variability. Most CCZ surveys are spatial snapshots with limited temporal replication, so natural variability cannot be separated from anthropogenic change. Here we present an integrated three-year baseline across microbes, foraminifera, meiofauna, and macrofauna in the NORI-D area ( ~ 1700 samples, ~360,000 specimens). Temporal variability dominated community change, explaining ~30% of total variation versus ~12% for spatial differences among three management zones. Shifts were driven by organic matter quality rather than bulk carbon supply: lability declined by year three while total organic carbon remained stable. Responses differed among groups but were linked across size classes; animal density and diversity declined as food quality fell, whereas foraminiferal density and diversity and microbial diversity increased, with network analysis indicating associations linked to competition, predation, and nitrogen-cycling feedbacks. Over 3700 taxa were recorded, with rarefaction indicating 58–98% of estimated richness captured. Abyssal plain communities can therefore undergo substantial natural reorganization, providing the temporal and ecological context needed to detect mining impacts and inform regional environmental monitoring before and after mining.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "38bc0bd2a00c1f2cabc2",
+      "title": "Characterizing superspreaders in wildlife populations: challenges and opportunities.",
+      "date": "2026-12-14T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.tim.2026.11.011",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Superspreaders are expected to play important roles in wildlife infectious disease outbreaks, yet the topic of wildlife superspreading has not been thoroughly explored or formalized. Here, we draw attention to limitations of previous approaches that have focused on only one component of superspreading, namely the number of contacts (supercontacters) or the amount of pathogen shedding (supershedders), which are often used to infer individual superspreading potential. We highlight technical advances that make it increasingly feasible to measure wildlife contact rates, infectiousness, and duration of infectiousness, and argue",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Superspreaders are expected to play important roles in wildlife infectious disease outbreaks, yet the topic of wildlife superspreading has not been thoroughly explored or formalized. Here, we draw attention to limitations of previous approaches that have focused on only one component of superspreading, namely the number of contacts (supercontacters) or the amount of pathogen shedding (supershedders), which are often used to infer individual superspreading potential. We highlight technical advances that make it increasingly feasible to measure wildlife contact rates, infectiousness, and duration of infectiousness, and argue",
+      "abstract_origin": "Europe PMC abstract excerpt"
+    },
+    {
+      "id": "6e2fb7a317728a7b5cd3",
+      "title": "Does Adding the Elephant Ear Sign Improve the Positive Predictive Value of Multisign Radiographic Assessment for Acetabular Retroversion?",
+      "date": "2026-12-14T00:00:00Z",
+      "url": "https://doi.org/10.1097/corr.0000000000004225",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Background Acetabular retroversion is an important but often underrecognized structural hip abnormality that may contribute to femoroacetabular impingement, labral injury, cartilage damage, and early hip osteoarthritis. AP pelvic radiographs remain an important imaging modality for screening and initial identification of acetabular retroversion. The crossover sign (COS), posterior wall sign (PWS), and prominence of the ischial spine sign (PRISS) have been widely used in routine radiographic assessment; however, the diagnostic reliability of the COS as a single radiographic indicator may be limited by pelvic tilt, pelvic ro",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "BACKGROUND: Acetabular retroversion is an important but often underrecognized structural hip abnormality that may contribute to femoroacetabular impingement, labral injury, cartilage damage, and early hip osteoarthritis. AP pelvic radiographs remain an important imaging modality for screening and initial identification of acetabular retroversion. The crossover sign (COS), posterior wall sign (PWS), and prominence of the ischial spine sign (PRISS) have been widely used in routine radiographic assessment; however, the diagnostic reliability of the COS as a single radiographic indicator may be limited by pelvic tilt, pelvic rotation, and reader-dependent interpretation. The incremental diagnostic value of the elephant ear sign (EES) as an additional radiographic feature in multisign assessment remains unclear. QUESTIONS/PURPOSES: Compared with the conventional radiographic strategy based on the COS, PWS, and PRISS, does incorporation of the EES improve the positive predictive performance of multisign radiographic assessment for acetabular retroversion? METHODS: Between June 2021 and December 2023, we evaluated 1250 consecutive outpatients presenting with hip pain, restricted hip motion, or mechanical symptoms such as clicking or catching. Of those, we considered adults age 18 years or older presenting with these symptoms as potentially eligible. After eligibility assessment, 61% (766 of 1250) were excluded because of previous hip surgery, osteonecrosis of the femoral head, structural spinal deformity, or a history of hip infection, and another 12% (149 of 1250) were excluded because they did not complete the required imaging assessment, leaving 27% (335 of 1250) who met the eligibility criteria. All included patients underwent standardized AP pelvic radiography and hip CT as prespecified examinations; CT was obtained independently of the radiographic findings and served as the reference standard. Patients were divided into two groups based on CT: acetabular retroversion (24% [80 of 335]) and no acetabular retroversion (76% [255 of 335]). Patients were 18 to 65 years of age, and 44% (149 of 335) were men. Two associate chief physicians independently assessed the images using DICOM software, including one external reader with limited previous experience interpreting the EES. During radiographic assessment, readers were blinded to the CT classification and to each other's assessments. Both readers repeated the CT measurements after 2 weeks. Interobserver Cohen κ for the four radiographic signs ranged from 0.68 to 0.75. Intraobserver κ was 0.94 and 0.93, respectively. Using consensus radiographic classifications, we calculated sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and positive likelihood ratio (+LR) for each sign. PPVs with 95% confidence intervals (CIs) were also evaluated for multisign strategies, including the conventional COS, PWS, and PRISS combination and combinations incorporating the EES. RESULTS: The COS had a sensitivity of 80%, specificity of 78%, PPV of 53% (95% CI 44% to 62%), NPV of 93%, and +LR of 4. The PWS had a sensitivity of 85%, specificity of 95%, PPV of 85% (95% CI 75% to 92%), NPV of 95%, and +LR of 18. The PRISS had a sensitivity of 94%, specificity of 93%, PPV of 80% (95% CI 70% to 87%), NPV of 98%, and +LR of 13. The EES had a sensitivity of 96%, specificity of 91%, PPV of 77% (95% CI 68% to 85%), NPV of 99%, and +LR of 11. Among three-sign combinations, the combin",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
       "id": "29c36e41e5905343fd7b",
       "title": "Wildtierhandel: Über 107'000 Arten betroffen - TierWelt – Das Tier- und Naturmagazin",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekhnNy01bEdaR05TbEUxcE9FaWRHbVlRYjhneG1jX2pYTjM4S051aGt5MWh2Q0VReWRnV0JnSVZGVFo0Wmthd09TQ25fbEFfTmlNM0I1MUhBSC1QbVlvdk1iTEdwZWRQMEZ4S0NSMDdsNXM1dHpRcEtyaGp5RHlPY21pZDdieUp3aDdjZ3Jhak55dVBmSlZfbkRkNlNXVUNILWlxTVBCcmVoOTByNkVfYThKVVo?oc=5",
@@ -189,6 +351,15 @@
       "date": "2026-12-13T12:50:20Z",
       "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
       "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-13T08:00:00Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -650,15 +821,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenZVVGJnNkRaZDlCei1HdkpRZjZFc2liTzZBNFUxVTZKbW1mT3g3aURCSjlNNHkxS0RIcl9pQUhyd2RtZjR4N1U4MEF3czVPVjl5SHhEUEYzbU0yWndxUFJfcF9ieHRUeTM5X2lrUHpEejRRbUdLUko2MkFDaTlzMHljOTYtY3BMc21sMG1adlNJRlU?oc=5",
       "date": "2026-12-10T09:48:00Z",
       "summary": "Nationalpark: Eine Million Euro für Artenschutz Dolomitenstadt",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-10T08:00:00Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -1172,21 +1334,21 @@
       "kind": "media"
     },
     {
-      "id": "40629d743e2cca5cc712",
-      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZTVxTDQzSm1XZjNFQWJjd2JPeGRDc2lNQkJBYWFMM1IyS0FSMWw0dTFzbFE3MDZuZGY2TklTVktPcVNfd1dBN3E1RWs2TkFLblRMNXBUUVBvZlByaTFKamtvUkdKaHF1d1p6b0FmOFZaejlWQk0zdXEyZkd5b1FSVGdBaTdlTDBZc3FEZDlmSEoxZTBxWlM3VjVLU1BtaEh6ZmRLZC1uU0x4bGQ0dEw2OEFMQ2ZHUkFBMzlEemVKTkN4blNHZ1l4alhJa2xhNEVjcHFXWTlBZUQ0ajhRWTNFMHRjWUdLM0tpaHh6aDlTc3drbjQ?oc=5",
-      "date": "2026-12-08T14:05:17Z",
-      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "9d37aa9c7da6547948ca",
       "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
       "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
       "date": "2026-12-08T14:00:43Z",
       "summary": "Strong and sustained law enforcement actions against wildlife traffickers in recent years have disrupted the illegal jaguar trade in Latin America, making it discreet and opportunistic rather than open and an organized crime, according to…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "03db7b9d4bfcd145f97f",
+      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnhYWFVBVlJHa0pfRVU1UHliTm9vQlc3cWN1VEZSVHBTLTdaZTVuWE1jM2EtU0NGM1VxZHFodVh6YVZEYURiaVBEU0hyLTZ1OHdOSWloMGxyZlZiMzVhNzJzbVl1UW1vUl8xZkpfZlNzQmRfVGU2T0tqYk9hSC1ncEpfR3lJMVV0UjRRTUNTTE1Ka3Vmck02OFg0S2dYTlZ5NldIQWZnWXVDOHdYNzJWY2xybXFPcXR0UjhULUFpX3VzYVVKang2Y2NYcVNJdjZyQUx3cmFFS29icVZtUDQyMjJXdDBqZmFHaWc?oc=5",
+      "date": "2026-12-08T13:58:12Z",
+      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6230,156 +6392,6 @@
       "summary": "AI chatbots may be making the illegal wildlife trade easier Earth.com",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "1d11a354d517a758ddf3",
-      "title": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests - Greenfield Recorder",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWVvYlltWkN0eWFlWWFXcnRnRk1uS3RnSlFKNFRHbHdtdnlwRFRNSUlzWTZ2MjVKWlRiYkF6NVV1QU5jUURrbHR5LVYxOHJfSlR0OXVpZThyNW5SSS1BbFBDa0JfYlcwOHhOT053ejFUYzZGaUo3elNGLWc4dW5ScHN1eGVaNDNTRHMxOHY1S0lGdTlRa2luS0RpNTRKaXRseEg4X1FCa196ZFVNSWNqTjB1bFNyN1BLMmVFRHEtbnc?oc=5",
-      "date": "2026-10-13T07:00:00Z",
-      "summary": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests Greenfield Recorder",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "8b1fa7a929c60967e86e",
-      "title": "Environment Council",
-      "url": "https://www.consilium.europa.eu/en/meetings/env/2026/10/12/",
-      "date": "2026-10-12T10:00:00Z",
-      "summary": "The Council discussed the proposed review of the EU’s emissions trading system. It also approved conclusions on the EU’s main negotiating positions ahead of the United Nations climate change (COP31) and biodiversity (COP17) summits.",
-      "source": "EU-Rat – Umweltrat",
-      "kind": "policy"
-    },
-    {
-      "id": "fab6b0bd6db069c0d99b",
-      "title": "Spider monkeys rescued from wildlife trafficking welcomed to Utah’s Hogle Zoo - ABC4 Utah",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQlZidm0tQVRVcnJ5OVp0WjVUTHgwRXZrcjFfa1NCbGllUHJRYm1ESEpsZnQ4bzVEZmFCYXZtNGs4VnJYa2Y1OTF5Vm1XcEw0RzVYdEFQUVF1VmcyYnV4MTV4aHR2cy1leDhucnlicmZfRXNyMXhQdXJSVHVrNzczT01ZWER4dzTSAYwBQVVfeXFMT0ZEVndONjR0ckc5cGtPUThENlN1b1d2SlRFRnpINjQycUExak5lbVExMW1CM1hUVTNWQjh6NkJTTnFtNm1uZ21qaVN5SERrdVpSVEJoTmZRTlVGV09RdHU2RW5LQUlnMHlRc1NDcVFvakkta1FTYVg1ZkJoRDFRRm8wdkpBWlNRU0xtWHU?oc=5",
-      "date": "2026-10-12T07:00:00Z",
-      "summary": "Spider monkeys rescued from wildlife trafficking welcomed to Utah’s Hogle Zoo ABC4 Utah",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "24f5f2647463a9d2f11f",
-      "title": "AI platforms offer promise in limiting the illegal wildlife trade - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tSGJFRWthdnhqclhlYWxHWFRXaktsMk9xaEx5c2ZQaWpfaXhYQnBuSTU2cW5qQXI2UDhpdG5lX1I3SGhsOWRrc1dRUVBzS3UyanR4MGFPSWNTV1VfVGtTNG1Dd29EUW53ckw0WVpuQmV6RWRQYy14cG00NnBIUQ?oc=5",
-      "date": "2026-10-12T07:00:00Z",
-      "summary": "AI platforms offer promise in limiting the illegal wildlife trade Phys.org",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "e36cd7b83ccebe46a813",
-      "title": "The Relationship Between a Wildlife Conservation Project Involving Scientist-Farmer Collaboration and Farmers' Attitudes and Behaviors Towards Conservation Science and the Environment in Switzerland.",
-      "date": "2026-10-12T00:00:00Z",
-      "url": "https://doi.org/10.1177/00139165261489989",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Considering agriculture's significant contribution to the environmental crisis, farmers play a crucial role in conservation. It is thus important to explore the drivers motivating them towards sustainable practices. Farmer-scientist collaboration is a promising tool to promote pro-environmental practices, yet empirical evidence on the outcomes of such collaborations remains sparse. In this study, we aim to assess the association between a long-term scientist-farmer collaboration and farmers' attitudes and behaviors towards conservation science and the environment. Using three consecutive annual surveys and a longitudinal s",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Considering agriculture's significant contribution to the environmental crisis, farmers play a crucial role in conservation. It is thus important to explore the drivers motivating them towards sustainable practices. Farmer-scientist collaboration is a promising tool to promote pro-environmental practices, yet empirical evidence on the outcomes of such collaborations remains sparse. In this study, we aim to assess the association between a long-term scientist-farmer collaboration and farmers' attitudes and behaviors towards conservation science and the environment. Using three consecutive annual surveys and a longitudinal sample of over 100 farmers, we compared farmers collaborating in a wildlife conservation project with non-collaborators. Collaborators exhibited significant improvement in trust towards conservation science between the first and second survey, while non-collaborators showed gradual improvements. Both groups enhanced their pro-environmental attitudes and behaviors over time. This study underscores the value of collaboration with ecologists in enhancing farmers' attitudes towards conservation science. It also highlights the intricate relationships between attitudes towards conservation science and pro-environmental attitudes and behaviors.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "2ebfa5b83f88ccf21ef6",
-      "title": "Was tun Zoos für den Artenschutz? - MDR.de",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5idmpobVVWMnV6TmdXY0pUN1R2OFB2QlZtbmMwVDNEUkRodnQ1Sl94MGhCRGZOa0ZJdzNQWjM5cFhVWTZRdnJ3d2NaU19oUlJXTTdFWE5QVHZSMzBQNXBBUEln?oc=5",
-      "date": "2026-10-11T07:00:00Z",
-      "summary": "Was tun Zoos für den Artenschutz? MDR.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "8fff969af8e7662ba883",
-      "title": "Artenschutz: Was kommt nach dem Brutrekord der Kakapos? - Spektrum der Wissenschaft",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUm9GSDB0NF9ablI0b2VSSEozTlNFR3RzRTdrN0RMdnRsTzd2NzRJUFJhZWhWdkhTUlJ3bm9HNVdXS055QUxNd0tCcktSXzVjOVNJNkpMc1ljZGxuX2JWR1VJQmpsSWhXSjQtdEpqOEV3R3FWLVM1QnVEc3NTRERhdGhya29aSzZScG1YdTcyTlE3YUJG?oc=5",
-      "date": "2026-10-09T07:00:00Z",
-      "summary": "Artenschutz: Was kommt nach dem Brutrekord der Kakapos? Spektrum der Wissenschaft",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "7b44affd43a98a5b522d",
-      "title": "Energiequelle setzt auf Artenschutz und regionale Beteiligung:Energiequelle nimmt Windpark Loop/Schönbek in Betrieb - Energiejobs",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWlJSaGtOekJidjJRTkExZllyczB5OHBVVUh4U3pCSmdmb1RmZV8xMGFCaldyWmtOZWVSZElaXzNMSDVQaGVvaDNWNXJ2LXBBdXd4T2s0VmxNZXd3b0hYX1VfT3c3ZnNIeFZIMlphbjBqUVhRVnd3S3cycy1CNi1WaXlnVDRINjNFa2pLNGpublpHWnlwTDBUUGFOV1FHd0ZNTlFfeEZiT1k5T2E1cXU3ZWdYM1lZRjhMaXhFclU5UVpUZXFhbHJIcGVvNXZSR1owZHB6VXNiMHJ5SzBFN2laUWYzOFJFYTJKcVVaY3BjTTlrMjRNMUVTUWxqYw?oc=5",
-      "date": "2026-10-08T14:49:10Z",
-      "summary": "Energiequelle setzt auf Artenschutz und regionale Beteiligung:Energiequelle nimmt Windpark Loop/Schönbek in Betrieb Energiejobs",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "d8b853f4804eef0dd09d",
-      "title": "Australia’s new eco police flexes muscles with major wildlife trafficking bust - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEFpcU9YRHk1TnVMX1ZGT3FMWHQxaDlKV2c5Q3doZjdtVFJ5WnBYWnEtVDJDYmM2QmRFbE5mV0dVclpjWEN2Q19STHpmLTBVb001M01OcURxSGEtNjZfVENqOFV0dWRMM19RMEx3aWlWRlVJdDdwZzlydGxmTGw4d0UtMjVtVDlmb0I1N19aRkJpSmtiRzJnYkFiVThGRWtaYjVmZnphUE1UTjJzbkI2Zi16elVsTnpVc2c?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Australia’s new eco police flexes muscles with major wildlife trafficking bust Mongabay",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "eb95cf7355b276dd18f9",
-      "title": "WWF-Bericht: Schaut auf die Tiger - Artenschutz funktioniert - Meinung - SZ.de - SZ.de",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNek43RUlwQ0MxMjhHTnZoNFdYNU13RXN1Zi1OVTQ2eXduVkNEWUtldFJQVHdnczQ0MWdMenZ5bDQzOWlUenJSV1plWFdfOTlHOVFCNDZPRFZFWUlBckx0YlgtendRTV9GNzBDaUJuNUJ6cGFLMW9vdFIzRV9NRDV6VTBiTjc?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "WWF-Bericht: Schaut auf die Tiger - Artenschutz funktioniert - Meinung - SZ.de SZ.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "c3e90abfa2ff6b52309e",
-      "title": "Artenvielfalt: Wildtierbestände nehmen laut WWF weiter stark ab - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXVQX2pFcmFudy15V0Z0ZTRpQnNtc2xZclBBV0gtdDZaOE9fOGZaeVBNQlYwZ3drTW9mSkxUdEVENUhlQlFORXpXVUtnaE9DLWJOb3A2b1d6TE16QmFvV2RlOFctQU50MlBlRzhRS2lYRUI5eE9PeC1NemtFcVQxLXNqMThISC1VakZwai1Ua0lnV05TcUZpeFN3cWxUU19BaWF1bUNSS19PX1JHVHc?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Artenvielfalt: Wildtierbestände nehmen laut WWF weiter stark ab DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2aa736381d3bc07c996e",
-      "title": "Artenschutz: Luchs-Nachwuchs bei Ilmenau gesichtet - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hN1VPMGRSU1JHZmp3NUR5T0xqMnItRkxOUi03N3NvdWhpVk81R01VcEVick5sZnhiaHdrM3Z4emFNNkprWmlrMnVWTE92aS1waDZzZnhnOEUyOEF0bW80S1Z1bU5Yclp4R1NVNWxXeVJic1kyZElib3lHY1lQdw?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Artenschutz: Luchs-Nachwuchs bei Ilmenau gesichtet DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f274de75b7dffc9ec275",
-      "title": "Von Tigern bis Schildkröten: Artenschutz-Erfolge geben Hoffnung für die Tierwelt - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNko1TGM2MjJpbllPS3dJZ3o5WktsbVRZRUpiUTYwTWxObnpwcUJPNV9sR2tKYjRZOGFDX0hXSE9jNHUzX2dlR1poX0JERXlEeWRKNFEtWTVEWjZMNUpzOEU2V1B4V3BPSEotZmJuUWYxUVlEcEEtSFhWS2x2SnF2X2x6RzhpNlE3ejgtUGEyZWZ1bVdDTy0wcEIxVU5vRnhVVEQ1QTQwT1hjVndFd3RfM3lKSGc?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Von Tigern bis Schildkröten: Artenschutz-Erfolge geben Hoffnung für die Tierwelt Euronews.com",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "4844d3df107daaa2d09f",
-      "title": "Artenschutz: Wildtierbestände nehmen laut WWF weiter dramatisch ab - RND.de",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTm5nU2hEUEMyZ0NXaFVEMFpMRUJfRUtzS2RRM1NhdGVLb2RSOHJ5NUR3QURuXzI0OG90bHBuWV9QUy1aeFZ0WnVWRmNSMzlPZTh3Zm1tVERfdE9aZzVYSlB6ZVZDZjlDTUNOdGVyazlVTEtZdk91VGNFZldTWjAyTksybF9EZDdVdzZucHN5d3lyN3U4QWEyY0s4N3ZVT2lqbUxOSE0xZVFuQVBWTDhzcHFpckFwcmI1U0ZZcGxXNWFfQQ?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Artenschutz: Wildtierbestände nehmen laut WWF weiter dramatisch ab RND.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "22f8c854d7f54287fdea",
-      "title": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests - WLRN",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTVlUGducHRoTDdpeDZYSjQ2NFJEYU1tYWZabTVBUFY5RFMxZnJKMzhGaWRoT0c2NFBRaFJ4YUx1SWVyTXh5UlFyT25oLTJQdjFNelE4dWUzWndFSUtRRTFYc3ZEZEN5TUtqWU83RFhnX0dNLWFxSGF3d1JSUmI2Y1BfaHBXWEx5dUdpNHl3Y1gtbkdZWVhZWUZXRlktdW1jaUdNZjNGQUZQTVc3MVNlYU1iWUUxeVlLazY1WXZDbm15LUk5MUFyTHBXYw?oc=5",
-      "date": "2026-10-08T07:00:00Z",
-      "summary": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests WLRN",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "4046c8d26bed40998703",
-      "title": "Florida AG charges 10 in wildlife trafficking probe involving protected sea turtles - wtwcfox",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVJMNWpJaE9kZVJJZjIxazA2M1NtS3pLZ3BaUVhvcmM3MjdtRXphWW9HOTZjdENlcjVwSmpzazhRTVhjcHNvN0xVRVh1TWhaZ1ZHc1lBM1NIRWNrZmhCNC1wT1RlWF9JYURvUFQ2X1l3ajRseDZleWpuLVVCa2xkaGdKckNialNmVnpFS3pjVVpJY0ptSWVrM2ZqblcwVk9IWkJlRkNRSXhzYTJCV0wzSQ?oc=5",
-      "date": "2026-10-05T07:00:00Z",
-      "summary": "Florida AG charges 10 in wildlife trafficking probe involving protected sea turtles wtwcfox",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
     }
   ],
   "sources": [
@@ -6398,7 +6410,7 @@
     {
       "name": "EU-Rat – Pressemitteilungen",
       "kind": "policy",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
@@ -6410,19 +6422,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 18,
+      "count": 14,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 19,
+      "count": 22,
       "ok": true
     },
     {
@@ -6434,19 +6446,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 33,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 41,
       "ok": true
     },
     {
@@ -6458,8 +6470,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -6482,8 +6494,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6494,15 +6506,15 @@
   ],
   "failures": [
     {
-      "source": "Crossref: human wildlife conflict",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

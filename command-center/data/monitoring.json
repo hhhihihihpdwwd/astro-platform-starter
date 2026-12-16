@@ -1,8 +1,84 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T08:00:59.292204Z",
-  "last_successful_at": "2026-12-16T08:00:59.292204Z",
+  "checked_at": "2026-12-16T18:54:00.032116Z",
+  "last_successful_at": "2026-12-16T18:54:00.032116Z",
   "articles": [
+    {
+      "id": "54ac401f5b77f47e0dac",
+      "title": "Wie El Niño die Tierwelt und Gemeinden in Afrika bedrohen könnte - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeE5sSklXSmMwdjA5aE9EUDFlUTZDSVlOX1gtQW1nc2l3X0gzeGdoUFAzSmdJZG1MNlZpRDVwQ3pDdHRkRnY4Yld2bXdEQ3RXd2NiRmk0eHJ1aVNpcGFUYW9tRGt4MU1JeWQ3VTh1TUlZMUhJRmpkVFVuaWlzcnoyczRXelR6ejdGMlNvRmNwaldhU2pyX1hEbmJkeXk?oc=5",
+      "date": "2026-12-16T16:22:41Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "7314bd75d754dacb9481",
+      "title": "Nicolette Kluijver - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkZPZ292bG5rYk9LMGN5YkphR0gzUzBoM2JiODk0OXdUaGtVeTU0RlVoNWFFaHlNanlDWjlCeno0ZmxGT1lRRnVaRnhaSVhEZE5wWjc5VG8wbzlXYkI5VkNOdm41cVVtZXoycGVVa3JiWnVzTmJKaEprR3FmZ1pNMExhOVhtUDVVYkhFc0ZnVkpJbXZVTVdzUjR4bw?oc=5",
+      "date": "2026-12-16T08:13:49Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "78732b1bbbd73aadf1b9",
+      "title": "Monitoring reveals artificial wildlife homes thriving after bushfire tragedy - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVEs4QTRDM0RRTHd2Mk43YlVsVlJWMlZadzZwaVFWMnA3OE16dXlNS1dPTU1SQTBQeXVsTS1VNzBMNTV4TUZQbUNOS0tjUlU1V21YNlQydGJaYlQwYnRadGktbW9ZTmE5eXlUVFlKZ2ZIekxmbWxrQU1oNFNOT0NsNV9OVF85OVlwQk4wWldRVW9QdjZPVkIzQmFINlVlRU9QN3ZGdDk3djN3ZVZxRmc?oc=5",
+      "date": "2026-12-16T04:49:59Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "31804d3552d5c643c178",
+      "title": "Union of Nature (UON) - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeF9iaFFzREFIT05tNHh1aGswSEVXWWxDRFpLc2FzVkx2Tnd1TGNNbEF6bVQ3ZENFTFh2Rkd4YTVRMTgwYndMVTN2Q0t2ZzJLSmZwSHRpTTBRQnpHX1BoYTd0T2tYbjdndmpiWEFQWGlyek9UbmZMdVNqZ2VncUx0RFBIcw?oc=5",
+      "date": "2026-12-16T02:17:11Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "038de41332dccac5feb5",
       "title": "‘Bird Shazam’ reveals nature’s bounce back after Black Summer - International Fund for Animal Welfare | IFAW",
@@ -27,6 +103,25 @@
       "title": "News - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUklER1FKejBVbmEwZmJqUDZiOE1kSXdZb2tXRk1KdVBxVy1SY0JIcDJ0bi1falV6cFJEaVl6N1ZBejd5bXkzSjdBeVhScGQxM0ZWMnczMzJYd2J3eXNz?oc=5",
       "date": "2026-12-15T09:25:02Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "b6d1e34a600cacd4839e",
+      "title": "Habitat and wildlife monitoring of sanctuary destroyed by bushfires - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmNlc0g5WEhWWXNHemQ3azJqUF96RnVZV3NsajQ0Q3pHTjRGd0JmdVE4RzFQcXVwSjJfQ0hDM2pDOFdjX3pPUU5FeVkxSWo0SDF2S29zYjB6ek40STU2WkduR2h6WXlobGVreWtmUXJCMl82UjljaURkanlteDJCdHNvYk4yX2puS0FPczJDTk5ObjRfSWgwRzFUN29vRURlUmJwbw?oc=5",
+      "date": "2026-12-15T02:50:18Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -998,24 +1093,6 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "e6569fe18ea423a3c060",
-      "title": "Union of Nature (UON) - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3BiX2o0MHIzcnpucms2QWNVaUVuWlkwODBWTWNXcURqcmVSWXMxNUFfQ1NYaDlZbW51bEhHYVFrc3pPdDBZbjlpMk5RLVl3aFNmOXF0Y3dQNm5mN3RBSUZaWnZMV1htRVZOVl9fOTU4S0hoa0wyaGlxTzVBR3hjOU42V2NZd3BHTlRR?oc=5",
-      "date": "2026-11-18T02:51:46Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
       "id": "64dc5b7607d3dfe27fbd",
       "title": "25 countries back Wildlife for Climate Declaration at COP31 - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDRjV4cDhva1psbmlOc0VIWHlDZWR3VVNEUzJPSFhIWUxObEhrZUQ0dzVtajVORmxfcW9pTTl6T1B3dFpxaTBfc0E5T2FuRWlBMVBkeXphRGEwSzd6UVhRbWQxRDhXXzlERWN0ZEd2aW9TdFNNbWlHUUZ1MnhXZw?oc=5",
@@ -1380,47 +1457,30 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 33
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 7
+      "count": 9
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 4
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
-      "ok": false,
+      "ok": true,
       "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW · deutsches Team in deutschen Medien",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW · internationales Team in deutschen Medien",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

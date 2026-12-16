@@ -1,14 +1,122 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T17:01:54.223145Z",
+  "generated_at": "2026-12-16T07:59:54.811071Z",
   "articles": [
     {
-      "id": "35b3787ac98247d482ec",
-      "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+      "id": "880d4c9449dafa7dcfa4",
+      "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
+      "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+      "date": "2026-12-16T07:00:52Z",
+      "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "a77833b0daa48309060e",
+      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+      "date": "2026-12-16T07:00:31Z",
+      "summary": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions to food supply, as climate breakdown and…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a638963775089538d476",
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "date": "2026-12-16T05:00:30Z",
+      "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "197fb4c92f43a5f3bc23",
+      "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "date": "2026-12-16T05:00:29Z",
+      "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "86dc68b7609645252a25",
+      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+      "date": "2026-12-16T01:46:14Z",
+      "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b2a5b8fd2348ce6b0977",
+      "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+      "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+      "date": "2026-12-16T01:30:50Z",
+      "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b4f06ba186999c2e06d3",
+      "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
+      "url": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/",
+      "date": "2026-12-16T00:10:19Z",
+      "summary": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "7d6be0ca172bcdcd4dfb",
+      "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
+      "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
+      "date": "2026-12-15T23:44:33Z",
+      "summary": "By 2050, there could be more plastic waste in the sea than fish. This is according to a 2016 report released by the World Economic Forum and the Ellen MacArthur Foundation. At that time, the ocean’s plastic waste was estimated to be around 19-23…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "1d5d41bef0abb440d538",
+      "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
+      "url": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/",
+      "date": "2026-12-15T19:00:41Z",
+      "summary": "Carola Rackete is an ecological and human rights activist, biologist, nautical officer, and former member of the European Parliament. She’s also a co-founder of the Antarctic Rights Initiative, which recently hosted the Antarctic Rights Festival in…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "06a3cd93a5773bba9d7f",
+      "title": "New jaguar refuge in Brazil’s Pantanal closes major gap in habitat corridor",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
+      "date": "2026-12-15T18:21:37Z",
+      "summary": "Brazil’s Mato Grosso state has created two new refuges for jaguars in the Pantanal wetlands. They fill the last gap in a 3.5-million-hectare (8.6-million-acre) protected corridor that crosses the border into Bolivia. The protected areas, decreed by…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "c0ab9ca7bdf9549d6a7f",
+      "title": "Born Free joins calls for stronger EU action to tackle wildlife trafficking - Born Free Foundation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE9laU05c2VFOVMzSWJWNzM2NDQ5UkhCdU1CMmtlT21hdXFvVFlraV9EYU5oMnZzQ05DeFRITTl5UElfWm9NSnNyQlBIUGkxb3B3SktSWDZ5LV8yamVQc1RpanhsVU5zVUFSaG5UTTI0QnZMdDF3cGprbnRCUFNDSGdRTFhCMTFtSlFZSnZOWTNmNTZMMGNmc2F2WUt4WW9FbVowX0N1aW5fdFQzMXc?oc=5",
+      "date": "2026-12-15T18:21:26Z",
+      "summary": "Born Free joins calls for stronger EU action to tackle wildlife trafficking Born Free Foundation",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "478aa8ea5564403648ec",
+      "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
       "date": "2026-12-15T16:00:01Z",
-      "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice The US Environmental Protection Agency (EPA) is planning to shut down a huge public…",
+      "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "3f41098898b8904ea331",
+      "title": "Representative Jason Crow introduces H.R. 11335: Counter-Wildlife Trafficking and National Security Review Act - Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObjMyZ3Etc0lITFF1OGtndi05amVZMjFLLV9TTFhjcE9DSVhjXzJ4TVV2eUhuSFRtYnE4eTkyeHh0M2Voc2c2SXdzSEdCZ0stSU5zczJiejY2RkJnZFB2ckxUZDVmdEVpWFlqdXdDbmRkQnlFb001cFlHeFVqbHFGZE1tY2UyNWpmQWFabm5zLXpEV21MNFlIS24xbk55ZEE1RWp0SjNhLUx6UjlLYnhQYzQyQjFia19xYnhRUGZGTGNjZ0ZDQm9oMy0tWTlGdVBNNXhQemwwam5yZngzQ0E?oc=5",
+      "date": "2026-12-15T15:50:00Z",
+      "summary": "Representative Jason Crow introduces H.R. 11335: Counter-Wildlife Trafficking and National Security Review Act Quiver Quantitative",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -99,6 +207,15 @@
       "date": "2026-12-15T06:00:14Z",
       "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said. Seventy-five…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a55507ec1695e002165c",
+      "title": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben - Fuldaer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDlpZ1RrWTBTeG1IX2p6U2EzeEEtbkZ6ZER3OFlSV1E2NVVwUFZybXB0Szgwd0R0amRQS2o3Ykg1SWpHc1YxcENNa1Jhc1daM1dYT3gxeTFzRU1mTGJiVHBFTzNpQTdreGlKc0hFTXN0ZU53ME1RdjlYcTdDdDl5YW52NllEYW5CbUFqQ2ppcTg5RDNwd0NybU1VTEVBWWk1RmE4Tklwd01kOXBXUkFDTGpVd3Q5VWZuT2Zn?oc=5",
+      "date": "2026-12-15T03:42:05Z",
+      "summary": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben Fuldaer Zeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -252,15 +369,6 @@
       "date": "2026-12-14T04:18:31Z",
       "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "8f343aff5f64a27c66fb",
-      "title": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben - Fuldaer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHVza2tEWDRVaGJ6Y2hySFp1ZUp6bHJLNDdIam4wV2FVN2VBMjFVb0JoSXQ0MWdweWRidDdqVlNaUmNJczBSQXU3M2g0d25zNGtrTkw0X1Utb19hWWh2bmdIdF9MLU92TzNMeVplUWJacWJPbjhYbUdhYmhjb21lbG5LcS1RdHQ5WVdueGl4b1FHTWk2djlWYzR4bjJlTklPS3lzMUJ3cXBQYVZHdjFXRTczeUgxQjhnamVV?oc=5",
-      "date": "2026-12-14T03:42:39Z",
-      "summary": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben Fuldaer Zeitung",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -843,11 +951,11 @@
       "kind": "media"
     },
     {
-      "id": "cfdffa9f9d5f7a8159b0",
-      "title": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal - idw - Informationsdienst Wissenschaft",
+      "id": "3e01984eb18c46096021",
+      "title": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal - idw – Informationsdienst Wissenschaft",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYzVaMXZ1dDFJMjZzZE1sd1hjUURqZ1JlRTFnNUdtXzJkYmtzSnVkWDlQbWppanRJUGZpZnZpckp0b1doVWxFMVNqMTlEQjRLM05pWEg1UHNwU3RSSHBEVW44RHZZUGxFbjhHeFE3YmZIaFUwNnRoRHo3RktKMWt2NktPZzJ1dmloV3BZQlRIMUo5T0pCQUg3ejlScmpwb2ZPamZ3Ym9FbHc5c04xM3ZKS25lbGNHZlJqS2ZHcWJWQ1gwOTZOcFY0OUxQNERfVTk2QmNjSVBlVmlyNGpWTDlzR0FQdWFhT1prWDg5NA?oc=5",
       "date": "2026-12-10T07:00:00Z",
-      "summary": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal idw - Informationsdienst Wissenschaft",
+      "summary": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal idw – Informationsdienst Wissenschaft",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -2198,15 +2306,6 @@
       "kind": "media"
     },
     {
-      "id": "249758530dde473feeed",
-      "title": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus - Baulinks",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncmlQR1pYT0NVMkVBTWUtOHV3RXUzT0w3MVUzOXdaaDljb3VPTG5JUzFYLWJCVnowaFU3QXlUXzlIazFHc1hHbFFJNXRUeDJydDd6bm9Bb05ISTdJ?oc=5",
-      "date": "2026-12-03T10:00:00Z",
-      "summary": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus Baulinks",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "ae1f12039ec08a708732",
       "title": "Record-breaking El Niño pushes global temperatures to new heights",
       "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
@@ -2231,6 +2330,15 @@
       "date": "2026-12-03T08:01:49Z",
       "summary": "How El Niño could affect Africa's wildlife International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "249758530dde473feeed",
+      "title": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus - Baulinks",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncmlQR1pYT0NVMkVBTWUtOHV3RXUzT0w3MVUzOXdaaDljb3VPTG5JUzFYLWJCVnowaFU3QXlUXzlIazFHc1hHbFFJNXRUeDJydDd6bm9Bb05ISTdJ?oc=5",
+      "date": "2026-12-03T08:00:00Z",
+      "summary": "Artenschutz-Verfahren bremsen über 80 % der Bauprojekte aus Baulinks",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3299,20 +3407,20 @@
       "kind": "media"
     },
     {
-      "id": "5ebb5380e72e336b7070",
-      "title": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXFxOUwzNnBYMnEyMmhkb0lfaTV6NENvdHZaaUxrTXBQTjQtMmt5el9ENHRMT2FJSWdJN3VTOThHN19pX2VoZk95NjFZU3VfNzVJeGRWLURfRHROLXdIbml3YXNNVUR6dWNRMzJ6U0ZNX1BXbktlZjBOc1VsY3RNN0VpRkZGV2xuXzVHRG04b0Y0WjZsOHpOY3Q2QjRtbFVyZGdQSGFpajhPUDVXMGRRcW9EOA?oc=5",
-      "date": "2026-11-28T11:28:00Z",
-      "summary": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region News On AIR",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "8ee2c656bf215967d121",
       "title": "DRI seizes suspected two litres of King Cobra venom and 3 big cat skins, firearms in Maharashtra; six poachers apprehended - www.pib.gov.in",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWk83T3BLNjdVd0pfSDNkenRvY29FOGpqaDd4NU9pWWZEVGZpVktONGRqMl9GdFVUeDM4MTFyTlJfS2ZZNVVObmUzc3N5bUpiT3N6aDJ3LXIxVmYzMnh2aHlNT0RObEQ2OXVPNjBzTVZuN2pfWVhBUzRtbw?oc=5",
       "date": "2026-11-28T09:53:00Z",
       "summary": "DRI seizes suspected two litres of King Cobra venom and 3 big cat skins, firearms in Maharashtra; six poachers apprehended www.pib.gov.in",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "5ebb5380e72e336b7070",
+      "title": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXFxOUwzNnBYMnEyMmhkb0lfaTV6NENvdHZaaUxrTXBQTjQtMmt5el9ENHRMT2FJSWdJN3VTOThHN19pX2VoZk95NjFZU3VfNzVJeGRWLURfRHROLXdIbml3YXNNVUR6dWNRMzJ6U0ZNX1BXbktlZjBOc1VsY3RNN0VpRkZGV2xuXzVHRG04b0Y0WjZsOHpOY3Q2QjRtbFVyZGdQSGFpajhPUDVXMGRRcW9EOA?oc=5",
+      "date": "2026-11-28T08:00:00Z",
+      "summary": "Maharashtra: DRI dismantles two wildlife trafficking networks around Western Ghat Region News On AIR",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -5743,6 +5851,15 @@
       "abstract_unavailable": true
     },
     {
+      "id": "f122b9465347b9f8f32a",
+      "title": "Illegal Wildlife Trade - World Travel & Tourism Council",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSTlDTlNCS3VIRFBPRXNyNmNzLTI5ZUEtcHBsbUc3aDJETEhFNlREdXlEOWc5c2stQkJsanRwUWhiMmROclpTenZkLWhtUGdmNXFfd2xqektCdmhKWjlDVFRoaHRPNTJ4NnFuZS1obkR3a00xb0E?oc=5",
+      "date": "2026-11-04T14:13:25Z",
+      "summary": "Illegal Wildlife Trade World Travel & Tourism Council",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "217cba64d2809538d4ed",
       "title": "Artenschutz - UNO-Biodiversitätskonferenz in Eriwan beendet; Ecuador nächster Austragungsort - Deutschlandfunk",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGw5aTBWS3Z6bHBJd1JFQk41X0xaRjBnNm1RNVF1R3JiN2RDYjQ4dndMbVhvc2s3WndNMWdEdERsT1JYZDBzeVktT1hDb2ZxNkVZTXAxdy01Z1d6NWd0NHA5MHRBak1QU0hWNG9MbDAxRUM3eFZnU3ktOFlIeXlHTGFrVnBLVlhHVlNtd0xlY1pteHEyRGZCZlY5cW11WmdRX2dnWl9YWTdrem1BSFRWbFhhZXBKMUhoMFZv?oc=5",
@@ -6142,7 +6259,7 @@
       "id": "1c09d01a2fd76e641d06",
       "title": "Wildlife trafficking: 377 animals intercepted on the way to Malta - Eurogroup for Animals",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDgtbWE1cUlIcnZGdzlaWE1XZmMxX05JZ3Z3NEFQSXlWLUl2Y2hJRlpGNkFBNFd3a2FSYkhVQzZXRWdfVWl1aVQ0MVFMQkI0WVZ6Rmo0Q0xIYS1kVHRseTNxQmU4bVVURGdxcTRIOC1Nd29qclFpcFdWMXdjZHJ2eS1Ta0FsLTFlck9RazNKOGsyT3dhU0NocXVkYw?oc=5",
-      "date": "2026-10-22T07:00:00Z",
+      "date": "2026-10-22T06:48:56Z",
       "summary": "Wildlife trafficking: 377 animals intercepted on the way to Malta Eurogroup for Animals",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -6262,136 +6379,22 @@
       "kind": "media"
     },
     {
-      "id": "0915d46b6f2a5045ec57",
-      "title": "Vor Weltnaturkonferenz - Umweltminister Schneider unzufrieden mit Natur- und Artenschutz - Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUpJOW1CMzVFNzBHZjFvUGltazd0ZVE1Rm9iTFVSRE5TOHlyUzZzTTVHVm9jUm9Td09XcUNZbzRHc0xVR2hnYXh3MnZjbE51am9rbm9UdXBjX3pQRE9nVDdhTGN3TF9Va2l3MmdwbU94bV9Nc3hhVmRoQVdLSjdZNGdfcXhOd2M3NWM0WV9GV0FuNTVRSXhzWGxwMlNIQ1RhcWNUNA?oc=5",
-      "date": "2026-10-19T07:00:00Z",
-      "summary": "Vor Weltnaturkonferenz - Umweltminister Schneider unzufrieden mit Natur- und Artenschutz Deutschlandfunk",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ba5c4a87c7279d82d555",
-      "title": "Weltnaturkonferenz: Erste globale Bilanz zur Umsetzung der Naturschutzziele bis 2030",
-      "url": "https://www.bundesumweltministerium.de/pressemitteilung/weltnaturkonferenz-erste-globale-bilanz-zur-umsetzung-der-naturschutzziele-bis-2030",
-      "date": "2026-10-19T05:27:00Z",
-      "summary": "Im Mittelpunkt der Weltnaturkonferenz steht die Frage, welche Fortschritte seit 2022 erreicht wurden und wie das Ziel, bis 2030 mindestens 30 Prozent der Land- und Meeresflächen zu schützen, noch erreicht werden kann.",
-      "source": "Bundesumweltministerium – Naturschutz",
-      "kind": "policy"
-    },
-    {
-      "id": "b5fa5f74d4c8205c2a63",
-      "title": "Gemischte Ergebnisse: UN-Biodiversitätskonferenz COP 17 in Armenien - WWF Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVY4eENvRldxekZfbk96eWczQmRNcFhmeGVBbl9wZXdvNGtNb0h5dXhyb0J0TEZtb0NsWXRnRHVyU1p6amFxeTUwYkt0bDN3N042T3B0MThFTjdoYkh3TTZwUm9GamNqbmhNT1lMRHBEQ1BQWUNNSnJpdE5wWnppZ0NCbGJIUXA3RlFwWkhXa0UxaDR4VXUzT25fWGxickdnVTlPYXNOcVpsMjNJWGVnaGJaNGVKb0k?oc=5",
-      "date": "2026-10-17T01:19:04Z",
-      "summary": "Gemischte Ergebnisse: UN-Biodiversitätskonferenz COP 17 in Armenien WWF Deutschland",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f899315977e656bce64f",
-      "title": "The prevalence of ultrasonic antifouling sounds in the Salish Sea: High-frequency noise pollution in Southern Resident killer whale (Orcinus orca ater) critical habitat.",
-      "date": "2026-10-17T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108482",
-      "source": "Europe PMC",
+      "id": "470d5290e0403ffd1302",
+      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
+      "date": "2026-07-07T00:00:00Z",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
+      "source": "PNAS Nexus",
       "kind": "study",
-      "study_source": "Europe PMC",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
       "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Underwater noise pollution is a known anthropogenic threat to marine wildlife as it can cause an assortment of auditory, behavioral, and physiological issues. Although concerns about low-frequency ship noise have resulted in some mitigation measures, such as seasonal vessel slowdowns in designated areas, less research effort has been undertaken to understand the prevalence and potential impacts of high-frequency sounds on marine life. The Salish Sea is home to a diverse array of marine mammals with hearing sensitivities in the higher frequencies, including endangered Southern Resident killer whales (SRKW). Ultrasonic antif",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Underwater noise pollution is a known anthropogenic threat to marine wildlife as it can cause an assortment of auditory, behavioral, and physiological issues. Although concerns about low-frequency ship noise have resulted in some mitigation measures, such as seasonal vessel slowdowns in designated areas, less research effort has been undertaken to understand the prevalence and potential impacts of high-frequency sounds on marine life. The Salish Sea is home to a diverse array of marine mammals with hearing sensitivities in the higher frequencies, including endangered Southern Resident killer whales (SRKW). Ultrasonic antif",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "c2ca8ce6b5b41bc004d5",
-      "title": "Animal heroes from around the world honored at the IFAW Animal Action Awards - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1FnUHhIRnRQUHpmbHVOcGtJTzJDeGtCNHR1SV9heEV0Vm9LRXNDX09ZS2lVaGxHdV83TlBVdnNGcHRRRS1wdzhUUV9IOS1rZ2xGSW1nZFZpWUEtSjZ2NzdHYnZkNWRHZ0JzQVRrQ0ZHSVlvaVRRT2M3UTM0OVpCWEdLYW9IeUZEZXNOM0VFblFCQQ?oc=5",
-      "date": "2026-10-16T07:00:00Z",
-      "summary": "Animal heroes from around the world honored at the IFAW Animal Action Awards International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "10634f93457e34cc6e99",
-      "title": "Animal heroes from around the world honoured at the IFAW Animal Action Awards - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemNIWmtfWmN3c0JRVzMxOW9ndEx2RUt1aHJOREI5UkVPNW1SMHhuY0JWS1haNXBUMUt4dS1TcVdEQWxwVlRZTjdQYzhCZUJuS2xQdHhxc3BVUlpNRVpzVmNrcDJSTlBBbkE4cThaZllaZ0ZkVFd0RjlDelZMajNXMkxlRXhuc29sM0w0YlFyZ0VtNkZ3Z0hv?oc=5",
-      "date": "2026-10-16T07:00:00Z",
-      "summary": "Animal heroes from around the world honoured at the IFAW Animal Action Awards International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "d275e1b5a2f1ed5d50e2",
-      "title": "CFAs: Innovative Solutions to Fight Wildlife Trafficking and Reduce Invasion of Invasive Alien Species - fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGZOeXQ1N1dCODJadi1iWDliLTYxellyMy03LTBCSGJ2clVnT0xsU3BYQ1JJZXlRLU1MZG85UkxQMFRPNnNmY3drb3c1TXFIaDA5aXpwQ2xXZlBESWtrWTNXS2hQeXlJakpIVnZLOW5ETFMwbnhTNFk2cExzdXlidUJ6bVNRYjNkenVCVGRpRGQ1MGRDdzFVdWdiZnduRnZUV1dyQ9IBqgFBVV95cUxPMFNITVE5MlI0NjBSbVV3c0E2cWlZQnpSc0Q2cFpxT3pEVTB3Z1VTZkRnck0zd3NDSklNZUEtWUc1MnhvOTNHNEhEejhnanQ3WXd4Q3hLVFM0azZLaDl5N19kdjA0VjU3LWk2N2JZeWJuSFM5TnVqVHJ4cjB3MGtodUQtZG10dUYwV09jVXBKVzlEenEwSl94SWNsZEJkU0xaY0JfTlFtQ09idw?oc=5",
-      "date": "2026-10-15T11:01:55Z",
-      "summary": "CFAs: Innovative Solutions to Fight Wildlife Trafficking and Reduce Invasion of Invasive Alien Species fundsforNGOs - Grants and Resources for Sustainability",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2f572ded8a01bf876d41",
-      "title": "Artenschutz: Schlangen in Shampoo-Flaschen - Tier-Schmuggler gefasst - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnBmRG02Vl9QLVVWRUd5SUNMM0tpcHNuOHVPZlZLaUJkN2VlMkU0RzNPWnVoS0tiNFRCazZMM2JXS25pNkx1QnlxRld6cjdtZ1dKNHRxUWtUWldsNjQ5ZXN1bUF3Z3NPNXpJRnI1U1k5WWJHYlc5U3o5ZGowdWVleHhXSEdjaXZyWHZ4bDlPTXlCYjg?oc=5",
-      "date": "2026-10-15T07:00:00Z",
-      "summary": "Artenschutz: Schlangen in Shampoo-Flaschen - Tier-Schmuggler gefasst DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "05fd40c64be2a7697eeb",
-      "title": "Beschleunigungspakt: Bundeskabinett beschließt Artenschutz-Vereinfachung für den Schienenausbau",
-      "url": "https://www.bundesumweltministerium.de/pressemitteilung/beschleunigungspakt-bundeskabinett-beschliesst-artenschutz-vereinfachung-fuer-den-schienenausbau",
-      "date": "2026-10-14T10:26:00Z",
-      "summary": "Künftig soll das europäische Artenschutzrecht bundesweit einheitlicher angewendet werden. So kann die Sanierung von Bahnstrecken zügiger, mit weniger Verwaltungsaufwand und kostengünstiger umgesetzt werden.",
-      "source": "Bundesumweltministerium – Naturschutz",
-      "kind": "policy"
-    },
-    {
-      "id": "ecf7121714d4704c28a0",
-      "title": "Filme über Waldbrände und Artenschutz gewinnen Hauptpreise - Naturschutz und Landschaftsplanung",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVdUcmFOaFhEVkVHMkhXT3U3a0ZVODh4NV92aTJ3LVFDdW5uR3VJRmJibFdXQXNrSm5LcG12ZnVaZjl0Z3VCMVN3R2gyYkY1VHhTTHdLSmR3QW1iUndfbkQ0cDJlQ1dRZjJMMS1hSDRYS2xIcG1VM2J0OHZZOWdjdWRmakJLSkxOd21xeDd6QUhxM3E5WVVrNE5oNWZZUEYtMUxTNEhXTG5Sam4tZG96Y0pVSkNxX0ZyMF9rNjRwcTIzbURJTVZ2QVFScw?oc=5",
-      "date": "2026-10-14T07:00:00Z",
-      "summary": "Filme über Waldbrände und Artenschutz gewinnen Hauptpreise Naturschutz und Landschaftsplanung",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "eb4994d0044c17682af1",
-      "title": "WWF-Report: Diese Arten zeigen, dass Artenschutz funktionieren kann - Utopia.de",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0tWVDluRHBYR2c4V0ZRREVnaU1tNWl4YVFPTXhHb25Xb013Z3phdFdpemdwVlEyOWI3cWpmTE5xdmdPQ3NFWWdvUzloUzJfTTBWaVpGNlprUS1aeTZHdUhwYXBaUWV6a1FkZmprMGM3VFZzVkZDWmQ2eXpVdWFqdjE4YzRlblFpcjJ5R3dqY2swejJiaDVkaUgycUk?oc=5",
-      "date": "2026-10-14T07:00:00Z",
-      "summary": "WWF-Report: Diese Arten zeigen, dass Artenschutz funktionieren kann Utopia.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "da2f4729a3525ce7fccd",
-      "title": "Chinese social media used to promote illegal wildlife trade in Laos - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVFelo0MVpPWDRVLXdNNzhqNGIzRXp4d2s5dlNNNk5iZVZrMnAza1duS3RDY0JXbWtJeUVNdURwamE1RXB4RFRxSWZDZm5lYmVQSWs1dklmNkRlLWxodmRCczVrT0V1bUlvb0luZ2toSEFyRGNZaGVqYm1kNkVlNHVFNmZrRmUtUHhuaDBTVWlGaEE0S0V0OVpCVHJ6VlRMYi0yQtIBqgFBVV95cUxNWVl6S0hieHhncG1UYVg4anRoSFhGYS1PZXdseHlkYXc2aEhYcExCZ0ZjaDR0VXJ0ZjJlTHJsOUw4cVJSRzFEMGJMYVBEeWtvSGNiV3lzaEItQlJSaFNFMnNndDBKX2w5TmlQS3dMTy1yczc0QjdrNV9NeTZBbW9tY29yVjc2ei05SlUwNWRiWERmOXVIb0NrWnV2NDhCWEt2SjhiVHFVcXFuUQ?oc=5",
-      "date": "2026-10-14T07:00:00Z",
-      "summary": "Chinese social media used to promote illegal wildlife trade in Laos Mongabay",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "dd6c0e2196434247ffb0",
-      "title": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests - Daily Hampshire Gazette",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcl9WS3NfdTVQVjNEZFNoc0VFVzc5N2NtSWV3dDVNcWdRV3pOX01OaHNYRmRRRUxkWEwyclI2OG83dG1FQjJtODNsYnc2cVYwSFFGUG9wOWg3WTF5eXhQT09mLTl0ZWRqZmVwQXI1dWpULXRfUWNZcU9RYUFFbWtxNFduYTlOOTQxaS0yc2Z4dWRlOGFLanRPS0w3bWp3Tk1vVHpGU1NuYVUxbEM0R3l4a2tpTEtKYnY3TjJxWi1XM3JsZjQ?oc=5",
-      "date": "2026-10-13T07:00:00Z",
-      "summary": "Interpol crackdown on illegal mining, logging and wildlife trafficking leads to 233 arrests Daily Hampshire Gazette",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "67e1a2d7e98aa25c3e5a",
-      "title": "AI chatbots may be making the illegal wildlife trade easier - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUFVlNVhDaVkwN3FNbnlDdkR0bVI0Z2lWMnNETng4S1pab2dxUGg3M2FqWE9JTGxxRjYzXzVaVGJxTkFnZnVLNGR1cWJCd0gtT1hDbWhLZGJiUGVaUjBuRW5BcjhrdktDa3hCaDhwODdsQ3ljVWVuTG4tQzNrWGdOMXlPWGJkS3k1OW1feVJWS0JFSTNS?oc=5",
-      "date": "2026-10-13T07:00:00Z",
-      "summary": "AI chatbots may be making the illegal wildlife trade easier Earth.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
+      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
+        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
+        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
+      ],
+      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6410,7 +6413,7 @@
     {
       "name": "EU-Rat – Pressemitteilungen",
       "kind": "policy",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -6428,32 +6431,32 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 18,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 22,
+      "count": 20,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 6,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 43,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
@@ -6476,8 +6479,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6496,32 +6499,22 @@
       "kind": "study",
       "count": 2,
       "ok": true
-    },
-    {
-      "name": "Europe PMC – Studien & Abstracts",
-      "kind": "study",
-      "count": 30,
-      "ok": true
     }
   ],
   "failures": [
     {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Europe PMC",
+      "error": "The read operation timed out"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-15",
-    "id": "dd1ba9de876247cc2d6a"
+    "date": "2026-12-16",
+    "id": "0e17ad8778c6186a45ec"
   }
 }

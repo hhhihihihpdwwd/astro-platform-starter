@@ -1,7 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:53:10.041069Z",
+  "generated_at": "2026-12-17T00:53:39.484828Z",
   "articles": [
+    {
+      "id": "a6ecac322906cc123acb",
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "date": "2026-12-17T00:01:58Z",
+      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "e73835db9de32cfa8297",
+      "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
+      "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+      "date": "2026-12-16T23:30:15Z",
+      "summary": "On a busy street in Karachi, the capital of Pakistan’s Sindh province, a stray cat darted into traffic and was struck by a passing vehicle. As cars sped past, the animal lay on the road, writhing in pain and gasping for breath. In the coastal…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ed22f289041ce7f667d7",
+      "title": "Artenschutz am Zoll: Welche Einkäufe lassen sich nicht per QuickZoll anmelden? - Polizei.news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmphV2VMVUpsZTRzSVp2clNOYVZiLVcwN044Y0Rxek9kQVBuQnlmb0dVU0l3eF96UTdwOUoyVEtyX2lnU1g1VnZQWVhOdmhqS3BTRWN6cjRjcDlIMkQ0ZlkwZU5aVVVFbmFlTnlZQlEyTHo1S2tsV0tILWhmaVNUaUpwOXFabk9nVDNZbThBbF81TllsSktaQ1pveWhKRW54QWpvcWZsQUFFU2ZiMi1j?oc=5",
+      "date": "2026-12-16T22:12:35Z",
+      "summary": "Artenschutz am Zoll: Welche Einkäufe lassen sich nicht per QuickZoll anmelden? Polizei.news",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "767b3af40c5c10fd7ab3",
       "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
@@ -246,6 +273,15 @@
       "kind": "media"
     },
     {
+      "id": "c8a80719134b0eee7336",
+      "title": "CBI Rescues 78 Endangered Turtles in Delhi, Arrests One in Wildlife Trafficking Probe - Gujarat Samachar",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTHIwUnlNM2hXYk9BSGtIUUhtX19qX3c4R2c3aVQ5VHM0amlyVUR4MUJMUF95eWF4NjNfM0psREVrRGxINEcxbFd6anhKOWJwUmQ3dUxOMTVZa3Z3VE5mTExvdGZXV21FZTZLYUYxTkJDSkxJVDdPSEVtU1pMZ2Zodnd1cmlqemJrN3l5UzRuRXhlSC1oMVljVDd5X09lUGt6RUFZeWNsZ3lsQ1JsZGZiUHVnMmUxS3lma0lHUkZBRmdBeDU1QXQ3dWtWMGlVTGpmLWVWcEtBUGh1eGNyM2pB?oc=5",
+      "date": "2026-12-15T12:23:48Z",
+      "summary": "CBI Rescues 78 Endangered Turtles in Delhi, Arrests One in Wildlife Trafficking Probe Gujarat Samachar",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "7eec3c443d5178e34ec0",
       "title": "Naturpark Weißbach: Mit einem Weihnachtsgeschenk zum Artenschutz beitragen - MeinBezirk.at",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDlyZ1BaUGo3a0Z5eHhJOWNubThRMUFHRFZuZ0JSVE5COTFsWkE4cFVyUmprVDM5YVZnajVGNTZ6WmVEcWR5RnhOb0NDOHRfM24xOXJUaDJiYUdFR1cyZ2JiRlRoeFlmbVB2RkxiNzRqMXlvWFFlbEdwWmZUUmpMNlZYZkVpZTBzckdfTkNwU3V4TzFjOERPT3hDZDhveWZGZkxUVFpqWFFSVUU?oc=5",
@@ -426,9 +462,9 @@
       "kind": "media"
     },
     {
-      "id": "ba825ccd39868eaddfb3",
+      "id": "8061f509e28191175423",
       "title": "Wildlife Crime: Nagpur Police Bust Tiger Claw Smuggling Ring - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFZkSC1uSTM1a2V4RTl6QjV2VXhoSUdIMjZZS2R0TGdDX1pRZ1RiUElQSmZFSDcwUzdRLWI5cTFpbnh5dFhPeXFIcURNWmZzZkNNeGRJVFRtRnpOc0dLdExaMXo0YkZpYzRfbXVWcVAza19wMGhOdWl6U0RYZ2k0akFfSWJIYmZKSUE2NWNFRGpOQ0lQQTV5c3JzMUk5ZE5NelF6cQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFZkSC1uSTM1a2V4RTl6QjV2VXhoSUdIMjZZS2R0TGdDX1pRZ1RiUElQSmZFSDcwUzdRLWI5cTFpbnh5dFhPeXFIcURNWmZzZkNNeGRJVFRtRnpOc0dLdExaMXo0YkZpYzRfbXVWcVAza19wMGhOdWl6U0RYZ2k0akFfSWJIYmZKSUE2NWNFRGpOQ0lQQTV5c3JzMUk5ZE5NelF6cdIBpwFBVV95cUxQU3d5bXRMQXlmZTVCQWdPNVhLWDJkUHYydzlxT2dwR3Ata3RmRmhVQ0t3SVB0TmJ2WVd5WkVab0Zxa2tVREVVaHhqeUZJbVJ6S3NseGFMVlNHOXdNdXVPbEhHTHd6WTJpVFRza250aHo0VGhOMDRPU2NZbmkwSGMxTjBVTUtDNlcwbm5XYjJNQkFKbjZzZDVuUzhabC1RVDN5SWNmNzJTdw?oc=5",
       "date": "2026-12-14T10:21:11Z",
       "summary": "Wildlife Crime: Nagpur Police Bust Tiger Claw Smuggling Ring Rediff.com",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
@@ -1550,15 +1586,6 @@
       "kind": "media"
     },
     {
-      "id": "03db7b9d4bfcd145f97f",
-      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnhYWFVBVlJHa0pfRVU1UHliTm9vQlc3cWN1VEZSVHBTLTdaZTVuWE1jM2EtU0NGM1VxZHFodVh6YVZEYURiaVBEU0hyLTZ1OHdOSWloMGxyZlZiMzVhNzJzbVl1UW1vUl8xZkpfZlNzQmRfVGU2T0tqYk9hSC1ncEpfR3lJMVV0UjRRTUNTTE1Ka3Vmck02OFg0S2dYTlZ5NldIQWZnWXVDOHdYNzJWY2xybXFPcXR0UjhULUFpX3VzYVVKang2Y2NYcVNJdjZyQUx3cmFFS29icVZtUDQyMjJXdDBqZmFHaWc?oc=5",
-      "date": "2026-12-08T13:58:12Z",
-      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "7974ce111a44e63fef6d",
       "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
       "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
@@ -1619,6 +1646,15 @@
       "date": "2026-12-08T08:26:27Z",
       "summary": "Kenyan wildlife conservancy Ol Pejeta has appointed its corporate affairs director Ken Kimani as interim leader, two weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "03db7b9d4bfcd145f97f",
+      "title": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert - NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUnhYWFVBVlJHa0pfRVU1UHliTm9vQlc3cWN1VEZSVHBTLTdaZTVuWE1jM2EtU0NGM1VxZHFodVh6YVZEYURiaVBEU0hyLTZ1OHdOSWloMGxyZlZiMzVhNzJzbVl1UW1vUl8xZkpfZlNzQmRfVGU2T0tqYk9hSC1ncEpfR3lJMVV0UjRRTUNTTE1Ka3Vmck02OFg0S2dYTlZ5NldIQWZnWXVDOHdYNzJWY2xybXFPcXR0UjhULUFpX3VzYVVKang2Y2NYcVNJdjZyQUx3cmFFS29icVZtUDQyMjJXdDBqZmFHaWc?oc=5",
+      "date": "2026-12-08T08:00:00Z",
+      "summary": "Denkmal- und Artenschutz im Fokus: Kirchturm von Rehna wird saniert NDR.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6337,49 +6373,22 @@
       "kind": "media"
     },
     {
-      "id": "52768e38e37352ad5a26",
-      "title": "Chinese social media used to facilitate illegal wildlife trade in Laos - Eco-Business",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVV1QWpKLW1ZOGhRNlJ0Y1ZYMzhoSzhYV1hBOEt0cGRUUVVXUXgtUkxZaFFzRUdGZU9wTXNBaFVpNVZXSEVGRkF6VnloOXkwcEZIeUNNSUF1Z0JhRTZjRXA2dmdob1F3N2U3T09pcTA1ZUFVVXFGRU1fQVd6NU9hWFVWb1IybDZsYjREb1lpUFpVOU9rLVhvbkJQc2d0cFhhLUdCUWRYaXk?oc=5",
-      "date": "2026-10-22T07:00:00Z",
-      "summary": "Chinese social media used to facilitate illegal wildlife trade in Laos Eco-Business",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "d79d17f5a32e8cba4cb9",
-      "title": "Renewed flooding in Nepal leaves communities and animals facing further challenges - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWDQ5enQtV0ZRQy1VcEdPbmJVU2N2Z3BsNnJnWjVxYWRfeUtfSk9wdkJtM3BXNHgtejdUTjl1WEFraFRXbmZWbU42SVpDc1FCamhEYVl4ZU9JMGJQc1FJYktsbXNRMS1lOW5mclk5T2I?oc=5",
-      "date": "2026-10-22T07:00:00Z",
-      "summary": "Renewed flooding in Nepal leaves communities and animals facing further challenges International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "kind": "ifaw"
-    },
-    {
-      "id": "1c09d01a2fd76e641d06",
-      "title": "Wildlife trafficking: 377 animals intercepted on the way to Malta - Eurogroup for Animals",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDgtbWE1cUlIcnZGdzlaWE1XZmMxX05JZ3Z3NEFQSXlWLUl2Y2hJRlpGNkFBNFd3a2FSYkhVQzZXRWdfVWl1aVQ0MVFMQkI0WVZ6Rmo0Q0xIYS1kVHRseTNxQmU4bVVURGdxcTRIOC1Nd29qclFpcFdWMXdjZHJ2eS1Ta0FsLTFlck9RazNKOGsyT3dhU0NocXVkYw?oc=5",
-      "date": "2026-10-22T06:48:56Z",
-      "summary": "Wildlife trafficking: 377 animals intercepted on the way to Malta Eurogroup for Animals",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "c09a491681f2de38f776",
-      "title": "Die Wildkatze ist zurück – Wie Artenschutz gelingt - SWR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY0RNS3lUUmEzUDdwM3diMGpKTWdGVzRLNUtsX2thVFlqN1dwWDlKeGxBWGtSZkp1R0pWZGJ2YnZHR25vcDVYRjFSLVBKNGhuQ3lSaHlqazNjRWg2c29RSGJsXzZ0LXRhX3dudGNsNmpBRnNHdTFyanlZMnBGSFpnZnR4U3Q4bVczZElnbmpReU5OaktXbWFrUVVrbzNaSmp6RWNSWVE3SFhiSWVxV0VRY1dwQXhRZ1U?oc=5",
-      "date": "2026-10-21T07:00:00Z",
-      "summary": "Die Wildkatze ist zurück – Wie Artenschutz gelingt SWR",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "844f52847c1960757494",
-      "title": "446 Pieces Of Elephant Ivory Seized In Thailand As Illegal Wildlife Trafficking Investigation Continues - World Animal News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVh3VVU5SUVoUlZUUDJWd3pPc3hONno1Z056U2RuQmtuYVJ5T3NGbTctNmllTlMtai1pU3NZOEhnelpkZk9QbG9OV0NDVlBWanVrREZpZ3NseWtPVmxLRHlqUEF2NnM2a0VVdERqYjZ6SU1MdUFhNmkzdmJ1UUItMWpMeWhoT2Y4VTlIU2JNWXo2SkpZY3J1LVR3UXlfZDhCdzdWWWFCYmNfSmVqM3RIRWZyRG5UbV8yR0VpS2xGS2htUWJSQzRfdWg0RnJTZUVlSUlNSW50OFY3c3c?oc=5",
-      "date": "2026-10-21T07:00:00Z",
-      "summary": "446 Pieces Of Elephant Ivory Seized In Thailand As Illegal Wildlife Trafficking Investigation Continues World Animal News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
+      "id": "470d5290e0403ffd1302",
+      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
+      "date": "2026-07-07T00:00:00Z",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
+      "source": "PNAS Nexus",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
+        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
+        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
+      ],
+      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6410,7 +6419,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 16,
+      "count": 14,
       "ok": true
     },
     {
@@ -6422,7 +6431,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 20,
+      "count": 18,
       "ok": true
     },
     {
@@ -6434,19 +6443,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 5,
+      "count": 6,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 33,
+      "count": 35,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 48,
+      "count": 50,
       "ok": true
     },
     {
@@ -6458,8 +6467,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -6488,14 +6497,18 @@
   ],
   "failures": [
     {
+      "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "source": "Europe PMC",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 503: "
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-16",
-    "id": "0e17ad8778c6186a45ec"
+    "date": "2026-12-17",
+    "id": "dd1ba9de876247cc2d6a"
   }
 }

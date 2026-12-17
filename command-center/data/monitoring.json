@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T18:54:00.032116Z",
-  "last_successful_at": "2026-12-16T18:54:00.032116Z",
+  "checked_at": "2026-12-17T00:53:50.149710Z",
+  "last_successful_at": "2026-12-17T00:53:50.149710Z",
   "articles": [
+    {
+      "id": "f357e31d608e7c746103",
+      "title": "Global wildlife trade affects over 107,000 species - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdkZzNDhlcEMwQTZsR0VldktaRlVBN0NjOXNLWF9mbGFFc2xnRl9CTnM4djJYWk9xbzZ4TXlNTnRMbkJhWkZhTGNPdzBOMFU4SGNJSE10a2cweDJISG5hSW4zU3hDQkZ5N3dscFhYVlFOZmcxSFBSMXBxZ0NLZ1VRdw?oc=5",
+      "date": "2026-12-16T21:54:24Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "54ac401f5b77f47e0dac",
       "title": "Wie El Niño die Tierwelt und Gemeinden in Afrika bedrohen könnte - International Fund for Animal Welfare | IFAW",
@@ -42,6 +61,25 @@
       "collected_via": "Google News RSS"
     },
     {
+      "id": "f318cf3ac1195798d8ae",
+      "title": "Rikkert Reijnen - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrbkoweWpZUkluOENPM2FkRVhCZFdCVFJBOUNSNFBWTVVuQjRvY1ZrLVFqOTlrWjRMYVZuYXV1RXdVYTBqRXAzYmREQV9leWlnMnRGOTcwdVBudFVXeVZQWTluR0RoTXpNTDdVQlJFMEJXZFpOQmozRlhYYw?oc=5",
+      "date": "2026-12-16T06:45:25Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
       "id": "78732b1bbbd73aadf1b9",
       "title": "Monitoring reveals artificial wildlife homes thriving after bushfire tragedy - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVEs4QTRDM0RRTHd2Mk43YlVsVlJWMlZadzZwaVFWMnA3OE16dXlNS1dPTU1SQTBQeXVsTS1VNzBMNTV4TUZQbUNOS0tjUlU1V21YNlQydGJaYlQwYnRadGktbW9ZTmE5eXlUVFlKZ2ZIekxmbWxrQU1oNFNOT0NsNV9OVF85OVlwQk4wWldRVW9QdjZPVkIzQmFINlVlRU9QN3ZGdDk3djN3ZVZxRmc?oc=5",
@@ -65,6 +103,25 @@
       "title": "Union of Nature (UON) - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeF9iaFFzREFIT05tNHh1aGswSEVXWWxDRFpLc2FzVkx2Tnd1TGNNbEF6bVQ3ZENFTFh2Rkd4YTVRMTgwYndMVTN2Q0t2ZzJLSmZwSHRpTTBRQnpHX1BoYTd0T2tYbjdndmpiWEFQWGlyek9UbmZMdVNqZ2VncUx0RFBIcw?oc=5",
       "date": "2026-12-16T02:17:11Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "b104cc42eb5463f0f0dc",
+      "title": "IFAW supporting animal rescue following Serbia factory explosions - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44a3ZFOV9NYnhfTGpJTlA4cXFDbjVPR2dmTW83d2pSeXd4aUJpaUpvQWM2VWQ0Ry1xOW00NElpRE9oVmZMWTRUcXBmRTVvMTAzeS1pZ1dkd3FLOUMxZEpDY0dWM1NNQkUzNnBrOUFKbllfbVRhVzM0?oc=5",
+      "date": "2026-12-15T20:00:56Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -929,6 +986,24 @@
       "collected_via": "Google News RSS"
     },
     {
+      "id": "ac585e4ff26d93b22ea3",
+      "title": "Wie Honigbienen Elefanten abwehren und damit die Natur schützen - Geo.de",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWxaQ1VScTNfYkwyd2doRzZSYW1UX1VkMF85VjZxSExKbHNXWk81UFZYOVV4TDRwcjh0eTA1ckZoSG5uVmtPS1JUTkNYNjZJSzZJT2Fqb0poS3dMMFlXUDRoLWdOUVc1b0xwZHgwTmxqcXVjUGlTbTNWbnVhZkcwUG5aLU96enAwWHc?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "date_type": "aggregator",
+      "source": "Geo.de",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw"
+      ],
+      "origin": "Externe Berichterstattung",
+      "market": "Deutschland",
+      "match_type": "Suchindex-Treffer",
+      "publisher_url": "https://www.geo.de",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
       "id": "0cb1b1d5db120cbcd3e3",
       "title": "Most ivory offered online in the EU lacks evidence of legality - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnpZT0s0WjRUZ0E2YkRPR0g1dHppSmliSzhXV3RFMmxKQ1Y5MmpIYVZDVXNwcTFsdVE0SU1fZGVyYkttWk01R1Q0aURYcDZRRkpTWTBwb09YNGhIbWpKTlhwVUJkVzJnOUdBdmVIYXllWlRJc2lEUzJiSkpwenZYLTJ3T0RZaGtXdkl4UG9XUXM0UQ?oc=5",
@@ -1458,17 +1533,17 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 33
+      "count": 37
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",

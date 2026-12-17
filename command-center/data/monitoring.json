@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T00:53:50.149710Z",
-  "last_successful_at": "2026-12-17T00:53:50.149710Z",
+  "checked_at": "2026-12-17T07:10:58.487395Z",
+  "last_successful_at": "2026-12-17T07:10:58.487395Z",
   "articles": [
+    {
+      "id": "21d6910c14c9a9649e5b",
+      "title": "Thanks for signing our petition. Now take the next step to DOUBLE your impact for marine life >> - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pS091TTFFZ2QwcUR5OGtxdHZOOXZobUNJTS14UHc5ajd4QUxrMldVemJZQ2xlU2lCbFRkdXhnM0h6LXdPaFpnV21qVHIwc1JMRUtETnBXbXNZeUxaUGw1bm1OQk4zZw?oc=5",
+      "date": "2026-12-17T06:22:21Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://give-uk.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "f357e31d608e7c746103",
       "title": "Global wildlife trade affects over 107,000 species - International Fund for Animal Welfare | IFAW",
@@ -213,25 +232,6 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "21d6910c14c9a9649e5b",
-      "title": "Thanks for signing our petition. Now take the next step to DOUBLE your impact for marine life >> - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pS091TTFFZ2QwcUR5OGtxdHZOOXZobUNJTS14UHc5ajd4QUxrMldVemJZQ2xlU2lCbFRkdXhnM0h6LXdPaFpnV21qVHIwc1JMRUtETnBXbXNZeUxaUGw1bm1OQk4zZw?oc=5",
-      "date": "2026-12-14T16:30:25Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://give-uk.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
       "id": "a8a98c1e80b808b5ab01",
       "title": "Explosionen nahe Belgrad: IFAW stellt Soforthilfe für Tierrettung bereit - lifePR",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOd09RMkJBelZ2ZnAyQjMwWWRxNWhHbWN2TE1jaEJPTnc3Q3g0Uy1LSHcwSmlxa0IxcVlNMkFSR1QzanlMcWd3bFNlRV9GSHh5aTVxT3h2M1VHdllnMTlhZVo0NjRZOVBfSGpoWnEzVzJxaGFmakRJMklycDBscktNUUhEYk1DaFRFcmI1eW9iWnJUakJTRGpqRW5YMGJ0QWVjV2pqcjBMb05nOWRSdUZhZ1NUdmdlREZsMGlLaF9qMHpzZUdYMFZNMm84UFZGck85alJJTUlzOW1WTUo4RDdkYVd2TFRUd0prUXRscjJ3?oc=5",
@@ -330,6 +330,25 @@
       "title": "How community rangers protect Asian elephants in China - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0FnMm84aWJrOVVrbG1nQ1lONU9yNEJ1YmMwLVRJQ1VSdnR6RUlFLWRaRWdGVldnVEdBdEJaaFZmVkRxdHRjSEI5aWx1Ui0tQmkwcjBlNklLYXNZdjY2RDN4dVNKb2MxUGdCUTlZVk9ma3UwQzBFcFFyUGJzRmxPZ0RmUU1hQnVKMVU4RWxaNWNmcmhkajRtTQ?oc=5",
       "date": "2026-12-10T02:14:58Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "90a475a62b7f75d3f7b7",
+      "title": "How community rangers help people and Asian elephants coexist in China - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUc3VzNHbHFUYlRpQXU4UlI1X1NZeXB2QnBubzNsT0pPNExPaHNfX19IRllkVmZPX1RDY3dwSnRMMEF6RUNTZ29obldsLWxEa1M2SXNGX0s5YXVXa09zU3hXT2FWN053YmYxdWlDTU43d0llQ1l1Q2YzQkNIZVp3SHp1Vlo1UQ?oc=5",
+      "date": "2026-12-10T00:29:03Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1533,12 +1552,12 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 37
+      "count": 38
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 10
+      "count": 8
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
@@ -1547,15 +1566,24 @@
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
-      "ok": true,
+      "ok": false,
       "count": 0
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW · deutsches Team in deutschen Medien",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "IFAW · internationales Team in deutschen Medien",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

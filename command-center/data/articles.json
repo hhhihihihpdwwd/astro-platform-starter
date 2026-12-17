@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:53:39.484828Z",
+  "generated_at": "2026-12-17T07:10:30.438765Z",
   "articles": [
+    {
+      "id": "331b80cbd95a9e661143",
+      "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
+      "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
+      "date": "2026-12-17T05:24:27Z",
+      "summary": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "4640e6ff228907ca71b7",
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "date": "2026-12-17T05:00:05Z",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "f427f6acf684382fcffd",
+      "title": "Kirchentür auf für den Artenschutz: Gaggenau unter ersten Pilotgemeinden - Badische Neueste Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzg1VEo1c3AwZGlDX2lPdGl1MGtmY1QxdlJsVDlITEdKSzI1MW4xdXVGenN0czBLYmtMUUJJcDFMR2JjbjJPRGV0dEdRRlVvR0ltWXFqTmRvT2pScG1KVlhKTlBwXy1YVWhZbVQ3c0JHdkE0dGRWbVRrLWVtU2FNR3NId0EtV3lEUUhHMXlOdGdybkJQRXhndV9GVFZhS0NVRXU3akJiVHVSeWlxQlE?oc=5",
+      "date": "2026-12-17T04:30:00Z",
+      "summary": "Kirchentür auf für den Artenschutz: Gaggenau unter ersten Pilotgemeinden Badische Neueste Nachrichten",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "10152e4d1afb61abda9d",
+      "title": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNTR6RjlMUnR4NjFaaDJrbmFxdHNSQ1VSQVVzZFRiWGtZUHVFR1hWY0t0R0F4eWFBWDVxWTc5M2hfSU9GTWQ3bGpCZ05LN3llSEJJNTVleFpLcG03UzlpNm90Y3RJRC1zNmlHQlNNckRNZ3RBZktYYUNzS19rNTliT1d5XzJqZU5WWlZBOUtLUnBOMFo5TTRJSGRjQUd0NXNSQXBkWTM4VUNRUmZhNG1jemZETnVJRHczRE84REVobHJZaG5KS1dIejliVVltc3lqUm5EeV9TUnRYTDNITzJtX1ViWndwQQ?oc=5",
+      "date": "2026-12-17T03:53:00Z",
+      "summary": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "a6ecac322906cc123acb",
       "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
@@ -24,7 +60,7 @@
       "id": "ed22f289041ce7f667d7",
       "title": "Artenschutz am Zoll: Welche Einkäufe lassen sich nicht per QuickZoll anmelden? - Polizei.news",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmphV2VMVUpsZTRzSVp2clNOYVZiLVcwN044Y0Rxek9kQVBuQnlmb0dVU0l3eF96UTdwOUoyVEtyX2lnU1g1VnZQWVhOdmhqS3BTRWN6cjRjcDlIMkQ0ZlkwZU5aVVVFbmFlTnlZQlEyTHo1S2tsV0tILWhmaVNUaUpwOXFabk9nVDNZbThBbF81TllsSktaQ1pveWhKRW54QWpvcWZsQUFFU2ZiMi1j?oc=5",
-      "date": "2026-12-16T22:12:35Z",
+      "date": "2026-12-16T22:13:54Z",
       "summary": "Artenschutz am Zoll: Welche Einkäufe lassen sich nicht per QuickZoll anmelden? Polizei.news",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
@@ -1095,6 +1131,15 @@
       "kind": "media"
     },
     {
+      "id": "90a03fefe3f370c784e1",
+      "title": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal - Leibniz Institute for Zoo and Wildlife Research",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTzZlRi12Wm81ek1fZFAtZ1F4OUtmOHpTU1dOSlBfZzlIaFdxSk1DRVRyMTVIZG5fbXJtZm40c0szWG9lZEtGRFh0TklkeTNRS3ZPd2Mxd1diMnJxejBoa1BNbDV0c0NXaVAtTnhvLVJVSmZfSlpTNHZqNW8yTGQ3NWZuUXg3NUVCUHZMN09Cbnotb1FBVmVSd29zS1pKSXRrSzl1cmZzTjMzX3ExUWpoZWx5SmFXQ2RZejJLTUpPdmdYczVtMnd0TkZIeVY4SzRsd1ZZaFdka2k1ZEhXUm1FLUNsYkFaRWR3RlBPZzNsTDF6cEdS?oc=5",
+      "date": "2026-12-10T07:00:00Z",
+      "summary": "Stark dezimiert und vom Artenschutz abhängig: Erste IUCN-Green-Status-Bewertung des Geparden ist ein Warnsignal Leibniz Institute for Zoo and Wildlife Research",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "024db4056b91f464e6ec",
       "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
       "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
@@ -1595,11 +1640,11 @@
       "kind": "media"
     },
     {
-      "id": "ef68af4033a6fcd84f4f",
-      "title": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses - Diálogo Americas",
+      "id": "e2d0a28b4b74aacbdd04",
+      "title": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses - Diálogo Américas",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckdHNXd5YTFVd3QtelNDYzBPSkltUWVtU0JnZFNMdklGVFlIUGhtN2NNZnJ1VWFiVDhhZzBjTTRuZGpBbWJQMnJ3V3JoWmVqS1hwMmFrbDFJZUdvSjE1QnRjYXFvcUxKZnBORlZlb1dTUURndGxLZTRFcXpoUS1PQ29JSjNqTUc1c0RXX3JRckEzWVRJLUNtYl8wb3dOODhfMHQ2QzktdzNhV0ktc1NGSHhyNnFsZjFwU3FtM3VfRmZEdFMyYlpwc3VlQ283YThlX1NDWUFfa0pXSEViRkE?oc=5",
       "date": "2026-12-08T11:30:43Z",
-      "summary": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses Diálogo Americas",
+      "summary": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses Diálogo Américas",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -6319,60 +6364,6 @@
       "kind": "policy"
     },
     {
-      "id": "bbe4f9f2a49d03ae0939",
-      "title": "Artenschutz: Theo Pagel: Wie Zoos Arten retten sollen | BR.de - BR",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEVYMEVFMExRLTJXTjlSZEdMZTRlTDZ4eFF5YWhiSDkxR2RicWRkUEVmWmhEaDlNVktQT3hDakZGX0wxVnNTYlhYa0duWjhEVWJVQ3IyekNWX1pWZFphV1o4TGhfWDZTcEtNMm9TVkttd1BkdTd2NGFjWFJSb2R1THR0WVRKamF3aFZ1aW0zZ1FxamNobUIwaVJWSVAtRnJURFpIbC1WTkw?oc=5",
-      "date": "2026-10-26T07:00:00Z",
-      "summary": "Artenschutz: Theo Pagel: Wie Zoos Arten retten sollen | BR.de BR",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "06e855bde3064ee8c9d6",
-      "title": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFdXc3RoeV9rNzdFYXp5Mzdvc3pCQUhpenFZdTFVaVdwQmlKQ1A4MzVsYU9zTThSUWNKcVZkUldUOV9EMTVpeVpQcnFSN1dUaTgzenkwdXJDem5XektmUnNLbV9qR1Q1SHJ2U2hXYjdvR2xTMHNLc0VRcFFXY2VCTDh3?oc=5",
-      "date": "2026-10-26T07:00:00Z",
-      "summary": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo The Independent",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ab948f93cb210a855b18",
-      "title": "Baby orangutans in India expose illegal wildlife trade burgeoning in the country - Washington Times",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3MzYkNEUUkzcGE2dE5qWFJMeWpFdzlGNGpjQnRIdkpLX2c1TDBJejlvU3BzOEJSR19uRXcyaHZzczJqRnAwM0JkM1VhTUROaTBwQ2ZiMThDM0ZwS1pGaWNRN3NpWmlHTlVadmMwVGRZaVlMcmV3dDExLXp6MVlZeU1LLVdfQVBJS2FqQ0NqUF85X1I1UlZnU1ZYLXdZU2xfdEtKeHFkV2RFMWh1NFp3RWhn?oc=5",
-      "date": "2026-10-26T07:00:00Z",
-      "summary": "Baby orangutans in India expose illegal wildlife trade burgeoning in the country Washington Times",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ce0dbb0c615d5b8e7058",
-      "title": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo - Durango Herald",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTTZ2WUNtRzIwU1REb1prM29VTzg2SE9XRTQ5bHdlQUlfazRxNXl6UzhUbm5oTWFxai11V2JGZVljS1JPRDY3MGRUX1cyZ0FFaTc5R1pmd1Zta2ROQ216bTRXdFA5NXRsWEgtNG9QLVdSdlZzZzc5cTJnbjdlU2t4RFZzT1R4MzhWOHo3ZjRKSWxhQjVPYnAzUmE1c3hLRzR2QnhjaUZIbGFBektpclQ4TnF3cVVkZUVrVVcxM1FSM1ZxZDltUy1FUkpnNU8wT216UnRXWUJZOWZJb25ZR3QwYUs1LTQ?oc=5",
-      "date": "2026-10-26T07:00:00Z",
-      "summary": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo Durango Herald",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2bb9efbf525a2716fbdc",
-      "title": "Artenschutz auf dem Acker: 53 Hektar für den Feldhamster angesät - Mynewsdesk",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2hhQWdRdVBiNHVDNTFKcHpKdDJpM3V2RUR0N25zSzdnVTVvamhvVDMwemlDOGFYQXpxNjZDWjVsZjQwamkxQ1ZMTUlvNWtkZFV0NEVzVFJWTFlCQW5lNTljT2pxNThKc0tTd01IY2hPYm9BQ29oNWI3UEktOUtvRjZjY3V1RXJUWEFVNDU5c2E3dWxaZGdHOE5yYW9oNzRwQ1oybWpMWC1lLXhjc1RqN3hseXNpaER2OE5CZ0ZSTUdycE5yVHln?oc=5",
-      "date": "2026-10-23T07:00:00Z",
-      "summary": "Artenschutz auf dem Acker: 53 Hektar für den Feldhamster angesät Mynewsdesk",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "0c934ad0a890ee6e3b5c",
-      "title": "Uncovering “hidden highways” of wildlife trafficking in Mexico - The Wildlife Society",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWjJRSHFhQWk5TU5RUDdiVTE5YXVUM2c5Y3pkY194b1FEYkZzU1gtS1RoSURRcWY3YW9YcXQ0OFZZeUxpbkkzcWF1aHhTRjNrN01YbGkwNEpOSThIbmNjRWVubktKUFdrbzlHbldUOG9lTFU4OWstaWVMc1dCeVpjZGw2V0R2VkltZGc?oc=5",
-      "date": "2026-10-22T07:00:00Z",
-      "summary": "Uncovering “hidden highways” of wildlife trafficking in Mexico The Wildlife Society",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "470d5290e0403ffd1302",
       "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
       "date": "2026-07-07T00:00:00Z",
@@ -6388,6 +6379,24 @@
         "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
       ],
       "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "5e6a2eb15c9412692a28",
+      "title": "Ship strikes of fin whales in the north-east atlantic: identifying hotspots and simulating mitigation measures",
+      "date": "2026-03-02T00:00:00Z",
+      "url": "https://doi.org/10.1007/s10531-026-03262-7",
+      "source": "Biodiversity and Conservation",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Studie untersucht Kollisionsrisiken für Finnwale im Nordostatlantik und simuliert unterschiedliche Möglichkeiten, diese Risiken zu verringern. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wo treten im Nordostatlantik besonders hohe Risiken für Kollisionen zwischen Finnwalen und Schiffen auf?",
+        "Vorgehen: Die Veröffentlichung identifiziert räumliche Risikoschwerpunkte und vergleicht modellierte Möglichkeiten, das Kollisionsrisiko zu verringern.",
+        "Einordnung: Für die Pressearbeit wäre die Verbindung von Meeresarten-Schutz und konkreten Schifffahrtsmaßnahmen relevant. Regionale Übertragbarkeit und Modellannahmen müssen im Original geprüft werden."
+      ],
+      "abstract_source_text": "Large whales are likely the marine megafauna most at risk from vessel collisions. However, studies often identify areas of greatest risk by calculating two-dimensional overlap metrics, overlooking vertical overlap in the three-dimensional water column. This study quantifies collision risk for fin whales in the north-east Atlantic by including dynamic parameters in collision risk models and simulates potential mitigation measures. Dive profiles of 21 fin whales instrumented with time-depth recorders in the Azores were used to estimate the proportion of time spent within reach of vessel draughts across the north-east Atlantic. Fin whales were at greater vertical risk at night, with a median dive depth of 5 m compared to 12 m during daylight hours. When dive depths (vertical risk) was integrated into spatio-temporal variation of vessel characteristics and animal distribution, 972 (796–1200 when incorporating uncertainty in animal density estimates) collisions were estimated to occur annually, of which 641 (525–791) were likely to be fatal – when assuming no avoidance response. This is well above the estimated sustainable potential biological removal level of 131 individuals a year in this region. Simulation of potential mitigation measures indicated that re-routeing shipping lanes may be largely infeasible, whereas vessel slowdowns may be more practical and effective to minimize population-level impacts to a vulnerable species. However, how such measures would be accepted by the shipping industry remains to be seen. These findings provide a quantitative assessment of ship-strike risk and inform mitigation methods, providing an invaluable basis for discussions with environmental managers and maritime authorities.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6425,19 +6434,19 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 16,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
@@ -6449,13 +6458,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 35,
+      "count": 34,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 50,
+      "count": 45,
       "ok": true
     },
     {
@@ -6467,8 +6476,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -6496,10 +6505,6 @@
     }
   ],
   "failures": [
-    {
-      "source": "Crossref: human wildlife conflict",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "source": "Europe PMC",
       "error": "HTTP Error 503: "

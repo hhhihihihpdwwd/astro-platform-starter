@@ -1,7 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:17:11.038771Z",
+  "generated_at": "2026-12-17T23:03:09.409333Z",
   "articles": [
+    {
+      "id": "7d75329e948afd0b5792",
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T22:52:38Z",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "057f586f149a0c7923d6",
+      "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
+      "url": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
+      "date": "2026-12-17T22:30:07Z",
+      "summary": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests are estimated to be worth some 900,000 reais…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "9d1684f8fe7ed95935f2",
+      "title": "Brazil introduces prison sentences of up to eight years for wildlife trafficking - The Animal Reader",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
+      "date": "2026-12-17T21:02:24Z",
+      "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1680abf265246e7a207c",
+      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
+      "date": "2026-12-17T20:47:36Z",
+      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "24c157b18416efe538d5",
+      "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+      "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
+      "date": "2026-12-17T20:45:01Z",
+      "summary": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue head splashed with orange, topped by a bony crest and framed by two dangling red wattles. Yet despite…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "f1b1955ee6f5acf8abca",
+      "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
+      "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+      "date": "2026-12-17T19:35:43Z",
+      "summary": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "379a89802eabe41a3507",
+      "title": "Nearly half of the world’s critical minerals agreements are secret",
+      "url": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+      "date": "2026-12-17T19:14:48Z",
+      "summary": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a new analysis by the U.K.-based International…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "332d7d8551103d860bd0",
       "title": "Singapore, Interpol target illegal wildlife trade - Khmer Times",
@@ -72,6 +135,15 @@
       "date": "2026-12-17T05:00:05Z",
       "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "6f5bbeaccc6bb055d4a5",
+      "title": "Over 100 live animals recovered in Singapore as part of Interpol efforts to tackle wildlife trafficking - The Star",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVkM5Y2RJWmJPcnR5ejc1d1V2dW1SdHJJRG9SNDlWZnJyTU1aRmpmbTBVTUdJZFU0cmozZS1rY0gtemVvMjlzY2h1UUUtM3hrVm1SdTJVZHRFblpTajdjS0hjdWVoTU9JbTFiZk1iM21uWWR4TjJYWUFlWGNFc2ZWYUVlOU5BNUFMLTIydHFNaktyTEt3RHJRXzFQNVdDX21LTTdlNHBtVEU4bzkzd2tzdUNBaW44bXhHYUJBejdKbnFyTUtkekFEZHZYX2F1Y21MN1ViX21LZk5Md1hCblI0dExoTl9xVlIwdV9SZ2N5dldCeWJwWTFFOWZB?oc=5",
+      "date": "2026-12-17T04:47:00Z",
+      "summary": "Over 100 live animals recovered in Singapore as part of Interpol efforts to tackle wildlife trafficking The Star",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6298,81 +6370,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "7b9f97e584bdf4f3ccce",
-      "title": "Molecular Detection and Characterization of Cryptosporidium spp. and Giardia duodenalis in Domestic Animals and Wildlife in Thailand With a Focus on Zoonotic Potential.",
-      "date": "2026-11-01T00:00:00Z",
-      "url": "https://doi.org/10.1002/vms3.71327",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Background Cryptosporidium spp. and Giardia duodenalis are important parasitic protozoa infecting humans and a wide range of animal species. Some species and assemblages have zoonotic potential and pose health risks to both humans and animals. Objectives This study aimed to molecularly detect and characterize Cryptosporidium spp. and G. duodenalis and assess their zoonotic potential in pigs, cattle, cats and wildlife. Materials and methods Nested PCR and sequence analyses of the small subunit ribosomal RNA (ssu rRNA) gene for Cryptosporidium spp. and ssu rRNA, β-giardin (bg), glutamate dehydrogenase (gdh) and triosephospha",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "BACKGROUND: Cryptosporidium spp. and Giardia duodenalis are important parasitic protozoa infecting humans and a wide range of animal species. Some species and assemblages have zoonotic potential and pose health risks to both humans and animals. OBJECTIVES: This study aimed to molecularly detect and characterize Cryptosporidium spp. and G. duodenalis and assess their zoonotic potential in pigs, cattle, cats and wildlife. MATERIALS AND METHODS: Nested PCR and sequence analyses of the small subunit ribosomal RNA (ssu rRNA) gene for Cryptosporidium spp. and ssu rRNA, β-giardin (bg), glutamate dehydrogenase (gdh) and triosephosphate isomerase (tpi) genes for G. duodenalis were used for molecular detection and characterization. RESULTS: The PCR positivity rate for Cryptosporidium was 17.9% (12/67) in pigs, whereas the corresponding rates for G. duodenalis were 6.0% (4/67) in pigs and 2.5% (2/80) in cats. Neither parasite was detected in cattle (0/61) or wildlife (0/144). Cryptosporidium scrofarum, a potentially zoonotic species, was the only Cryptosporidium species identified. Among the four Giardia-positive pig samples, assemblages B and E were each identified in two samples. Co-infection with C. scrofarum and assemblage E was detected in one pig. Feline-associated assemblage F was identified in two cat samples. CONCLUSIONS: Potentially zoonotic C. scrofarum and zoonotic G. duodenalis assemblage B were detected in pigs, together with livestock-associated assemblage E. Feline-associated assemblage F was identified in cats. These findings provide historical, sample-specific molecular data on the animals examined.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "c59999eaf724c1d57dc2",
-      "title": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte - Nordisch.info",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUZPT2p4UnZxMzh1WVhTc1RKU1huOS1YY1Z0LXFsLU1kYU1ycjRSajZWUkczZnZNeDdRWHRuZDZhMklsSnl0UkNTWVR4VVlNeHdqdXBRRndwSlhYa1dNQjBiNzI3MGd4VWtITWRyWnRyM1hoNWlZTjU0S0I1TFhsZmFsdG9LLVZ5UEpsa1FEdzEzWGdMU0hRdVBIcVY4OVhNTlZQMmgxX2dLMWxaMEJxWnBR?oc=5",
-      "date": "2026-10-31T16:56:11Z",
-      "summary": "Artenschutz-Meilenstein: Adler-Küken Beaky Junior schreibt Geschichte Nordisch.info",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "8e3a0b9ecea0b11a3b90",
-      "title": "Abschluss der 17. Weltnaturkonferenz: Ehrliche Bestandsaufnahme – aber noch viele Hausaufgaben für den internationalen Naturschutz",
-      "url": "https://www.bundesumweltministerium.de/pressemitteilung/abschluss-der-17-weltnaturkonferenz-ehrliche-bestandsaufnahme-aber-noch-viele-hausaufgaben-fuer-den-internationalen-naturschutz",
-      "date": "2026-10-31T09:59:00Z",
-      "summary": "Die Weltnaturkonferenz in Eriwan erzielte Beschlüsse zu vielen wichtigen Themen wie der ersten globalen Überprüfung der Umsetzung des Biodiversitätsrahmens, der Finanzierung von Naturschutz und der Stärkung indigener Völker.",
-      "source": "Bundesumweltministerium – Naturschutz",
-      "kind": "policy"
-    },
-    {
-      "id": "3acbb4ec018dcba4a088",
-      "title": "Biodiversität: Schneller beim Artenschutz? Weltnaturkonferenz endet - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamw2SHp1d25OMmxITFN5M3RaMG9JRlg5Z0h5aDk5cGVTUVBZaFFacHFrR0R0emRNQ0JfZmZYazBxOGIzYnd4VE9vcWdDQUtJLVItMVZrVWtyLWFtalR2UUtHSmozcVdTSXBWT3NvRzZpTzAzejIwZkRaSDdNNk5xeUpfRlRPb3lLZHB5Vmcwams?oc=5",
-      "date": "2026-10-31T07:00:00Z",
-      "summary": "Biodiversität: Schneller beim Artenschutz? Weltnaturkonferenz endet DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "d737f26ace750efb7c06",
-      "title": "UN-Biodiversitätskonferenz COP17: 200 Staaten einigen sich auf Beschlüsse zum Artenschutz - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1B1UmV0aDltbTFsTWk4bW5FcTZ0eGtManhHTm4zQ0JCaFhhUURqY3d2UHZDSnpHU0JpZHZCUjg2SlVjMzFFNmU5dk9XeVhmaVRDZXJmd2hka1RpSzB3M3BodkduVkdpc201cmdVRzc0T1d3N0ZERjBRclJsckVsR2VGNDYtNmVCN3FBZ18wOXJ5VXVVSmNJVFBRTENBdFg5YVVpdnlQZGFPcWV3Y0E?oc=5",
-      "date": "2026-10-31T07:00:00Z",
-      "summary": "UN-Biodiversitätskonferenz COP17: 200 Staaten einigen sich auf Beschlüsse zum Artenschutz DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "efa52f0e696efa6ce002",
-      "title": "Weltnaturkonferenz COP17: Einigung in letzter Minute – doch beim Artenschutz fehlt weiterhin der politische Wille zur Umsetzung - ÖDP Bundesverband",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUxWTWpNOTRXTE5SUldwUmdxRjZIWGFZTUpGcWUxbjJJYy04Nld3aTVIQnU3R3JJRmdNMlBGRzBuUG96ZFVKT09pZEpwclVjQ2h5c0Nqa3NUOGFYa1dCXzVrWElIU1lzTWZDTTE5UERPQjB6YkxTUDNpUkFwR1cyZFowb1hKdVZQWmxpWmRDSjNhQnF0QlhDaXVTMzBEY3lWS3dZaFZ5Z0I4R0NIZ3NIdWtjX1hUc2g0?oc=5",
-      "date": "2026-10-31T07:00:00Z",
-      "summary": "Weltnaturkonferenz COP17: Einigung in letzter Minute – doch beim Artenschutz fehlt weiterhin der politische Wille zur Umsetzung ÖDP Bundesverband",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "fa9332c24d3b49780df9",
-      "title": "A Rare Case of Coexistent Hidradenitis Suppurativa, Steatocystoma Multiplex with Dorsal Aquagenic Keratoderma: The Elephant in the Room Regarding a 'Follicular Occlusion Pentad'.",
-      "date": "2026-10-30T00:00:00Z",
-      "url": "https://doi.org/10.4103/ijd.ijd_185_25",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Steatocystoma multiplex is characterised by skin-coloured papules and nodules over various parts of body. Hidradenitis suppurativa is a chronic inflammatory disorder characterised by nodules, discharging sinuses and scarring. Aquagenic keratoderma is characterised by thickened skin of palms and soles with white translucent papules which increases on water exposure. A 28-year-old male presented with progressively increasing asymptomatic yellowish papules and nodules without punctum or discharge over his face for 10 years. He also developed recurrent painful nodules with discharging sinuses and puckering of skin over bilater",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Steatocystoma multiplex is characterised by skin-coloured papules and nodules over various parts of body. Hidradenitis suppurativa is a chronic inflammatory disorder characterised by nodules, discharging sinuses and scarring. Aquagenic keratoderma is characterised by thickened skin of palms and soles with white translucent papules which increases on water exposure. A 28-year-old male presented with progressively increasing asymptomatic yellowish papules and nodules without punctum or discharge over his face for 10 years. He also developed recurrent painful nodules with discharging sinuses and puckering of skin over bilateral axillae, groin, trunk, and buttocks for the last 2 years, with thickening of skin over the dorsal aspect of bilateral hands and feet for 1 year, which got accentuated on water exposure. Skin biopsies were done from lesions over the face, axillae, and hands, and histopathology findings were consistent with steatocystoma, hidradenitis suppurativa, and keratoderma, respectively. The patient was started on oral isotretinoin 0.5 mg/kg daily, topical clindamycin twice daily over axillae and urea-based emollient twice daily over hands and feet. There was complete resolution in nodules and sinuses and mild improvement in steatocystoma and keratoderma lesions after 6 months. We present this case due to the rarity of coexistence of the three conditions in a single patient, the unusual location of steatocystoma and aquagenic keratoderma, and possibly a new impending follicular occlusion pentad considering the addition of steatocystoma to the existing tetrad.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "23ec1f9ef732107e9abf",
       "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
       "date": "2026-10-29T00:00:00Z",
@@ -6388,24 +6385,6 @@
         "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
       ],
       "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "470d5290e0403ffd1302",
-      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
-      "date": "2026-07-07T00:00:00Z",
-      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
-      "source": "PNAS Nexus",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
-        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
-        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
-      ],
-      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6449,19 +6428,19 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 12,
+      "count": 15,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 7,
+      "count": 8,
       "ok": true
     },
     {
@@ -6473,7 +6452,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 49,
+      "count": 48,
       "ok": true
     },
     {
@@ -6491,14 +6470,14 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
@@ -6519,20 +6498,11 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-17",
-    "id": "dd1ba9de876247cc2d6a"
+    "date": "2026-12-18",
+    "id": "13d89b552354f7d73d42"
   }
 }

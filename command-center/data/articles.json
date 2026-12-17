@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T07:10:30.438765Z",
+  "generated_at": "2026-12-17T14:19:25.869139Z",
   "articles": [
+    {
+      "id": "45a7086e50612e753bad",
+      "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
+      "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+      "date": "2026-12-17T14:02:28Z",
+      "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "a3a16563c4617a69673d",
+      "title": "Australia’s best news agency photography for 2026 – in pictures",
+      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/australias-best-news-agency-photography-for-2026-in-pictures-ntwnfb",
+      "date": "2026-12-17T14:00:42Z",
+      "summary": "Protests, festivals, court drama and the ocean are all captured in the best images from the wire agencies this year From ice cathedrals to alien-like flora: international landscape photographer of the year 2026 Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "dde7364cb9f2dfd7fbbd",
+      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "date": "2026-12-17T14:00:41Z",
+      "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a massive plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "c53be93107ae055160d4",
+      "title": "Rosenheim: Kreistag fordert Aufnahme der Biber ins Jagdrecht – Streit um Artenschutz - Bayern - SZ.de - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSC0ySmtzQ0oybTFnMVJKZTduX1lfbXZGa2VHVDVTR3NVX2RkSWhWNk1XYkJRZFJmWnlNN000czliQnR5SmY5Z2Mxck1vWU9kbi1Md3JNWUhYekZia3hLQ2doWk0xekQwMDV6NUZockFKNWV0LW5fazlHZDBzUWJMZUZPYTlhVloyVE9WRGpSbVhBVnhQ?oc=5",
+      "date": "2026-12-17T12:34:32Z",
+      "summary": "Rosenheim: Kreistag fordert Aufnahme der Biber ins Jagdrecht – Streit um Artenschutz - Bayern - SZ.de SZ.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "331b80cbd95a9e661143",
       "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
@@ -219,6 +255,21 @@
       "kind": "media"
     },
     {
+      "id": "13d89b552354f7d73d42",
+      "title": "Auricular tissue enables necropsy-free and scalable molecular detection of African swine fever and classical swine fever viruses in wildlife carcasses.",
+      "date": "2026-12-16T00:00:00Z",
+      "url": "https://doi.org/10.1128/spectrum.02971-26",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Pathogens circulating in wildlife reservoirs pose a growing threat to animal health, food security, and preparedness for emerging and transboundary infectious diseases, with potentially severe socioeconomic consequences. However, wildlife disease events are difficult to monitor because affected animals are often found only after death, frequently after substantial decomposition under field conditions that compromise conventional necropsy-based diagnostics. Using two highly contagious swine diseases-African swine fever (ASF) and classical swine fever (CSF)-we present a necropsy-free molecular detection approach for wildlife",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Pathogens circulating in wildlife reservoirs pose a growing threat to animal health, food security, and preparedness for emerging and transboundary infectious diseases, with potentially severe socioeconomic consequences. However, wildlife disease events are difficult to monitor because affected animals are often found only after death, frequently after substantial decomposition under field conditions that compromise conventional necropsy-based diagnostics. Using two highly contagious swine diseases-African swine fever (ASF) and classical swine fever (CSF)-we present a necropsy-free molecular detection approach for wildlife carcasses based on auricular tissue, a readily accessible specimen resistant to postmortem degradation under field conditions. In experimental infections, ASF virus (ASFV)- and CSF virus (CSFV)-derived amplicons became detectable in auricular tissue as early as 3 and 4 days post-infection, respectively, and persisted for at least 4 weeks after death. Across experimental infections with ASFV and CSFV and large-scale field surveillance of CSFV in wild boars, this approach achieved 98.8% overall agreement with reverse transcription-quantitative PCR (RT-qPCR) using conventional internal organ or blood specimens, while enabling viral genome detection in severely degraded carcasses unsuitable for conventional necropsy-based testing. We further integrated a simplified nucleic acid extraction procedure that eliminates tissue homogenization without compromising sensitivity, thereby improving operational feasibility in field settings. Together, this necropsy-free molecular approach provides a practical and scalable strategy for detecting transboundary pathogens in wildlife carcasses and facilitates broader implementation of wildlife disease surveillance.IMPORTANCEWildlife carcass surveillance is essential for early detection of transboundary animal diseases, but conventional diagnosis often requires necropsy of decomposed carcasses, limiting biosafety, accessibility, and scale. This study validates auricular tissue as a necropsy-free specimen for molecular detection of African swine fever virus and classical swine fever virus. Its value is supported by evidence spanning viral localization in ear tissue, experimental infection and postmortem decomposition studies, diagnostic comparison with internal organs, and field application in nationwide classical swine fever virus (CSFV) surveillance in wild boars. The approach achieved near-perfect agreement with reference PCR and was further simplified by a homogenization-independent nucleic acid extraction method. By linking biological rationale, diagnostic validation, and operational implementation, this work provides a practical framework for scalable molecular surveillance of wildlife carcasses, supporting preparedness for high-consequence animal diseases at wildlife-livestock interfaces.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
       "id": "7d6be0ca172bcdcd4dfb",
       "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
       "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
@@ -381,6 +432,15 @@
       "kind": "media"
     },
     {
+      "id": "a55507ec1695e002165c",
+      "title": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben - Fuldaer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDlpZ1RrWTBTeG1IX2p6U2EzeEEtbkZ6ZER3OFlSV1E2NVVwUFZybXB0Szgwd0R0amRQS2o3Ykg1SWpHc1YxcENNa1Jhc1daM1dYT3gxeTFzRU1mTGJiVHBFTzNpQTdreGlKc0hFTXN0ZU53ME1RdjlYcTdDdDl5YW52NllEYW5CbUFqQ2ppcTg5RDNwd0NybU1VTEVBWWk1RmE4Tklwd01kOXBXUkFDTGpVd3Q5VWZuT2Zn?oc=5",
+      "date": "2026-12-15T03:42:05Z",
+      "summary": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben Fuldaer Zeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "f247a40024234b8a2306",
       "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
       "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
@@ -388,6 +448,21 @@
       "summary": "KANCHANABURI & RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu Nam Ron border checkpoint in Kanchanaburi province, Thailand, 2 kilometers, or just over a mile, east…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
+    },
+    {
+      "id": "30eda152dcd7343745bc",
+      "title": "Applying the Continuum of Care Framework to Wildlife Health: Conceptual Opportunities for Conservation and Management.",
+      "date": "2026-12-15T00:00:00Z",
+      "url": "https://doi.org/10.7589/jwd-d-26-00116",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildlife health has traditionally been approached through a reactive focus on disease detection, outbreak response, and crisis management; however, wildlife health is also shaped by ecologic and social conditions that influence the ability of individuals and populations to thrive. This commentary explores the application of a continuum of care framework to wildlife health management. The framework situates wildlife populations along a dynamic spectrum from thriving to failing and aligns interventions with population needs, integrating proactive health promotion, vulnerability reduction, harm mitigation, response, and recov",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wildlife health has traditionally been approached through a reactive focus on disease detection, outbreak response, and crisis management; however, wildlife health is also shaped by ecologic and social conditions that influence the ability of individuals and populations to thrive. This commentary explores the application of a continuum of care framework to wildlife health management. The framework situates wildlife populations along a dynamic spectrum from thriving to failing and aligns interventions with population needs, integrating proactive health promotion, vulnerability reduction, harm mitigation, response, and recovery. Central to this approach is the interaction between determinants of wildlife health and drivers of harm, which together shape population health outcomes and inform context-specific management actions. Using resolutions adopted at the Fourteenth Meeting of the Conference of the Parties to the Convention on the Conservation of Migratory Species of Wild Animals as a case study, we illustrate how existing international conservation policies address multiple determinants of health, drivers of harm, and objectives across the continuum of care. The analysis highlights strengths in health promotion and response activities while identifying opportunities to strengthen vulnerability management. By providing a systems-oriented and multisolving framework, the continuum of care can help align conservation and wildlife health objectives; support health intelligence; and guide more adaptive, anticipatory, and sustainable wildlife health interventions.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "34a783ab73e3110f33a3",
@@ -540,15 +615,6 @@
       "date": "2026-12-14T04:18:31Z",
       "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "8f343aff5f64a27c66fb",
-      "title": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben - Fuldaer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHVza2tEWDRVaGJ6Y2hySFp1ZUp6bHJLNDdIam4wV2FVN2VBMjFVb0JoSXQ0MWdweWRidDdqVlNaUmNJczBSQXU3M2g0d25zNGtrTkw0X1Utb19hWWh2bmdIdF9MLU92TzNMeVplUWJacWJPbjhYbUdhYmhjb21lbG5LcS1RdHQ5WVdueGl4b1FHTWk2djlWYzR4bjJlTklPS3lzMUJ3cXBQYVZHdjFXRTczeUgxQjhnamVV?oc=5",
-      "date": "2026-12-14T03:42:39Z",
-      "summary": "Fast ausgestorben, jetzt wieder da: Wie drei bedrohte Tierarten in der Rhön überleben Fuldaer Zeitung",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1640,11 +1706,11 @@
       "kind": "media"
     },
     {
-      "id": "e2d0a28b4b74aacbdd04",
-      "title": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses - Diálogo Américas",
+      "id": "ef68af4033a6fcd84f4f",
+      "title": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses - Diálogo Americas",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckdHNXd5YTFVd3QtelNDYzBPSkltUWVtU0JnZFNMdklGVFlIUGhtN2NNZnJ1VWFiVDhhZzBjTTRuZGpBbWJQMnJ3V3JoWmVqS1hwMmFrbDFJZUdvSjE1QnRjYXFvcUxKZnBORlZlb1dTUURndGxLZTRFcXpoUS1PQ29JSjNqTUc1c0RXX3JRckEzWVRJLUNtYl8wb3dOODhfMHQ2QzktdzNhV0ktc1NGSHhyNnFsZjFwU3FtM3VfRmZEdFMyYlpwc3VlQ283YThlX1NDWUFfa0pXSEViRkE?oc=5",
       "date": "2026-12-08T11:30:43Z",
-      "summary": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses Diálogo Américas",
+      "summary": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses Diálogo Americas",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -3263,6 +3329,21 @@
       "abstract_excerpt": "Killer whales (Orcinus orca, KW) are cosmopolitan apex predators presenting as distinctive types. Two sympatric Eastern North Pacific KW types show stenotrophic dietary specialization and differ in adult body size, with piscivore whales being smaller than mammalivore whales. Southern Ocean KW are classified into four types that vary in adult body length and hunt fish, penguins, seals and whales, respectively, and offer an opportunity to examine the relationship between diet and size further. Length, mass and predicted energy expenditure of stenotrophic Antarctic (n = 4) and non-Antarctic KW types (n = 5) were compared with",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Killer whales (Orcinus orca, KW) are cosmopolitan apex predators presenting as distinctive types. Two sympatric Eastern North Pacific KW types show stenotrophic dietary specialization and differ in adult body size, with piscivore whales being smaller than mammalivore whales. Southern Ocean KW are classified into four types that vary in adult body length and hunt fish, penguins, seals and whales, respectively, and offer an opportunity to examine the relationship between diet and size further. Length, mass and predicted energy expenditure of stenotrophic Antarctic (n = 4) and non-Antarctic KW types (n = 5) were compared with the energy density of their reported diets. Relative energy expenditure was closely correlated with diet energy density for Antarctic types only. However, consideration of heat loss and adjustment of energy expenditure for mean annual sea surface temperature resulted in a highly significant linear relationship across all types (r = 0.995, p < 0.0001, n = 9). This result, and the likely underestimation of heat loss in whales, point to temperature as a significant factor in KW ecology. Additionally, piscivore KW and in particular lactating females may be operating close to their critical threshold for dietary energy density, increasing their vulnerability to impacts from fisheries and climate change.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "fde597f9fa7f33525bff",
+      "title": "Spatial biodiversity indicators and a composite index for conservation prioritization in Switzerland.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1002/ecy.70509",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Spatially explicit indicators that quantify the extent to which landscapes support biodiversity are essential for guiding evidence-based conservation planning, yet they are often limited to only one or a few biodiversity dimensions as input. Here, we present a high-resolution (25 meters) dataset for Switzerland that supports conservation prioritization at the national scale. It includes three key biodiversity indicators-Complementarity, Extinction Risk, and Ecological Connectivity-developed from habitat suitability maps of about 7500 species across 17 major taxonomic groups, as well as a composite index integrating these i",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Spatially explicit indicators that quantify the extent to which landscapes support biodiversity are essential for guiding evidence-based conservation planning, yet they are often limited to only one or a few biodiversity dimensions as input. Here, we present a high-resolution (25 meters) dataset for Switzerland that supports conservation prioritization at the national scale. It includes three key biodiversity indicators-Complementarity, Extinction Risk, and Ecological Connectivity-developed from habitat suitability maps of about 7500 species across 17 major taxonomic groups, as well as a composite index integrating these indicators. The Complementarity Indicator (CI) measures the conservation importance of a pixel based on its contribution to taxonomic, functional, and phylogenetic diversity, as well as its complementary and distinct species composition; the Extinction Risk Indicator (ERI) reflects the importance of a pixel for maintaining species, with emphasis on rare and at-risk species; and the Ecological Connectivity Indicator (ECI) captures the role of a pixel for maintaining group-specific habitat connectivity across the landscape. Each indicator was generated independently and then rescaled to a common dimensionless 0 to 1 scale to allow comparison and integration. All indicators are provided both individually and as part of a composite index and are available separately for terrestrial and aquatic realms as well as for individual species groups. Layers are delivered in raw form as well as in versions adjusted for species richness, acknowledging that all three indicators can be influenced by richness levels. This allows users to select the most appropriate representation for their needs. Relationships among the three indicators were analyzed to assess their distinct contributions to the composite index, and expert-based validation was performed to evaluate their ecological plausibility and relevance for conservation applications. To demonstrate a potential application of the dataset, we used it to identify optimized expansions of existing protected areas. This dataset provides a robust multidimensional foundation for spatial conservation planning in Switzerland, combining high resolution and broad taxonomic coverage to support decision-making. The dataset and underlying methods can serve as a blueprint for developing similar biodiversity indicators in other regions or countries. The data are available for reuse under CC BY 4.0 licensing. Please cite the data release and this data paper when reusing the dataset.",
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
@@ -6317,87 +6398,6 @@
       "summary": "IFAW and KAZA Celebrate Shared Vision For Connected Conservation Across Southern Africa pan african visions",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "9fae7168ae7fa1f4b3b1",
-      "title": "500 Apfelbäume für den Klima- und Artenschutz - Kreis Warendorf",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWV6WXdaZGZmTllsUDZfcnROUDhCZVZkczZka3VpRFRPdjJZZmxpZVBFaEFpLXlHZnliTWRzU0o1QXM0U1pfZmRHSDZyV0ZLTlp6VWFwcmowOUpTYlBUa0llVEFkdDNBRWZJZ01zaU4tX3JzQUJwM19XM2pBSkR4QXFKOXJBUjA?oc=5",
-      "date": "2026-10-27T09:51:30Z",
-      "summary": "500 Apfelbäume für den Klima- und Artenschutz Kreis Warendorf",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f6fd3bfee60c8455bd11",
-      "title": "Malawi and IFAW renew partnership to protect wildlife and support communities - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHVtaUNLa2RkTkNXXzFuVXlIMnhIbXU3TktWT3pzbjRGbFd2QldjQUdzMmJveHhQQUl5aFNxUEJ4SmJYeExHcXBsclFsV3BUU3FJMmZvXzNNOFlHa2ZpQVREdjV6akVSQjRjUlBaYlRwak92UWw4dlBOY2Z2djRIcGNRX01nQ05nUWtSa2JUdnVkNHpzcXk2Ul9VRXg1Y3JiMzFhNw?oc=5",
-      "date": "2026-10-27T07:00:00Z",
-      "summary": "Malawi and IFAW renew partnership to protect wildlife and support communities International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "63968554b02c2ea1f7e3",
-      "title": "The International Fund for Animal Welfare Continues Work Across Two Pillars - A-Z Animals",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHNkR3FYYnM4NXJEbm1pSXdXWXNSRDFxaG10WU53Rl9KN19IOWpvN3VIUkhhMnlyTEtYNUphOFV4UWRUVEdpUFhlWkVxNl9ad2NQSjFUc2hiZnFPekNISld4dHB0RkU4aGExZWlGU1hFeWlXbFJ5UTRqRnhFLTRIMXVRWEtZdWRFX3Vpc2tqU2dVcThXYmNtLU50ODdORlludWR6TVczOUk?oc=5",
-      "date": "2026-10-27T07:00:00Z",
-      "summary": "The International Fund for Animal Welfare Continues Work Across Two Pillars A-Z Animals",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "337f7ca55805bcbb6a7e",
-      "title": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo - Sentinel Colorado",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZkdNRGZzSS05cEdDTkNkbUVEX3NQZE9IZ3BWMkZjR1l2OTBRdjBvLWRaRTR0S0wxNl9UZWdpQU83cm96eWFVWFNqMUJFcFZJdGhIZ213OVhyTll2OWE2OXR1TTdoLTJqckdlQWlCaC05emt3dWJHalBRQ1JldE55eUNnVVZiVmVtMlhSc3puVGpYR1FDMVNlLVVTdjQ4a05wM1hEUm9qVGh5aGZHNUp6VTZRZjYyZTNTT0ZCZUMzWkhpbmlkaERPam9NMkRvZXVHWEhr?oc=5",
-      "date": "2026-10-27T07:00:00Z",
-      "summary": "Baby orangutans in India expose illegal wildlife trade as experts question a billionaire’s zoo Sentinel Colorado",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "78a517ca971da497fd34",
-      "title": "Protecting Europe with stronger climate-resilience",
-      "url": "https://commission.europa.eu/news-and-media/news/protecting-europe-stronger-climate-resilience-2026-10-27_en",
-      "date": "2026-10-26T23:00:00Z",
-      "summary": "The EU's proactive and systemic risk management approach to protect Europeans and the EU economy from the impacts of climate change.",
-      "source": "EU-Kommission – Nachrichten",
-      "kind": "policy"
-    },
-    {
-      "id": "470d5290e0403ffd1302",
-      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
-      "date": "2026-07-07T00:00:00Z",
-      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
-      "source": "PNAS Nexus",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
-        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
-        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
-      ],
-      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "5e6a2eb15c9412692a28",
-      "title": "Ship strikes of fin whales in the north-east atlantic: identifying hotspots and simulating mitigation measures",
-      "date": "2026-03-02T00:00:00Z",
-      "url": "https://doi.org/10.1007/s10531-026-03262-7",
-      "source": "Biodiversity and Conservation",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Studie untersucht Kollisionsrisiken für Finnwale im Nordostatlantik und simuliert unterschiedliche Möglichkeiten, diese Risiken zu verringern. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wo treten im Nordostatlantik besonders hohe Risiken für Kollisionen zwischen Finnwalen und Schiffen auf?",
-        "Vorgehen: Die Veröffentlichung identifiziert räumliche Risikoschwerpunkte und vergleicht modellierte Möglichkeiten, das Kollisionsrisiko zu verringern.",
-        "Einordnung: Für die Pressearbeit wäre die Verbindung von Meeresarten-Schutz und konkreten Schifffahrtsmaßnahmen relevant. Regionale Übertragbarkeit und Modellannahmen müssen im Original geprüft werden."
-      ],
-      "abstract_source_text": "Large whales are likely the marine megafauna most at risk from vessel collisions. However, studies often identify areas of greatest risk by calculating two-dimensional overlap metrics, overlooking vertical overlap in the three-dimensional water column. This study quantifies collision risk for fin whales in the north-east Atlantic by including dynamic parameters in collision risk models and simulates potential mitigation measures. Dive profiles of 21 fin whales instrumented with time-depth recorders in the Azores were used to estimate the proportion of time spent within reach of vessel draughts across the north-east Atlantic. Fin whales were at greater vertical risk at night, with a median dive depth of 5 m compared to 12 m during daylight hours. When dive depths (vertical risk) was integrated into spatio-temporal variation of vessel characteristics and animal distribution, 972 (796–1200 when incorporating uncertainty in animal density estimates) collisions were estimated to occur annually, of which 641 (525–791) were likely to be fatal – when assuming no avoidance response. This is well above the estimated sustainable potential biological removal level of 131 individuals a year in this region. Simulation of potential mitigation measures indicated that re-routeing shipping lanes may be largely infeasible, whereas vessel slowdowns may be more practical and effective to minimize population-level impacts to a vulnerable species. However, how such measures would be accepted by the shipping industry remains to be seen. These findings provide a quantitative assessment of ship-strike risk and inform mitigation methods, providing an invaluable basis for discussions with environmental managers and maritime authorities.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6428,7 +6428,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 14,
+      "count": 11,
       "ok": true
     },
     {
@@ -6458,19 +6458,19 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 34,
+      "count": 33,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 45,
+      "count": 47,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 9,
+      "count": 8,
       "ok": true
     },
     {
@@ -6502,14 +6502,15 @@
       "kind": "study",
       "count": 2,
       "ok": true
-    }
-  ],
-  "failures": [
+    },
     {
-      "source": "Europe PMC",
-      "error": "HTTP Error 503: "
+      "name": "Europe PMC – Studien & Abstracts",
+      "kind": "study",
+      "count": 30,
+      "ok": true
     }
   ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

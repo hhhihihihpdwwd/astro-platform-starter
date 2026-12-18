@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T23:03:09.409333Z",
+  "generated_at": "2026-12-18T02:10:50.836781Z",
   "articles": [
+    {
+      "id": "812c2ffd119803dabf50",
+      "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+      "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+      "date": "2026-12-18T01:59:57Z",
+      "summary": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the largest barrier reef system in the Western Hemisphere and a crucial ecosystem for marine life and local…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "23491860f689b515f7b6",
+      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclp2cVd1ZVNPV3Y5eGxDcG5RZ0FNVFpzWTZoSWYtS0cyLWMzeHJEVEtrVXQzcnVYZEVlaHBZTXd3TXJTRFRXb3BabWFCaFlFNThiNlhzUTI3VEwzUDRvSkZHTzV0SzE3Njh0RHNOejV3eHNkUTUwNDJ4QnNoaW9QSUd0RlRQc1VIa2UwVmlWbGNteVFSR2JtR2N3?oc=5",
+      "date": "2026-12-18T01:07:33Z",
+      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "7d75329e948afd0b5792",
       "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
@@ -26,15 +44,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
       "date": "2026-12-17T21:02:24Z",
       "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "1680abf265246e7a207c",
-      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
-      "date": "2026-12-17T20:47:36Z",
-      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -172,6 +181,21 @@
       "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate…",
       "source": "The Guardian – Environment",
       "kind": "media"
+    },
+    {
+      "id": "9dbd09f189611a29660b",
+      "title": "Erysipelothrix tonsillarum isolated in a killer whale Orcinus orca with presumptive fatal septicemia and concurrent Yarrowia lipolytica pulmonary lesions.",
+      "date": "2026-12-17T00:00:00Z",
+      "url": "https://doi.org/10.3354/dao03949",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Erysipelothrix is a well-known pathogen in cetaceans. This study presents the first report of a confirmed identification of Erysipelothrix tonsillarum-associated peracute death in a cetacean, with systemic detection and concurrent Yarrowia lipolytica pulmonary lesions. A necropsy performed on a managed killer whale Orcinus orca, found dead unexpectedly, revealed multifocal small nodules in the right lung but no gross lesions explaining death. Histopathology was limited by advanced autolysis and postmortem proliferation of mixed digestive bacteria, but pyogranulomatous foci corresponding to the pulmonary nodules were descri",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Erysipelothrix is a well-known pathogen in cetaceans. This study presents the first report of a confirmed identification of Erysipelothrix tonsillarum -associated peracute death in a cetacean, with systemic detection and concurrent Yarrowia lipolytica pulmonary lesions. A necropsy performed on a managed killer whale Orcinus orca found dead unexpectedly, revealed multifocal small nodules in the right lung, but no gross lesions explaining death. Histopathology was limited by advanced autolysis and postmortem proliferation of mixed digestive bacteria, but pyogranulomatous foci corresponding to the pulmonary nodules were described, containing intralesional filamentous fungus. Yarrowia lipolytica was identified from these lesions but was considered as an incidental finding without clinical relevance. Pooled tissue culture in Erysipelothrix -selective broth recovered an isolate, initially misidentified as Erysipelothrix rhusiopathiae by MALDI-TOF, but confirmed as Erysipelothrix tonsillarum via whole-genome sequencing. Immunohistochemistry detected Erysipelothrix antigen in the heart and mesenteric lymph nodes, supporting systemic infection. These findings suggest that Erysipelothrix tonsillarum can act as a systemic pathogen in cetaceans, with septicemia as the likely cause of death of the killer whale, and provide valuable insight into an understudied bacterial species with pathogenic potential in marine mammals. This study also highlights the limitations of routine bacteriologic diagnostics and emphasizes the importance of using advanced genetic analysis for accurate pathogen identification, particularly when isolating Erysipelothrix spp. from marine mammals. As the surface protective antigen (Spa) proteins differ between Erysipelothrix rhusiopathiae and Erysipelothrix tonsillarum , the erysipelas vaccines are unlikely to confer protection against Erysipelothrix tonsillarum , which has important implications for cetacean health under managed care.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "e73835db9de32cfa8297",
@@ -561,6 +585,21 @@
       "abstract_excerpt": "Wildlife health has traditionally been approached through a reactive focus on disease detection, outbreak response, and crisis management; however, wildlife health is also shaped by ecologic and social conditions that influence the ability of individuals and populations to thrive. This commentary explores the application of a continuum of care framework to wildlife health management. The framework situates wildlife populations along a dynamic spectrum from thriving to failing and aligns interventions with population needs, integrating proactive health promotion, vulnerability reduction, harm mitigation, response, and recov",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Wildlife health has traditionally been approached through a reactive focus on disease detection, outbreak response, and crisis management; however, wildlife health is also shaped by ecologic and social conditions that influence the ability of individuals and populations to thrive. This commentary explores the application of a continuum of care framework to wildlife health management. The framework situates wildlife populations along a dynamic spectrum from thriving to failing and aligns interventions with population needs, integrating proactive health promotion, vulnerability reduction, harm mitigation, response, and recovery. Central to this approach is the interaction between determinants of wildlife health and drivers of harm, which together shape population health outcomes and inform context-specific management actions. Using resolutions adopted at the Fourteenth Meeting of the Conference of the Parties to the Convention on the Conservation of Migratory Species of Wild Animals as a case study, we illustrate how existing international conservation policies address multiple determinants of health, drivers of harm, and objectives across the continuum of care. The analysis highlights strengths in health promotion and response activities while identifying opportunities to strengthen vulnerability management. By providing a systems-oriented and multisolving framework, the continuum of care can help align conservation and wildlife health objectives; support health intelligence; and guide more adaptive, anticipatory, and sustainable wildlife health interventions.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "231addc86fb31f829c63",
+      "title": "Early-Warning Monitoring Reveals Associations Between Asian Elephant Social Type, Group Size, Landscape Features and Season in Human-Dominated Landscapes.",
+      "date": "2026-12-15T00:00:00Z",
+      "url": "https://doi.org/10.1002/ece3.74896",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Group composition and size, key components of social organization in group-living animals, are shaped by life-history strategies, ecological constraints, and social dynamics. Asian elephants ( Elephas maximus ) are a highly social, fission-fusion species whose increasing use of human-dominated landscapes often leads to conflicts with people. Understanding how landscape features and seasonality relate to the distribution of compositionally distinct elephant social types and group size across potential human-elephant conflict risk areas is therefore critical from both ecological and conservation perspectives. We analyzed 488",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Group composition and size, key components of social organization in group‐living animals, are shaped by life‐history strategies, ecological constraints, and social dynamics. Asian elephants (Elephas maximus) are a highly social, fission‐fusion species whose increasing use of human‐dominated landscapes often leads to conflicts with people. Understanding how landscape features and seasonality relate to the distribution of compositionally distinct elephant social types and group size across potential human‐elephant conflict risk areas is therefore critical from both ecological and conservation perspectives. We analyzed 488 time‐stamped group records from 1261 early‐warning reports, collected across 12 rounds in Xishuangbanna and Pu'er, Yunnan, China, between June 2023 and March 2024. Locations were georeferenced and linked to spatial datasets to assess how landscape and temporal variables predict reported elephant social type and group size. We found that distance to forest cover and built‐up areas were significantly associated with the detection distribution of social type, with clear compositional differences: female‐led groups were more likely to occur near forests while males showed the opposite pattern and tended to occur near built‐up areas—a pattern driven largely by solitary males. Additionally, the size of female‐led groups was seasonally mediated by distance to cropland and built‐up areas, reflecting responses to temporal resource variations, whereby larger groups occurred near cropland in the rainy season and near built‐up areas in the dry season, possibly to access alternative food resources (n = 240). This study provides the first such systematic assessment for the Chinese Asian elephant population using early‐warning monitoring data. Despite data limitations, our results show that landscape and landscape‐season interactions respectively predict variation in the detection distribution of reported elephant social type and group size, providing useful insights for conservation planning and conflict mitigation in the region and beyond.",
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
@@ -4268,15 +4307,6 @@
       "kind": "media"
     },
     {
-      "id": "6066ec1564ced2163bdc",
-      "title": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins - Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWgxcVlVaWp3MDBGT191QzE0LXdXNEZnR3JYS1Y1YWhHcnZFZ1IxSVAza0MyTFAwVk1FQlNXMU42cnVCcl9YbWMyNVBzcEdHQXd5TFZyZ012RjZ5eGtQaXZkdU5HMGlsQUNlc0o3QzNrNXdMYS1vQUtubzJBZFVzM1JIWmMwdF9rQmNYLXJ5Sm5JeGxlTWt0d0xkME5INkZCdGc3eUo4LUNOaGVHLVZoaXBkLTBQSlBOdjljbWdFU0h3TmM?oc=5",
-      "date": "2026-11-25T15:46:56Z",
-      "summary": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins Nature World News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "d0e396c218095aa86fb7",
       "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
       "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
@@ -4319,6 +4349,15 @@
       "date": "2026-11-25T09:03:10Z",
       "summary": "Smooth-coated otters are increasingly being spotted along Kuala Lumpur’s Klang River, raising hopes that years of clean-up efforts are improving water quality and restoring urban wildlife habitats. However, their growing presence is not without…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6066ec1564ced2163bdc",
+      "title": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins - Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWgxcVlVaWp3MDBGT191QzE0LXdXNEZnR3JYS1Y1YWhHcnZFZ1IxSVAza0MyTFAwVk1FQlNXMU42cnVCcl9YbWMyNVBzcEdHQXd5TFZyZ012RjZ5eGtQaXZkdU5HMGlsQUNlc0o3QzNrNXdMYS1vQUtubzJBZFVzM1JIWmMwdF9rQmNYLXJ5Sm5JeGxlTWt0d0xkME5INkZCdGc3eUo4LUNOaGVHLVZoaXBkLTBQSlBOdjljbWdFU0h3TmM?oc=5",
+      "date": "2026-11-25T08:00:00Z",
+      "summary": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins Nature World News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6161,6 +6200,15 @@
       "kind": "media"
     },
     {
+      "id": "43fdce7236b0f24c3b83",
+      "title": "quer mit Christoph Süß - Artenschutz: Wichtig, aber interessiert keinen - hier anschauen - ARD Mediathek",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUmpUUGV2M3U5ZWU0UmFpWGtZM2lOb3NiNDk1b2hMdVBpSVFFTDg4QzN5T0licF9IN0JIVmdCbjVqMDE5ekM3Nkt5VjZKU3BnVVJsd2RIV0ltQU1OZkQzcDFFTWtHMUItblF2cFJBbGV0dGxQNXZLcnlwazJPUXpjWVlKc3BuVzdWRWJHZDFmaF9OQzZNU29jaGdvb3ZIMWVvSzVSQ09VQXFjVjZBWkdiRnlyTFN5bG9jMklfWHlCZVJmWnVRbHZ1SFVEQlBybzFUTnZCVlZaSlAwcTh3dUc2b3VmYUpvRm9pUk5MMHBLcnc3dnZoWlVobVBFb2NGN3Z4azUzdk5BVV9oTHlvMmJsNGxNNHZDWmhNeXByTnltR0I2VTVkbkFnQzVBZEFDS21kb1p0aVlDMWE2ZjlpMnE4?oc=5",
+      "date": "2026-11-05T08:00:00Z",
+      "summary": "quer mit Christoph Süß - Artenschutz: Wichtig, aber interessiert keinen - hier anschauen ARD Mediathek",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "bfe0edf9be984e53f9ea",
       "title": "Nested paradoxes around how biodiversity constrains business: Why biodiversity conservation requires paradox thinking.",
       "date": "2026-11-05T00:00:00Z",
@@ -6329,63 +6377,6 @@
       "summary": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet LatinAmerican Post",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "71d71c9cf060a71fbc58",
-      "title": "Aktionsplan soll Artenschutz beschleunigen: Biodiversitätskonferenz endet mit Teilerfolgen - Tagesspiegel",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXViYjEwRXVEcmJITmF5eElOa3NRUkxZZXlzSW5vWFBtY3lNTjdhWnJSaENiQml1RzFuVktNLTlaZC1aTnQyZmxyTjluVG80YjNSeWlQNWhKTFVneXFQaDFtQUx3SldlZE1DS1k2V2puX1RjNTVwV2prNHhjYkJ4cFBaX1VZd0tsME05R2V3VExtOWxaVm1RcHkya1BfYVJ5eGhaVFFIbUJPQ0swaXRJMV9JcTFmS1BFTEE?oc=5",
-      "date": "2026-11-01T07:00:00Z",
-      "summary": "Aktionsplan soll Artenschutz beschleunigen: Biodiversitätskonferenz endet mit Teilerfolgen Tagesspiegel",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2226a492ce53cbdd28d4",
-      "title": "Primer on human-wildlife conflict misses the full picture.",
-      "date": "2026-11-01T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.cub.2026.08.025",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The Current Biology primer on Human-wildlife conflict by Kaitlyn Gaynor and Jennifer Green 1 has many strengths. We agree with much of the content but highlight omissions of some important alternative hypotheses and worldviews. We call attention to a worldview that individual non-humans deserve consideration neglected in the primer. Also, we call attention to omissions of alternative hypotheses and fore-grounding a non-leading hypothesis about tolerance for wildlife. The improvements to the primer we suggest would enhance the inclusivity of work on human-wildlife conflicts and also recognize the plurality of the scientific",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The Current Biology primer on Human-wildlife conflict by Kaitlyn Gaynor and Jennifer Green 1 has many strengths. We agree with much of the content but highlight omissions of some important alternative hypotheses and worldviews. We call attention to a worldview that individual non-humans deserve consideration neglected in the primer. Also, we call attention to omissions of alternative hypotheses and fore-grounding a non-leading hypothesis about tolerance for wildlife. The improvements to the primer we suggest would enhance the inclusivity of work on human-wildlife conflicts and also recognize the plurality of the scientific",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "3bc0759c528697540625",
-      "title": "Using Artificial Intelligence to Optimize Ecological Restoration for Climate and Biodiversity.",
-      "date": "2026-11-01T00:00:00Z",
-      "url": "https://doi.org/10.1111/gcb.71165",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The restoration of degraded ecosystems is critical for mitigating climate change and reversing biodiversity loss. Depending on the primary objective-such as maximizing carbon sequestration or protecting threatened species-and within the boundaries of budget limitations, different spatial priorities have been identified at global and regional scales. Funding mechanisms to support such work comprise public sources, philanthropy, and the private sector, including the sale of carbon and biodiversity credits. However, effectively exploring trade-offs among restoration objectives and estimating the price of biodiversity and carb",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The restoration of degraded ecosystems is critical for mitigating climate change and reversing biodiversity loss. Depending on the primary objective-such as maximizing carbon sequestration or protecting threatened species-and within the boundaries of budget limitations, different spatial priorities have been identified at global and regional scales. Funding mechanisms to support such work comprise public sources, philanthropy, and the private sector, including the sale of carbon and biodiversity credits. However, effectively exploring trade-offs among restoration objectives and estimating the price of biodiversity and carbon credits to design financially viable projects remains scientifically challenging. Here we harness the power of artificial intelligence implemented in the software CAPTAIN to identify spatial priorities for ecological restoration that maximize multiple objectives at once and to allow a robust evaluation of biodiversity and climate outcomes. We find through a series of simulations that even low-to-moderate consideration of biodiversity in the design of restoration projects leads to the selection of restored areas that disproportionately improve the conservation of threatened species, while the carbon captured is only slightly reduced. We propose the bundling of biodiversity and carbon credits to support restoration efforts even in areas previously excluded for economic reasons. Applying our methodology to plant diversity in the Atlantic Forest of eastern South America, one of the most biodiverse and threatened ecosystems globally, we demonstrate its potential to guide restoration and to quantify trade-offs between multiple optimization scenarios. Our study provides a robust, scalable method to maximize the joint benefits of ecological restoration for climate and nature.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "23ec1f9ef732107e9abf",
-      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
-      "date": "2026-10-29T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70388",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
-        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
-        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
-      ],
-      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6422,7 +6413,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -6434,25 +6425,25 @@
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 1,
+      "count": 2,
       "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 35,
+      "count": 36,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 48,
+      "count": 50,
       "ok": true
     },
     {
@@ -6498,7 +6489,12 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

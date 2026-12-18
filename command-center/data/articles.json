@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T02:10:50.836781Z",
+  "generated_at": "2026-12-18T08:12:50.899362Z",
   "articles": [
+    {
+      "id": "3dcb7a60cd506f6e7c39",
+      "title": "Heath's restoration to 'cut fire and flood risk'",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T06:15:31Z",
+      "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "c2749072c6b4e7dec2bf",
+      "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+      "date": "2026-12-18T06:00:03Z",
+      "summary": "Donation from financier Alex Gerko will enable Scottish Wildlife Trust to restore woodland, peatland and salmon rivers across four estates A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a4872de8a8dfb6a35e3f",
+      "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+      "date": "2026-12-18T05:48:48Z",
+      "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email, free app or daily news podcast…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "336e1c59d8e63645ff81",
+      "title": "Why are tropical insects being ignored by science?",
+      "url": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
+      "date": "2026-12-18T04:07:17Z",
+      "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "9c9fee375d8dfb0b254a",
+      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "date": "2026-12-18T04:03:28Z",
+      "summary": "JAKARTA — Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands in their South Sumatra concessions — a landmark ruling that holds them strictly liable for environmental damage caused by fires and recognizes…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "812c2ffd119803dabf50",
       "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
@@ -6319,15 +6364,6 @@
       "kind": "media"
     },
     {
-      "id": "3b25c8b06216a2ce8475",
-      "title": "Mehlschwalbe profitiert vom Artenschutz in Bielefeld - Radio Bielefeld",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWU01RnB0UkxWaFp2UEJfSlhSOFlDV0tSVGIwX04tY2dzeklnaFd5eG56VDJvYmNCUm5oVHFZSDh3c1dlZjlnRWpiV3pnQnkyc0E4b1JMTjBSelVibjZEMXVrWG4zaENpVkxhc0FvbmlLQWEtNUNuWEdOMWp1NVdsYk5YeGV2NDNmcExKcnVnZEt4WmtMS29kSkVfcFk4NVhNcXZleDUwTHlmRFIxWWk3a0pqaGQyNmQ5?oc=5",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "Mehlschwalbe profitiert vom Artenschutz in Bielefeld Radio Bielefeld",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "4da1a2cfb25f9ee7b625",
       "title": "Microplastic exposure in whale shark feeding habitats of Djibouti.",
       "date": "2026-11-03T00:00:00Z",
@@ -6341,42 +6377,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m-3, while concentrations expressed on a biomass basis ranged from 0.07 to 1.42 MP mg-1. Fibers accounted for 64.4% of all particles. Most fragments were <100 μm (90%), whereas fibers were mainly within the 100 - 500 μm range (59%). No significant spatial differences in microplastic concentrations were detected among sampling sites, indicating widespread distribution across the Gulf of Tadjoura. Microplastic abundance was strongly correlated with sample biomass (Spearman r = 0.756, p < 0.0001), indicating a close association between particle availability and biomass within the feeding habitat. Exploratory analyses revealed lower zooplankton biomass and whale shark abundance in more recent sampling years, suggesting that ecosystem productivity may influence both particle availability and the intensity of whale shark aggregations. By integrating microplastic concentrations with bulk plankton-net sample biomass and species-specific filtration rates, whale shark exposure was estimated at approximately 5900 MP h-1 (∼4 × 104 MPs day-1). These values fall within the range reported for large planktivorous vertebrates and suggest that seawater-based assessments could underestimate microplastic exposure in filter-feeding species by overlooking biologically mediated pathways.",
       "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "498f1dc6971c0ba4395a",
-      "title": "Hidden in plain sight: the role of women in the illegal wildlife trade - United Nations Office on Drugs and Crime",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUJQWjduWXVyUS1KcEowTjVCRXNxbXZWQXhuRmV6SFpuejE3SlRZNFRMc1dwNDgyNXlENlpYdjJwZGsxbzFPbjltRFdWSU9MRHAzOG9xeDU5eHVSLU5uQkc3Qzg0cTAyYkpEcG44Y0VIQ3FBNmtVMU5fa0RsQ0otRU1lbkVpeFhGY3dYYTZzcGpNSmNEUGdOUzdfYnVZbS14OFpsS3R2LUltRThYemdOMXFGRm9kYWJLV1B2MnZCeVdWOGc?oc=5",
-      "date": "2026-11-02T18:42:25Z",
-      "summary": "Hidden in plain sight: the role of women in the illegal wildlife trade United Nations Office on Drugs and Crime",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "999d48a3bcd1a8a92195",
-      "title": "Das hat die COP17-Konferenz für den Artenschutz gebracht - SWR",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS08tYUVCaDBfalZxSllfR0V1YjJCZUJldzk3TGRSZFg5R2JyQ0xmOGJfUnB4XzVzaHp2Z1p4Q2VDRXd1cEdKMVQ3T0kxV1hUcEloSmRPdkRfUVduamR1T3pOckZ1NE1CTmctdkRhM1BrdWlLOTF3Q0FuNTgyUFdHVjBJMEdsUUVDR2JpQ0h5dk01Qk9tLTJmemE3cGFVWUlwZDNteQ?oc=5",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "Das hat die COP17-Konferenz für den Artenschutz gebracht SWR",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ece7c82d2ccbfab5759a",
-      "title": "Fortschritte beim Artenschutz, Nachfrage nach E-Autos - Good News Magazin",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WUEFvSUszaWZSRnZpcExQb0lnV2tjamVRWmRFMzQyWlVFdkUwLWVwbXhGMkxtUmZnOWYtMnI3dW5tUVlKb0hkQWRoTnFpZDlTZnhjek9INHNZVHE0dktldG9LZGpCcFlSZ3c?oc=5",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "Fortschritte beim Artenschutz, Nachfrage nach E-Autos Good News Magazin",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "47940d2ec7b92375ea9f",
-      "title": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet - LatinAmerican Post",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmlfLXM0dV9GajdHVW50blc4ejVDM3N6RXR6S01JbVlmbS1yb3QxZUd4ZDVwVjNyY1NhXzBNV1AwTmZPM1UtYVJEYnVQTTRvcmdkd1gxWm5jVENNeURHMlZneG5TSDVaVXNKVU14YnNycHl6SHlSQUw3eGJMS1k4X3JSRHhPdGlYNzZKYXppVDFYZ3Jad0s4ZzRwMkRJakp3MlI3MVY2WTMzN1hNb0F5a09aSEpsSnc?oc=5",
-      "date": "2026-11-01T07:00:00Z",
-      "summary": "Brazil Wildlife Trafficking Exposes the Ugly Price of the Perfect Exotic Pet LatinAmerican Post",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
     }
   ],
   "sources": [
@@ -6407,7 +6407,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
@@ -6419,14 +6419,14 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 15,
+      "count": 14,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
@@ -6437,14 +6437,14 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 36,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 50,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6491,8 +6491,20 @@
   ],
   "failures": [
     {
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "events": [],

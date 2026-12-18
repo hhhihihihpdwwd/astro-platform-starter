@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T15:17:46.876210Z",
+  "generated_at": "2026-12-18T23:37:13.294082Z",
   "articles": [
+    {
+      "id": "dfbcd9e5292523007c13",
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "date": "2026-12-18T22:38:28Z",
+      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "034e218f0c51f5ceb5d5",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "date": "2026-12-18T19:23:13Z",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "e225c3180927e73a2d9c",
+      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+      "date": "2026-12-18T19:00:15Z",
+      "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging”…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "2e1e11ac47aca25628a9",
+      "title": "Wildlife trafficking won’t stop until its networks are broken in Nepal - Nepalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYVNURUZrR1hmUl85THpsaXNLOXc2a2FsWVdvX0VNMU9LTmd3cWRPelNQT2pzdUIwdEs0SDdIb0R4VTBLMUFFdHBsNy03TUt3Z0RHeFZSamtOODhUSWVSRWFLRzh2bkFDQkhaUEg0aG52a0NDMFVrRXhZblN2OTBKQkJVVWJhNkRaUy1uNVdmekZjWmo1cWZZbnBnS3ZHSWhPZzF6d1lJUlI4cGlRX1Zz?oc=5",
+      "date": "2026-12-18T17:22:17Z",
+      "summary": "Wildlife trafficking won’t stop until its networks are broken in Nepal Nepalnews.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "031b14ca42347be29412",
+      "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+      "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+      "date": "2026-12-18T16:41:21Z",
+      "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "87cf30af5a254498fa44",
       "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
@@ -556,6 +601,15 @@
       "date": "2026-12-15T15:02:57Z",
       "summary": "A new bat species in South America is a member of a genus colorfully known as the dog-faced bats, for their dog-shaped heads and snouts. Dubbed the southern rufous dog-faced bat or Molossops olrogi, the new species is found primarily in the Atlantic…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "9c10f03baba1477c234d",
+      "title": "„Kein Tier darf für den Artenschutz leiden“ • campus.leben - Freie Universität Berlin",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOanZTUDQwUUxLNjg2Q3d3NlM3U2tFckdGSHJCZkdRU25JbjByOUdBeVRIWFYxTV94QjVodTFUTDgxQlJHLTRVNWRSZklPY2dQaVpid2hZY3Jkak1rMklPd292YzEzMTBVVEx5VGZoaXZCWFZ3YUxnTFFwelB6bWN0dURNUjIteHVfV0RDeg?oc=5",
+      "date": "2026-12-15T14:20:29Z",
+      "summary": "„Kein Tier darf für den Artenschutz leiden“ • campus.leben Freie Universität Berlin",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -4824,6 +4878,15 @@
       "kind": "media"
     },
     {
+      "id": "df6c469bee955a3c3f21",
+      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - Tallahassee Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHU4X1lyU0FQRDBheXh1aU1aY0c5UXVEMWpSOFB4NU9aWVkzZ1NULTkzZWY4Y0g0NWI1Uk1zQkdBYVJ1aHI3VkhYbEtrOFg5dE9oN1RpcHJZeWh2Yl9ZbDNJX002OExBVUlJQmZQWlBDbkhMY1gwSmJpRHBNaUs1NzN2SXBsWGJsbTg5MzhqN2VmOGl6NkRZUDV5emw2VUV2OTBfYlpERXFmUWN5U2RDSVFxSEJyU2hCcmhVU0ZaWk5KUGhCeGU4LU1acl9hT2pPb3BpNmxaUERYdHA2SUkxZg?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Tallahassee Democrat",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "ab1d91c9b09c63755c7d",
       "title": "Campaigners urge Albanese government to reject ‘climate bomb’ coalmine expansion after Cop31",
       "url": "https://www.theguardian.com/australia-news/2026/nov/24/campaigners-urge-albanese-government-to-reject-climate-bomb-coalmine-expansion-after-cop31",
@@ -5812,10 +5875,10 @@
     },
     {
       "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - Geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! Geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6267,66 +6330,6 @@
       "kind": "media"
     },
     {
-      "id": "5dbe647a3984712261de",
-      "title": "Montana bighorn sheep case shows why wildlife trafficking laws matter - KTBS 3",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT2ZCQ1ZqSVlBc0tOVVY2Qkc5T2ZpMFN6N3RwbC04NGJVQk1SaFVkVmxVbnFzNWtHNTN4Zm53N2lNYmhSV2JXR2NNaExCcFFyNWhhVjZtUjczVmY1dmtqSkpkdXBCekZGSjBVa2ZrR0h2di1BSXdLWmRhMFFxdG1qYV94UUQxOEQta09rVDg3N2s2WndWSUpuSTdzcFVTcWtjbl9xc0ZhMXZITkFsYWhiYUxOZkNwbTJwbUNWYTJTU245MUJVOEtEcHVWTTlrVF9xbTRQSk9hN3pxN2JUbWdQald5SzQ5bjRHSUE?oc=5",
-      "date": "2026-11-05T23:21:00Z",
-      "summary": "Montana bighorn sheep case shows why wildlife trafficking laws matter KTBS 3",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "053a4f093306ece67688",
-      "title": "Montana bighorn sheep case shows why wildlife trafficking laws matter - The Mountaineer",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT1ZaOExYWlhvWVlEQUVfTmYzbXBHSXFWbHNGLXY1OUZEYXNKX0hhcG50aHVJM01iYm0wSkFwRFRyTkd4RmhRYjl3UVFNdzk0OVBKUTh2X19MYzV0NElDdFdlQ0hIWWhWS1NZU3VZQUVJMGUxY3QzM1BaOU1MOF9SZTFOVmdlZEFBOHhrYWxEY0lWMWFEeUVQV1Nhc1QtYk81RW9JYmNvQ00yUUZQclE0N0RwY1VLMGdyWnRFYi02c2NpMFAzQ2dSTGJPQTBoSjB6cmdrVmRwUGF6U3d0Tmt6bTlnV2F5OHdtQV9GbGRtOUx3Ri0wUEgw?oc=5",
-      "date": "2026-11-05T23:21:00Z",
-      "summary": "Montana bighorn sheep case shows why wildlife trafficking laws matter The Mountaineer",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ec40ff053570db375a96",
-      "title": "Artenschutz an Gebäuden - NABU Baden-Württemberg",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2REVGlSbVRRRHNvVWJyS3NsTFcwQzgwbVVlVjBCUHRWOThEMGNBUFh4RWRzdEIwNTM3SGhZR3c4aXFtbVNwSzJUaExSalRXN2lJWUVuRHdpdmlaVk11Z2NZaDQ0Zm9yLW9lRmktVE1uMVh1T05sTTFEbXRKT1Y2alIxbWxVMnZCVi1zSGZ6RzdSLS1pcU5VNVE0WFJzWHVoNEhnajJXMFpiS3VYbkdueTRDYmE0S3hJVWlzNk10bzlZMTNLa2pKQkRBb04?oc=5",
-      "date": "2026-11-05T09:34:28Z",
-      "summary": "Artenschutz an Gebäuden NABU Baden-Württemberg",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "8c8b795bdb2d0d117a84",
-      "title": "Montana bighorn sheep case shows why wildlife trafficking laws matter - Nonstop Local News Montana",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbFl5QjcxYlBPcUFRQ3pBLWRUS214VDloa0NENVlQLVRxbVRkMWpkRXJ3dDFIZ2pENWJRVV9FdU9QTmdodzNWUkxpcUZnOGM5a1liZkN0NU5BNDJWdHAxc0hJNHZLbVJnU25fZXN5XzB6c1A4NE1MUW8xVEJ6ZnBaTm1jWmMwOTFYblhUbGRYMjJ0WUxwQ3pRdm5LNVROcnpnYWcya0ZHek5tS0NRQ25zN2tYTDZES1A2d3I5NC1wRU9pLS1qOEV6RHF5TmI5aFRLT3lCNlhkWGhNVUdxNlo3d2NLQW5RampKZGtZc0tLcw?oc=5",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "Montana bighorn sheep case shows why wildlife trafficking laws matter Nonstop Local News Montana",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "43fdce7236b0f24c3b83",
-      "title": "quer mit Christoph Süß - Artenschutz: Wichtig, aber interessiert keinen - hier anschauen - ARD Mediathek",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUmpUUGV2M3U5ZWU0UmFpWGtZM2lOb3NiNDk1b2hMdVBpSVFFTDg4QzN5T0licF9IN0JIVmdCbjVqMDE5ekM3Nkt5VjZKU3BnVVJsd2RIV0ltQU1OZkQzcDFFTWtHMUItblF2cFJBbGV0dGxQNXZLcnlwazJPUXpjWVlKc3BuVzdWRWJHZDFmaF9OQzZNU29jaGdvb3ZIMWVvSzVSQ09VQXFjVjZBWkdiRnlyTFN5bG9jMklfWHlCZVJmWnVRbHZ1SFVEQlBybzFUTnZCVlZaSlAwcTh3dUc2b3VmYUpvRm9pUk5MMHBLcnc3dnZoWlVobVBFb2NGN3Z4azUzdk5BVV9oTHlvMmJsNGxNNHZDWmhNeXByTnltR0I2VTVkbkFnQzVBZEFDS21kb1p0aVlDMWE2ZjlpMnE4?oc=5",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "quer mit Christoph Süß - Artenschutz: Wichtig, aber interessiert keinen - hier anschauen ARD Mediathek",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "bfe0edf9be984e53f9ea",
-      "title": "Nested paradoxes around how biodiversity constrains business: Why biodiversity conservation requires paradox thinking.",
-      "date": "2026-11-05T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.isci.2026.118128",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Mounting evidence of nature degradation has led governmental and non-governmental actors to put pressure on companies to address their impact on biodiversity, as their economic value creation contributes directly or indirectly to biodiversity loss. However, designing effective mitigation measures requires acknowledging the complex interplay of political, social, and economic constraints that shape corporate decision-making. We elucidate how a paradox perspective provides a productive way of understanding corporate biodiversity engagement, or the absence thereof. Specifically, we illuminate how corporate biodiversity engage",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Mounting evidence of nature degradation has led governmental and non-governmental actors to put pressure on companies to address their impact on biodiversity, as their economic value creation contributes directly or indirectly to biodiversity loss. However, designing effective mitigation measures requires acknowledging the complex interplay of political, social, and economic constraints that shape corporate decision-making. We elucidate how a paradox perspective provides a productive way of understanding corporate biodiversity engagement, or the absence thereof. Specifically, we illuminate how corporate biodiversity engagement is shaped by nested paradoxes operating at all levels of the economic system, wherein responses to higher-level paradoxes structurally constrain possible responses to lower-level paradoxes. We argue that meaningful corporate biodiversity engagement necessitates concerted actions across all levels, thereby empowering companies to engage with biodiversity in a proactive and consequential manner.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6354,24 +6357,6 @@
       "abstract_excerpt": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m -3 , while concentrations e",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m-3, while concentrations expressed on a biomass basis ranged from 0.07 to 1.42 MP mg-1. Fibers accounted for 64.4% of all particles. Most fragments were <100 μm (90%), whereas fibers were mainly within the 100 - 500 μm range (59%). No significant spatial differences in microplastic concentrations were detected among sampling sites, indicating widespread distribution across the Gulf of Tadjoura. Microplastic abundance was strongly correlated with sample biomass (Spearman r = 0.756, p < 0.0001), indicating a close association between particle availability and biomass within the feeding habitat. Exploratory analyses revealed lower zooplankton biomass and whale shark abundance in more recent sampling years, suggesting that ecosystem productivity may influence both particle availability and the intensity of whale shark aggregations. By integrating microplastic concentrations with bulk plankton-net sample biomass and species-specific filtration rates, whale shark exposure was estimated at approximately 5900 MP h-1 (∼4 × 104 MPs day-1). These values fall within the range reported for large planktivorous vertebrates and suggest that seawater-based assessments could underestimate microplastic exposure in filter-feeding species by overlooking biologically mediated pathways.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "23ec1f9ef732107e9abf",
-      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
-      "date": "2026-10-29T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70388",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
-        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
-        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
-      ],
-      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6409,13 +6394,13 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 14,
+      "count": 16,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 15,
+      "count": 14,
       "ok": true
     },
     {
@@ -6439,26 +6424,26 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 42,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 8,
+      "count": 7,
       "ok": true
     },
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6469,14 +6454,14 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6485,11 +6470,28 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: marine mammal conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: illegal wildlife trade",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-18",
-    "id": "13d89b552354f7d73d42"
+    "date": "2026-12-19",
+    "id": "4988d344ac3055337dba"
   }
 }

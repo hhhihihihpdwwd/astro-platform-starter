@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T08:12:50.899362Z",
+  "generated_at": "2026-12-18T15:17:46.876210Z",
   "articles": [
+    {
+      "id": "87cf30af5a254498fa44",
+      "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+      "date": "2026-12-18T14:21:35Z",
+      "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC),…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "a9e9119fa9c35b71e0de",
+      "title": "More than 60,000 wildlife specimens seized in annual global operation involving 139 countries",
+      "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
+      "date": "2026-12-18T13:17:07Z",
+      "summary": "Authorities across 139 countries seized more than 60,000 wildlife specimens — including live animals and birds, as well as rhino horns, pangolin scales and illegally harvested timber — in a single month as part of a coordinated international…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "2cba6861c0c2e2f00cdb",
+      "title": "Can lab-grown coral save threatened reefs?",
+      "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
+      "date": "2026-12-18T08:41:03Z",
+      "summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "0b2eb715719dffaa88b6",
+      "title": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
+      "date": "2026-12-18T08:00:03Z",
+      "summary": "This week’s best wildlife photographs from around the world Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "3dcb7a60cd506f6e7c39",
       "title": "Heath's restoration to 'cut fire and flood risk'",
@@ -36,6 +72,15 @@
       "date": "2026-12-18T04:07:17Z",
       "summary": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "10bc0488fdafe79c341c",
+      "title": "Bogotá's El Dorado Becomes Colombia's First Airport With an Anti-Wildlife-Trafficking Protocol - Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXFJMnVINlBXZnFQV2dYMFNtWG5MLU00NXMwSDVjblNWYUdUeUhOQkQ2V0loTXBoSmJIX2lPRl91eklYNHlzd1czcEpMR0lDRDVzMkhsSjkzTjliTnV0cXowTzR1SDU5Z01vVzhNS3Qxb1h1UERYWlUxRHF6d2kxdm9aV3RHcy1HbVhERWhrUjgzVHJFS0R0bnBDTDc0eDgtTEUzeW1mOV9IeEZwMnpxY1I0aUNjNFNUMjZMV2FFYUQ2UWVkbWswaFV1M0NZVGd1UkpDLW5sRmZ2UlhD?oc=5",
+      "date": "2026-12-18T04:05:43Z",
+      "summary": "Bogotá's El Dorado Becomes Colombia's First Airport With an Anti-Wildlife-Trafficking Protocol Nature World News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -210,11 +255,11 @@
       "kind": "media"
     },
     {
-      "id": "10152e4d1afb61abda9d",
-      "title": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
+      "id": "b5274517b2af8720336e",
+      "title": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNTR6RjlMUnR4NjFaaDJrbmFxdHNSQ1VSQVVzZFRiWGtZUHVFR1hWY0t0R0F4eWFBWDVxWTc5M2hfSU9GTWQ3bGpCZ05LN3llSEJJNTVleFpLcG03UzlpNm90Y3RJRC1zNmlHQlNNckRNZ3RBZktYYUNzS19rNTliT1d5XzJqZU5WWlZBOUtLUnBOMFo5TTRJSGRjQUd0NXNSQXBkWTM4VUNRUmZhNG1jemZETnVJRHczRE84REVobHJZaG5KS1dIejliVVltc3lqUm5EeV9TUnRYTDNITzJtX1ViWndwQQ?oc=5",
       "date": "2026-12-17T03:53:00Z",
-      "summary": "Over 100 live animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
+      "summary": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -241,6 +286,19 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Erysipelothrix is a well-known pathogen in cetaceans. This study presents the first report of a confirmed identification of Erysipelothrix tonsillarum -associated peracute death in a cetacean, with systemic detection and concurrent Yarrowia lipolytica pulmonary lesions. A necropsy performed on a managed killer whale Orcinus orca found dead unexpectedly, revealed multifocal small nodules in the right lung, but no gross lesions explaining death. Histopathology was limited by advanced autolysis and postmortem proliferation of mixed digestive bacteria, but pyogranulomatous foci corresponding to the pulmonary nodules were described, containing intralesional filamentous fungus. Yarrowia lipolytica was identified from these lesions but was considered as an incidental finding without clinical relevance. Pooled tissue culture in Erysipelothrix -selective broth recovered an isolate, initially misidentified as Erysipelothrix rhusiopathiae by MALDI-TOF, but confirmed as Erysipelothrix tonsillarum via whole-genome sequencing. Immunohistochemistry detected Erysipelothrix antigen in the heart and mesenteric lymph nodes, supporting systemic infection. These findings suggest that Erysipelothrix tonsillarum can act as a systemic pathogen in cetaceans, with septicemia as the likely cause of death of the killer whale, and provide valuable insight into an understudied bacterial species with pathogenic potential in marine mammals. This study also highlights the limitations of routine bacteriologic diagnostics and emphasizes the importance of using advanced genetic analysis for accurate pathogen identification, particularly when isolating Erysipelothrix spp. from marine mammals. As the surface protective antigen (Spa) proteins differ between Erysipelothrix rhusiopathiae and Erysipelothrix tonsillarum , the erysipelas vaccines are unlikely to confer protection against Erysipelothrix tonsillarum , which has important implications for cetacean health under managed care.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "4988d344ac3055337dba",
+      "title": "INTESTINAL HELMINTHS OF MUSKRATS (ONDATRA ZIBETHICUS) FROM HORICON MARSH NATIONAL WILDLIFE REFUGE.",
+      "date": "2026-12-17T00:00:00Z",
+      "url": "https://doi.org/10.1645/25-71",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "The muskrat, Ondatra zibethicus, is a semiaquatic rodent commonly found across North America. It is known for hosting a diverse array of endoparasites with an extensive geographic distribution. The ubiquity of muskrats has prompted investigations into the genetic diversity of their parasites, which have revealed a wide variety of diagnosable species across portions of the muskrat range. To expand on this documentation, we produced vouchered specimens linked to sequences of helminths collected in Horicon Marsh, Wisconsin. A total of 45 muskrats were examined for helminths. We found the trematodes Quinqueserialis quinqueseri",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
     },
     {
       "id": "e73835db9de32cfa8297",
@@ -6284,86 +6342,6 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "879b7b9b9fae2d94e43b",
-      "title": "Wildlife Surveillance in North-Eastern Italy: Diagnostic Insights and Viral Detection in Gray Wolves and Golden Jackals.",
-      "date": "2026-11-05T00:00:00Z",
-      "url": "https://doi.org/10.3390/ani16213499",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Interfaces among humans, wildlife and domestic animals represent critical hotspots for the emergence and spread of infectious agents. The gray wolf ( Canis lupus ) and the golden jackal ( Canis aureus ) are expanding wild canid populations in Italy, whose increasing overlap with anthropized environments may facilitate pathogen transmission. This study investigated mammalian orthoreovirus (MRV), rotavirus A (RVA), canine coronavirus (CCoV), canine parvovirus (CPV2) and feline parvovirus (FPV) in wild canids from north-eastern Italy. The 101 carcasses (83 gray wolves and 18 golden jackals) obtained through passive wildlife s",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": ") are expanding wild canid populations in Italy, whose increasing overlap with anthropized environments may facilitate pathogen transmission. This study investigated mammalian orthoreovirus (MRV), rotavirus A (RVA), canine coronavirus (CCoV), canine parvovirus (CPV2) and feline parvovirus (FPV) in wild canids from north-eastern Italy. The 101 carcasses (83 gray wolves and 18 golden jackals) obtained through passive wildlife surveillance were examined post-mortem. Tissue samples and swabs were screened using molecular assays, and positive samples were characterized and tested for virus isolation. MRV was detected in gray wolves (27.7%) and golden jackals (33.3%), representing the first report and successful isolation from both species. RVA prevalence was 60.2% in gray wolves and 61.1% in golden jackals. CCoV occurred exclusively in gray wolves (12.5%). CPV-2 was found in 10.8% of gray wolves and 35.3% of golden jackals, with FPV accounting for 66.7% of CPV-2-positive golden jackal samples. These findings provide valuable data on the circulation of MRV, RVA, CCoV, and CPV-2/FPV in free-ranging gray wolves and golden jackals and highlight the value of passive surveillance within a One Health framework overall.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "5a5a36cc2954c528392b",
-      "title": "Correction: Szyszko-Podgórska, K. The Mean Individual Biomass (MIB) of Ground Beetles (Carabidae): A Review of Its Application to Ecosystem Succession, Biodiversity, and Climate Change Research. <i>Insects</i> 2025, <i>16</i>, 119",
-      "date": "2026-11-05T00:00:00Z",
-      "url": "https://doi.org/10.3390/insects17111155",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Figure Legend [...].",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_unavailable": true
-    },
-    {
-      "id": "f122b9465347b9f8f32a",
-      "title": "Illegal Wildlife Trade - World Travel & Tourism Council",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSTlDTlNCS3VIRFBPRXNyNmNzLTI5ZUEtcHBsbUc3aDJETEhFNlREdXlEOWc5c2stQkJsanRwUWhiMmROclpTenZkLWhtUGdmNXFfd2xqektCdmhKWjlDVFRoaHRPNTJ4NnFuZS1obkR3a00xb0E?oc=5",
-      "date": "2026-11-04T14:13:25Z",
-      "summary": "Illegal Wildlife Trade World Travel & Tourism Council",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "217cba64d2809538d4ed",
-      "title": "Artenschutz - UNO-Biodiversitätskonferenz in Eriwan beendet; Ecuador nächster Austragungsort - Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGw5aTBWS3Z6bHBJd1JFQk41X0xaRjBnNm1RNVF1R3JiN2RDYjQ4dndMbVhvc2s3WndNMWdEdERsT1JYZDBzeVktT1hDb2ZxNkVZTXAxdy01Z1d6NWd0NHA5MHRBak1QU0hWNG9MbDAxRUM3eFZnU3ktOFlIeXlHTGFrVnBLVlhHVlNtd0xlY1pteHEyRGZCZlY5cW11WmdRX2dnWl9YWTdrem1BSFRWbFhhZXBKMUhoMFZv?oc=5",
-      "date": "2026-11-04T08:00:00Z",
-      "summary": "Artenschutz - UNO-Biodiversitätskonferenz in Eriwan beendet; Ecuador nächster Austragungsort Deutschlandfunk",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "9fe12c069a3f53c57a3f",
-      "title": "Pangolin scales as a potential retrospective biomonitoring matrix for environmental and rescue-associated chemical exposures in endangered wildlife.",
-      "date": "2026-11-04T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jhazmat.2026.144122",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Pangolins are among the world's most trafficked and endangered mammals, yet their exposure to emerging organic contaminants (EOCs) remains largely uncharacterized. Their keratinous scales represent an untapped matrix for potentially non-invasive biomonitoring. This study developed and validated a modified QuEChERS-based extraction coupled with liquid chromatography-quadrupole time-of-flight mass spectrometry (LC-QTOF/MS) for suspect screening and targeted quantification of EOCs in pangolin scales. The workflow was applied to scales collected from 18 deceased wild Formosan pangolins (Manis pentadactyla pentadactyla) with an",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Pangolins are among the world's most trafficked and endangered mammals, yet their exposure to emerging organic contaminants (EOCs) remains largely uncharacterized. Their keratinous scales represent an untapped matrix for potentially non-invasive biomonitoring. This study developed and validated a modified QuEChERS-based extraction coupled with liquid chromatography–quadrupole time-of-flight mass spectrometry (LC-QTOF/MS) for suspect screening and targeted quantification of EOCs in pangolin scales. The workflow was applied to scales collected from 18 deceased wild Formosan pangolins ( Manis pentadactyla pentadactyla ) with and without documented rescue histories. A total of 57 EOCs spanning six chemical classes were tentatively identified, reflecting environmental contamination and rescue-associated pharmaceutical exposure. Eight EOCs were further selected and confirmed as targets. The method achieved recoveries of 70–120%, relative standard deviations ≤20%, and method detection limits ranging from 0.1 to 2.0 µg kg −1 . Target EOC concentrations spanned nearly four orders of magnitude, from 0.84 µg kg −1 (isoxaflutole) to 15,400 µg kg −1 (enrofloxacin). Compositional and quantitative EOC patterns showed substantial inter-individual variation and rescue-associated pharmaceutical signatures. This study provides the first report of multiple EOC residues in pangolin scales, supporting their further evaluation as a potential retrospective biomonitoring matrix for wildlife conservation across the family Manidae .",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "392813e0ed69c00d4f80",
-      "title": "Montana man fined $20,000 in wildlife trafficking case involving bighorn sheep - NBC Montana",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3JDQ3Y5a2s0OGFMaWRNS1hsbWt0VTVUSS1zdEM1T2hsU0c1ekM0OEdmNjZBdzlxSm5jUVBPOV9Lb1JSTlpCS2FTd0h0LW05QVBJRV91TElNU2hzcGVDcW5BSmdSQnlwMVhfLVMxeTU5VkEzNzlzQUp0WDFVNUQ5YTd3bkxaajFMWlEtLTBUZm1kSnJxcGwtOFl1VjVITkI1MVpDcEVTNHBnLWQ1MmVN?oc=5",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "Montana man fined $20,000 in wildlife trafficking case involving bighorn sheep NBC Montana",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "666fcee10d20d4a59ab7",
-      "title": "ODPP warns wildlife trafficking is fuelling transnational organised crime - Capital FM Africa",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWtBRHlxMWdDWE5OZHZrOHI0ZjBIVjgwUzBzY3ZEQ0F2VG5hMzdUbnhDYmk5Z0p1aFJSX3pyTkxVYmk3amYxWFVteXU0TTQ1eFlXTm9nc21hc2VtU1hXVHZFVzc1MThxTjhRbFd1RXZfRWswYzl2OThmSWZRM1NoSWxGN0xSLUhGVHg3cDZxeEpvOHRhZ1NLb3FxdW1HRjZp?oc=5",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "ODPP warns wildlife trafficking is fuelling transnational organised crime Capital FM Africa",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "4da1a2cfb25f9ee7b625",
       "title": "Microplastic exposure in whale shark feeding habitats of Djibouti.",
       "date": "2026-11-03T00:00:00Z",
@@ -6376,6 +6354,24 @@
       "abstract_excerpt": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m -3 , while concentrations e",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m-3, while concentrations expressed on a biomass basis ranged from 0.07 to 1.42 MP mg-1. Fibers accounted for 64.4% of all particles. Most fragments were <100 μm (90%), whereas fibers were mainly within the 100 - 500 μm range (59%). No significant spatial differences in microplastic concentrations were detected among sampling sites, indicating widespread distribution across the Gulf of Tadjoura. Microplastic abundance was strongly correlated with sample biomass (Spearman r = 0.756, p < 0.0001), indicating a close association between particle availability and biomass within the feeding habitat. Exploratory analyses revealed lower zooplankton biomass and whale shark abundance in more recent sampling years, suggesting that ecosystem productivity may influence both particle availability and the intensity of whale shark aggregations. By integrating microplastic concentrations with bulk plankton-net sample biomass and species-specific filtration rates, whale shark exposure was estimated at approximately 5900 MP h-1 (∼4 × 104 MPs day-1). These values fall within the range reported for large planktivorous vertebrates and suggest that seawater-based assessments could underestimate microplastic exposure in filter-feeding species by overlooking biologically mediated pathways.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "23ec1f9ef732107e9abf",
+      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
+      "date": "2026-10-29T00:00:00Z",
+      "url": "https://doi.org/10.1111/cobi.70388",
+      "source": "Conservation Biology",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
+        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
+        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
+      ],
+      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6395,7 +6391,7 @@
     {
       "name": "EU-Rat – Pressemitteilungen",
       "kind": "policy",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -6407,44 +6403,44 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 13,
+      "count": 12,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 14,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 14,
+      "count": 15,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 8,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 38,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 39,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6489,24 +6485,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

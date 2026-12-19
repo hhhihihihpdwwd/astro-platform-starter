@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T23:37:13.294082Z",
+  "generated_at": "2026-12-19T02:38:24.676888Z",
   "articles": [
     {
       "id": "dfbcd9e5292523007c13",
@@ -1384,15 +1384,6 @@
       "kind": "media"
     },
     {
-      "id": "320fda96ff7e7e11ff8f",
-      "title": "Artenschutz: Luchs aus Slowenien im Nordschwarzwald ausgewildert - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS1h2NHRwc3ppcVo5YlY3RldELXdtMU9nZU84N3IxUGUwTG9ZTnF0aHdYNTQydTBmejd5aVNudDZVM3JQMVVyeE1pV0t0SkEzNU45ZHdFamlraVlsaEJocG9iZUc3YUdQeGJjSHpXeFJJSUZNdlM4cFdzZ0NsTGtvQUN6QlU1bjdnSnV4VmMxeUU?oc=5",
-      "date": "2026-12-10T15:53:44Z",
-      "summary": "Artenschutz: Luchs aus Slowenien im Nordschwarzwald ausgewildert DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "8516bd6f4a4e773f1ec8",
       "title": "Peru Targets International Wildlife Trafficking Network Operating Under the Cover of Legitimate Businesses - Animal Survival International",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQczNWNGFrMDkwTl9pd1dvSk13aFZGeUx1RXIwX2pqSmd4UWwxTGhkdjBnUXdsN3QxY3JfYVowVFJxakdzUjNwR2Y0SnEyOE1RU3dFaEhMRXpiR1l2ZEZfbUN5OEVhRXhEVVZDVUdmR01haG44NzZ6eWNOY3AxZVk5S1VOTVIxdlYtMzVtUXNuUlZDSkFaZmFWV1otcDBNRjl6WUZjWU9fYTk5OUNJMFBfS0ozWnF5ZFRPUEh0S285VV9JN0VYUF9pZTNSblUxczRVTXNtWlhCNFZrb09GemphS2IxRlVzY0prZFRlZg?oc=5",
@@ -1470,6 +1461,15 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenZVVGJnNkRaZDlCei1HdkpRZjZFc2liTzZBNFUxVTZKbW1mT3g3aURCSjlNNHkxS0RIcl9pQUhyd2RtZjR4N1U4MEF3czVPVjl5SHhEUEYzbU0yWndxUFJfcF9ieHRUeTM5X2lrUHpEejRRbUdLUko2MkFDaTlzMHljOTYtY3BMc21sMG1adlNJRlU?oc=5",
       "date": "2026-12-10T09:48:00Z",
       "summary": "Nationalpark: Eine Million Euro für Artenschutz Dolomitenstadt",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "320fda96ff7e7e11ff8f",
+      "title": "Artenschutz: Luchs aus Slowenien im Nordschwarzwald ausgewildert - DIE ZEIT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS1h2NHRwc3ppcVo5YlY3RldELXdtMU9nZU84N3IxUGUwTG9ZTnF0aHdYNTQydTBmejd5aVNudDZVM3JQMVVyeE1pV0t0SkEzNU45ZHdFamlraVlsaEJocG9iZUc3YUdQeGJjSHpXeFJJSUZNdlM4cFdzZ0NsTGtvQUN6QlU1bjdnSnV4VmMxeUU?oc=5",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "Artenschutz: Luchs aus Slowenien im Nordschwarzwald ausgewildert DIE ZEIT",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -3651,6 +3651,19 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "b8b1ec519a040e7f1680",
+      "title": "Climate-Driven Redistribution Creates Mismatches Between Marine Mammal Biodiversity and Protected Areas Worldwide.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1111/gcb.71223",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Climate change is reshaping marine biodiversity, challenging the efficacy of static conservation strategies like marine protected areas (MPAs). Marine mammals are climate-sensitive taxa that serve as indicators of environmental change. Our study examines how climate change affects the global distribution of marine mammals and MPA coverage for these species. We compiled distribution data for marine mammals and applied ensemble species distribution models to project their habitats under current and future climate scenarios. Our results show widespread redistribution of marine mammals, with more than 17% of species projected ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
       "id": "2414eb0dba81fb89a632",
       "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
       "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
@@ -4653,15 +4666,6 @@
       "kind": "media"
     },
     {
-      "id": "91c43b51412e3c927660",
-      "title": "Artenrückgang: Jagd behebt keine Lebensraumverluste - Wildtierschutz Deutschland e.V.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
-      "date": "2026-11-24T19:02:14Z",
-      "summary": "Artenrückgang: Jagd behebt keine Lebensraumverluste Wildtierschutz Deutschland e.V.",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "e55ef8cab0810fb51037",
       "title": "How a feminist lens is shaping my climate reporting (commentary)",
       "url": "https://news.mongabay.com/2026/11/how-a-feminist-lens-is-shaping-my-climate-reporting-commentary/",
@@ -4839,6 +4843,15 @@
       "date": "2026-11-24T08:22:04Z",
       "summary": "Coexistence and Resilience: IFAW and \"All Access hosted by Andy Garcia\" Detail the Future of Habitat Protection StreetInsider",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "f7884314f4856028c2d2",
+      "title": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist - Wildtierschutz Deutschland e.V.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist Wildtierschutz Deutschland e.V.",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5875,10 +5888,10 @@
     },
     {
       "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - Geo.de",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! Geo.de",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6321,15 +6334,6 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "5d6775e0a5f442c08fa4",
-      "title": "Walhaie als Touristenmagnet: Indonesiens Ringen um den Artenschutz - DIE ZEIT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDNHRVhicHVvem85aUlTdlAxMy11cFd2WXZXUHVJMVJ6VG5YTThZR05vdWo4a01yMjZya3QtVjhWMnZrOVF0VG5UZUIyTS12WURDY2RyS3NLS0pfOUNubTVuLVBuNUtocXBoLU1yUW1lbE54VC0wTi1lU245eWNMQk5Yd0FsZklmN3JZUFZkRzRXV2hwOFlLM0JSLWJmM0lZ?oc=5",
-      "date": "2026-11-06T08:00:00Z",
-      "summary": "Walhaie als Touristenmagnet: Indonesiens Ringen um den Artenschutz DIE ZEIT",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6345,18 +6349,21 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "4da1a2cfb25f9ee7b625",
-      "title": "Microplastic exposure in whale shark feeding habitats of Djibouti.",
-      "date": "2026-11-03T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.envpol.2026.129446",
-      "source": "Europe PMC",
+      "id": "23ec1f9ef732107e9abf",
+      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
+      "date": "2026-10-29T00:00:00Z",
+      "url": "https://doi.org/10.1111/cobi.70388",
+      "source": "Conservation Biology",
       "kind": "study",
-      "study_source": "Europe PMC",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
       "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m -3 , while concentrations e",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Microplastic exposure in filter-feeding megafauna is commonly assessed using seawater sampling, despite growing evidence that biological aggregation processes may strongly influence particle availability. This study quantified microplastics associated with bulk plankton-net samples collected in Djibouti, an important whale shark (Rhincodon typus) aggregation area in the western Indian Ocean. Using a multi-year dataset (2016 - 2025), microplastic abundance, spatial and temporal variability, and potential exposure for whale sharks were investigated. Mean microplastic abundance was 18.1 ± 21.9 MP m-3, while concentrations expressed on a biomass basis ranged from 0.07 to 1.42 MP mg-1. Fibers accounted for 64.4% of all particles. Most fragments were <100 μm (90%), whereas fibers were mainly within the 100 - 500 μm range (59%). No significant spatial differences in microplastic concentrations were detected among sampling sites, indicating widespread distribution across the Gulf of Tadjoura. Microplastic abundance was strongly correlated with sample biomass (Spearman r = 0.756, p < 0.0001), indicating a close association between particle availability and biomass within the feeding habitat. Exploratory analyses revealed lower zooplankton biomass and whale shark abundance in more recent sampling years, suggesting that ecosystem productivity may influence both particle availability and the intensity of whale shark aggregations. By integrating microplastic concentrations with bulk plankton-net sample biomass and species-specific filtration rates, whale shark exposure was estimated at approximately 5900 MP h-1 (∼4 × 104 MPs day-1). These values fall within the range reported for large planktivorous vertebrates and suggest that seawater-based assessments could underestimate microplastic exposure in filter-feeding species by overlooking biologically mediated pathways.",
+      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
+        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
+        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
+      ],
+      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6388,7 +6395,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 12,
+      "count": 11,
       "ok": true
     },
     {
@@ -6424,7 +6431,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 42,
+      "count": 43,
       "ok": true
     },
     {
@@ -6436,14 +6443,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6454,14 +6461,14 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6470,24 +6477,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: human wildlife conflict",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

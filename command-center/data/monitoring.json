@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T14:38:16.258174Z",
-  "last_successful_at": "2026-12-19T14:38:16.258174Z",
+  "checked_at": "2026-12-19T18:50:21.413882Z",
+  "last_successful_at": "2026-12-19T18:50:21.413882Z",
   "articles": [
     {
       "id": "887cedf59899a19e0b9a",
@@ -82,6 +82,25 @@
     {
       "id": "7d5e5cba2cb90065943a",
       "title": "Senator Booker stands up for right whale protections - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBITm5WSklfVl9fNTROZDk1UjhiMlB1ZVV5QmxpNnkzRDYwblFjM0NDb3phQzRlQ3ZUc2EwOUNGakhqeFV2aXdHQ2h2eW4xQUlIaGpfWURRSG1SN25JNjVvR0xnYTVmNWs4VHZ5cXZzUTRyekFORnlueXZxYS1nSFU?oc=5",
+      "date": "2026-12-18T01:06:50Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "c760cd008f5fff82a9c6",
+      "title": "Senator Booker stands up for endangered North Atlantic right whales - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBITm5WSklfVl9fNTROZDk1UjhiMlB1ZVV5QmxpNnkzRDYwblFjM0NDb3phQzRlQ3ZUc2EwOUNGakhqeFV2aXdHQ2h2eW4xQUlIaGpfWURRSG1SN25JNjVvR0xnYTVmNWs4VHZ5cXZzUTRyekFORnlueXZxYS1nSFU?oc=5",
       "date": "2026-12-18T01:06:50Z",
       "date_type": "aggregator",
@@ -1743,7 +1762,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 38
+      "count": 30
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

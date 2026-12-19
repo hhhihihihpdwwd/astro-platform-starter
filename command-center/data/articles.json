@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T02:38:24.676888Z",
+  "generated_at": "2026-12-19T08:33:48.964638Z",
   "articles": [
     {
       "id": "dfbcd9e5292523007c13",
@@ -877,15 +877,6 @@
       "kind": "media"
     },
     {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-14T08:00:00Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "80a1e6dadf181d9172c6",
       "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
       "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
@@ -1063,6 +1054,15 @@
       "date": "2026-12-12T06:00:33Z",
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-12T01:12:51Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5888,10 +5888,10 @@
     },
     {
       "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - Geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! Geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6401,7 +6401,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -6425,7 +6425,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 37,
       "ok": true
     },
     {
@@ -6449,20 +6449,20 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6477,7 +6477,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: marine mammal conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: elephant conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

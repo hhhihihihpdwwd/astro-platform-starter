@@ -1,13 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T18:47:11.753262Z",
+  "generated_at": "2026-12-19T22:02:36.026498Z",
   "articles": [
+    {
+      "id": "9acec327d29b768d940d",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T19:17:14Z",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "993478613849c1224989",
+      "title": "Specialised training held at Imphal airport to combat illegal wildlife trade and trafficking - MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXF1M3hLRzRVU0RjUzBCSk1KVV8yZHRhN1R6ZHhJMmQ1aUEwZ0hLMXRoeUlqNTEyYktST2NfM1JKUFJYeG1uMEw3YzFiX01NU21zSlVVVTg0WGFoOHdTVmJCS200YkxUS0pZM1pWVks0bjBOYkV6Y3VkSDBSaFhEVXgwRjIzbHZuMXFlcld0VEJNX0p5Z2NMY3RlTW1KQlVycF9MRW1zaTluRTNqbE1mQUNEc0VPalEtR1hQRkJKUQ?oc=5",
+      "date": "2026-12-19T16:22:38Z",
+      "summary": "Specialised training held at Imphal airport to combat illegal wildlife trade and trafficking MorungExpress",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "08fad3daf422910dcb13",
       "title": "Specialised training held at Imphal airport to combat illegal wildlife trade and trafficking - tennews.in",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXlqWFZnQU9mUm5pXzZXNlFvWVJER3VoQ29najN3RUYxT3ZKU2pCT2VyME55VzM4ZE5wbEJXZzlxeEZWZUczTlZKUXVzNHRnTkc0NHJkYS0zOUJjNFpUTUFkdGZIazVVS21kdnotTm9tTF9jZGcxNVFMLWVSLWJsZmtZcjZTd2kwVWFsNW1hZUN5dmVFN2gxWURLTWhkOGszMXVaWFFQdThRNXo3VkdLZHpR?oc=5",
       "date": "2026-12-19T15:51:10Z",
       "summary": "Specialised training held at Imphal airport to combat illegal wildlife trade and trafficking tennews.in",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "8c6d50b0fb7a6e4cde14",
+      "title": "Imphal airport staff trained to spot wildlife trafficking - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16MEVBMFcxZGRLS05qUEFuTDl3ZnJ4aGFxaHN5WmpfTkI5V0lrRHljdzVfLWlfM2k2UWNV?oc=5",
+      "date": "2026-12-19T15:07:17Z",
+      "summary": "Imphal airport staff trained to spot wildlife trafficking Howl.link",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -5943,10 +5970,10 @@
     },
     {
       "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - Geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! Geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6281,45 +6308,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "655a12309d216d4cf37e",
-      "title": "Zoonotic tuberculosis at the cattle-human-captive wildlife interface in Bangladesh: A systematic evidence map.",
-      "date": "2026-11-10T00:00:00Z",
-      "url": "https://doi.org/10.1371/journal.pntd.0014877",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Autorinnen und Autoren werten laut Abstract vorhandene Forschung aus. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Zoonotic tuberculosis (zTB), caused by animal-adapted members of the Mycobacterium tuberculosis complex (MTBC), is classically attributed to M. bovis but is increasingly linked to M. orygis across South Asia. Species-level MTBC identification is rarely performed in low- and middle-income countries (LMICs), leaving the zTB burden poorly defined. Bangladesh has endemic bovine tuberculosis, a growing dairy sector, unpasteurised-milk consumption, and expanding captive wildlife collections, yet the evidence has not been synthesised by diagnostic reliability. This systematic evidence map aimed to collate the evidence on zTB in B",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Zoonotic tuberculosis (zTB), caused by animal-adapted members of the Mycobacterium tuberculosis complex (MTBC), is classically attributed to M. bovis but is increasingly linked to M. orygis across South Asia. Species-level MTBC identification is rarely performed in low- and middle-income countries (LMICs), leaving the zTB burden poorly defined. Bangladesh has endemic bovine tuberculosis, a growing dairy sector, unpasteurised-milk consumption, and expanding captive wildlife collections, yet the evidence has not been synthesised by diagnostic reliability. This systematic evidence map aimed to collate the evidence on zTB in Bangladesh and to review the diagnostic methods used to identify animal-adapted MTBC species, particularly M. bovis and M. orygis, in livestock, wildlife, and humans. Following PRISMA 2020, we searched PubMed, Google Scholar, and BanglaJOL from the 1970s to June 2026; CAB Abstracts, Scopus, and Web of Science were not accessible. Two reviewers independently screened and appraised studies using the JBI checklist, assigning each to a five-level diagnostic evidence hierarchy (Level 1: WGS, phylogeny, RD typing, spoligotyping, or MLVA; Level 5: tuberculin skin test or serology only). These non-comparable tests precluded meta-analysis; therefore, findings are presented as an evidence map. Thirty-five studies met the inclusion criteria: 24 on prevalence in cattle/buffaloes, 10 on molecular diagnosis and characterisation in cattle, captive wildlife, and humans, and 1 specifically on molecular diagnosis and characterisation in humans. Most livestock studies used non-discriminatory tests (tuberculin skin tests, ELISA, or untyped PCR) and reported non-comparable reactor proportions of 1.2% to 33.7%. The few studies using species-level methods (Levels 1-2) confirmed M. orygis in cattle and in at least seven captive wildlife species, including monkeys, using marker-based molecular assays. Several historical reports of M. bovis were based on non-discriminatory PCR or serology, which cannot reliably distinguish among MTBC members. Human evidence was limited to three studies, including one WGS-confirmed M. orygis case identified through tuberculosis surveillance. In published reports from Bangladesh, M. orygis is the only animal-adapted MTBC member molecularly confirmed at the cattle-wildlife-human interface; existing M. bovis claims lack discriminatory support and require cautious reinterpretation. zTB surveillance should therefore move beyond an M. bovis-only framework and integrate species-level MTBC identification into a staged, resource-appropriate One Health strategy across animal, wildlife, and human health.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "b8f62a492c33d708f52f",
-      "title": "Surveillance for Peste Des Petits Ruminants Virus in Free-Ranging Wildlife of Russia Using an In-House ELISA Assay.",
-      "date": "2026-11-10T00:00:00Z",
-      "url": "https://doi.org/10.3390/v18111251",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Peste des petits ruminants (PPR) is a highly contagious disease caused by the PPR virus (PPRV), a Morbillivirus , that affects small domestic ruminants and a range of wild ruminants. The disease is associated with significant socioeconomic losses and poses conservation threats due to its impact on susceptible wild ungulates. Wild species do not typically serve as independent reservoirs of PPRV. However, spillover from infected livestock at the wildlife-livestock interface is well documented. Therefore, understanding the role of wildlife in PPR epidemiology is important for the global campaign to eradicate the disease. This",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Peste des petits ruminants (PPR) is a highly contagious disease caused by the PPR virus (PPRV), a Morbillivirus, that affects small domestic ruminants and a range of wild ruminants. The disease is associated with significant socioeconomic losses and poses conservation threats due to its impact on susceptible wild ungulates. Wild species do not typically serve as independent reservoirs of PPRV. However, spillover from infected livestock at the wildlife–livestock interface is well documented. Therefore, understanding the role of wildlife in PPR epidemiology is important for the global campaign to eradicate the disease. This is the first large-scale surveillance of wild ruminants conducted across the Russian Federation, which included many species that were not previously tested for PPRV. In total, 1709 samples were collected from 19 wild species over 7 years (2018–2024) across 54 regions. All samples were examined using the enzyme-linked immunosorbent assay (ELISA), real-time reverse transcription–polymerase chain reaction, and virus neutralization test (VNT). For the serological component of the study, an indirect ELISA was developed, based on recombinant nucleocapsid protein expressed in Escherichia coli, and was validated. The ELISA was validated against commercial competition ELISA and VNT. Results showed that the ELISA exhibited high performance with serum from multiple species, with a sensitivity of 97.5% and a specificity of 98% compared with the commercial kit, and with a sensitivity of 96.5% and a specificity of 99% versus VNT. All 1709 wildlife samples tested negative for PPRV antibodies and RNA, indicating no evidence of viral circulation in the surveyed populations. Although PPRV has been detected in goitered gazelle (Gazella subgutturosa), saiga (Saiga tatarica), and wild goat (Capra aegagrus) in neighboring countries, none of the Russian specimens—collected from several species, including Caspian red deer (Cervus elaphus maral) and Siberian musk deer (Moschus moschiferus)—tested positive. To the best of our knowledge, this is the first reported widescale PPR surveillance in wildlife species of its kind. This first comprehensive nationwide surveillance of PPRV in wild ruminants across Russia found no infection in the species or samples tested. The newly developed ELISA offers a rapid and reliable cost-effective alternative to VNT for large-scale screening. Our findings indicate that wild ruminants do not currently serve as a PPR reservoir in the surveyed regions and support the inclusion of wildlife monitoring in PPR control strategies for a better understanding of PPR epidemiology in wildlife.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "c8f05c6f6ffa6693b589",
-      "title": "Artenschutz wirkt: Living Planet Report 2026 macht Hoffnung - Good News Magazin",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80eC1zZHFRa1cxbGtBQjNTSXphb3VNZDNZZ2dFM2dmSEpSWGNxSE9WTmF3b09DeVRVbHZhbER0aUhtQmJIVDBrSmV0alozWl9DVUJOOFNfd19uUl9yVmlBaE1RZXJsdk1NVEI3SnU4Yl9VRTNDTzdZcDFn?oc=5",
-      "date": "2026-11-09T08:00:00Z",
-      "summary": "Artenschutz wirkt: Living Planet Report 2026 macht Hoffnung Good News Magazin",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6381,13 +6369,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 11,
+      "count": 12,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 14,
       "ok": true
     },
     {
@@ -6411,13 +6399,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 37,
+      "count": 38,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 43,
+      "count": 42,
       "ok": true
     },
     {
@@ -6429,14 +6417,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6465,7 +6453,7 @@
   ],
   "failures": [
     {
-      "source": "Crossref: marine mammal conservation",
+      "source": "Crossref: human wildlife conflict",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {

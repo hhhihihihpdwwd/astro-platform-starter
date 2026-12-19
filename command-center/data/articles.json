@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T08:33:48.964638Z",
+  "generated_at": "2026-12-19T14:36:31.686221Z",
   "articles": [
+    {
+      "id": "8d315153af2caf74a5e4",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T13:01:23Z",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "6144b06326381b1ce71c",
+      "title": "When the Amazon is your aquarium",
+      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+      "date": "2026-12-19T09:56:31Z",
+      "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "dfbcd9e5292523007c13",
       "title": "Scientists discover first new land mammal in the US for 88 years",
@@ -154,6 +172,21 @@
       "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
+    },
+    {
+      "id": "8f7edfa00a80ba940e21",
+      "title": "High variability in male blubber testosterone on a humpback whale breeding ground: Insights from long-term monitoring.",
+      "date": "2026-12-18T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.yhbeh.2026.106030",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Der Abstract nennt eine Modellierung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Within the endocrine system, hormones coordinate the physiological and behavioral processes required for successful reproduction in animals. Interactions among reproductive physiology, life-history traits, and behavior in seasonally breeding baleen whales are still poorly understood. Using data from long-term monitoring, we investigated seasonal-, age-, and behavior-related variation in 331 male humpback whale blubber testosterone levels on the New Caledonian breeding ground over 25 years (1996-2020). Using a mixed-effect modelling framework revealed that male blubber testosterone slowly declined throughout the breeding se",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Within the endocrine system, hormones coordinate the physiological and behavioral processes required for successful reproduction in animals. Interactions among reproductive physiology, life-history traits, and behavior in seasonally breeding baleen whales are still poorly understood. Using data from long-term monitoring, we investigated seasonal-, age-, and behavior-related variation in 331 male humpback whale blubber testosterone levels on the New Caledonian breeding ground over 25 years (1996–2020). Using a mixed-effect modelling framework revealed that male blubber testosterone slowly declined throughout the breeding season, yet we found no differences in the testosterone levels of males across five different age categories (>2, 2–9, 9–16, 16–23, +23 years) or behavioral contexts (e.g., singing, escorting, direct competition). Overall, male blubber testosterone on the humpback whale breeding ground was highly variable at any point during the breeding season, and across males of the same age or within the same behavioral context. Model random effects indicated that a considerable portion of the variation in male blubber testosterone on the humpback whale breeding ground is attributable to individual and annual factors. Together, our findings reveal the high variation in male testosterone levels and emphasize the complex interplay among endocrine regulation, reproduction, and behavior in humpback whales.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "7d75329e948afd0b5792",
@@ -343,7 +376,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "The muskrat, Ondatra zibethicus, is a semiaquatic rodent commonly found across North America. It is known for hosting a diverse array of endoparasites with an extensive geographic distribution. The ubiquity of muskrats has prompted investigations into the genetic diversity of their parasites, which have revealed a wide variety of diagnosable species across portions of the muskrat range. To expand on this documentation, we produced vouchered specimens linked to sequences of helminths collected in Horicon Marsh, Wisconsin. A total of 45 muskrats were examined for helminths. We found the trematodes Quinqueserialis quinqueseri",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "The muskrat, Ondatra zibethicus, is a semiaquatic rodent commonly found across North America. It is known for hosting a diverse array of endoparasites with an extensive geographic distribution. The ubiquity of muskrats has prompted investigations into the genetic diversity of their parasites, which have revealed a wide variety of diagnosable species across portions of the muskrat range. To expand on this documentation, we produced vouchered specimens linked to sequences of helminths collected in Horicon Marsh, Wisconsin. A total of 45 muskrats were examined for helminths. We found the trematodes Quinqueserialis quinqueserialis, Echinostoma trivolvis, and Plagiorchis proximus, the nematode Trichuris opaca, and 1 species of cestode, tentatively identified within the family Hymenolepididae. We generated novel sequences for these taxa and hypothesized the phylogenetic position for 2 of them for the first time: P. proximus and T. opaca. These results document the helminths of Wisconsin muskrats and their morphological attributes, and they link DNA sequences to a hologenophore. These vouchered sequences will assist scientists in documenting the diversity of helminths and understanding their distribution and evolutionary relationships within these common mammals.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "e73835db9de32cfa8297",
@@ -2376,6 +2411,15 @@
       "kind": "media"
     },
     {
+      "id": "ad1c85ff1d6107da4fe3",
+      "title": "Artenschutz in Kriegszeiten: Gibt es in Syrien noch Hyänen? - taz.de",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fZVdOeXZuc2RwcDNXYnNEbnhEZV9ZeTdKajlIbkQ1WkdWc016OHM0eUdoU2IyVmlzVzFpMzlRZm8ySElSbTBSY3ZWMm1vdWNjakRiMUY0NEhTMGNGY3Rrb2FB?oc=5",
+      "date": "2026-12-06T08:00:00Z",
+      "summary": "Artenschutz in Kriegszeiten: Gibt es in Syrien noch Hyänen? taz.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "dd1ba9de876247cc2d6a",
       "title": "Linking virtual-fence telemetry to camera detections reveals scale- and time-dependent wildlife responses to cattle grazing.",
       "date": "2026-12-06T00:00:00Z",
@@ -2784,15 +2828,6 @@
       "kind": "media"
     },
     {
-      "id": "30c4fb27df143626f444",
-      "title": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe - TVC News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzJWRkRkVVBlUW9ZSVgxR0JSNWhyd09iSFdxZmpqdjdaX0thZXpVNERoQ2hCLTlTV0FFRXFldnFVSGhJUGU4WkhaWFpsdDh3LUZRRDNZaWZGQVhkeVVYY2JPNThVZzNSRzRrTHpqUG9CTzRfOHpyaXJEN2h5QXJfdXVZcTJQT0tHNHNiX0JzYVBiVmJLTHdaM2hR?oc=5",
-      "date": "2026-12-03T14:02:00Z",
-      "summary": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe TVC News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "4e6a4f76a208cbe31c28",
       "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
@@ -2880,6 +2915,15 @@
       "date": "2026-12-03T08:01:49Z",
       "summary": "How El Niño could affect Africa's wildlife International Fund for Animal Welfare | IFAW",
       "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "30c4fb27df143626f444",
+      "title": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe - TVC News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzJWRkRkVVBlUW9ZSVgxR0JSNWhyd09iSFdxZmpqdjdaX0thZXpVNERoQ2hCLTlTV0FFRXFldnFVSGhJUGU4WkhaWFpsdDh3LUZRRDNZaWZGQVhkeVVYY2JPNThVZzNSRzRrTHpqUG9CTzRfOHpyaXJEN2h5QXJfdXVZcTJQT0tHNHNiX0JzYVBiVmJLTHdaM2hR?oc=5",
+      "date": "2026-12-03T08:00:00Z",
+      "summary": "Spain Seizes 105 Animal Trophies, Remains In Wildlife Trafficking Probe TVC News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3033,15 +3077,6 @@
       "kind": "media"
     },
     {
-      "id": "60ac7e1fa041224b087e",
-      "title": "Myanmar Wildlife Vendor Takes USDT on TRON - TRM Labs",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1BrWEJaUEJFNWZFRExBR20tcFdLN3ZTZjg0V0k3TFozUXRsQ0lQTll6RG9rMFFsTENnV3hnUWJjbDdpNzF4QkRlazlfdUs1N1hzMG1ab2ZTdzFCS1JMVTNUd3FaTTAzYjFhc2w4M2hYc1N4V05NcGNaaUR3T294WHZoSGduUWRlcXpZcF96ZVlJQklIbEhzOUFDWEt4UWhaUDc2cjJ3OXVtajdZaFp3RXEyc3V6c3Z6cDZ5dEtxVDZrSFp1SjRfbUMwTQ?oc=5",
-      "date": "2026-12-02T19:00:47Z",
-      "summary": "Myanmar Wildlife Vendor Takes USDT on TRON TRM Labs",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "0ae5b83965f476b881c7",
       "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
       "url": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
@@ -3183,6 +3218,15 @@
       "date": "2026-12-02T08:15:02Z",
       "summary": "Humboldt-Pinguine im Luisenpark: Fütterungen und Einblicke in den Artenschutz Wochenblatt Reporter",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "60ac7e1fa041224b087e",
+      "title": "Myanmar Wildlife Vendor Takes USDT on TRON - TRM Labs",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1BrWEJaUEJFNWZFRExBR20tcFdLN3ZTZjg0V0k3TFozUXRsQ0lQTll6RG9rMFFsTENnV3hnUWJjbDdpNzF4QkRlazlfdUs1N1hzMG1ab2ZTdzFCS1JMVTNUd3FaTTAzYjFhc2w4M2hYc1N4V05NcGNaaUR3T294WHZoSGduUWRlcXpZcF96ZVlJQklIbEhzOUFDWEt4UWhaUDc2cjJ3OXVtajdZaFp3RXEyc3V6c3Z6cDZ5dEtxVDZrSFp1SjRfbUMwTQ?oc=5",
+      "date": "2026-12-02T08:00:00Z",
+      "summary": "Myanmar Wildlife Vendor Takes USDT on TRON TRM Labs",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3661,7 +3705,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Climate change is reshaping marine biodiversity, challenging the efficacy of static conservation strategies like marine protected areas (MPAs). Marine mammals are climate-sensitive taxa that serve as indicators of environmental change. Our study examines how climate change affects the global distribution of marine mammals and MPA coverage for these species. We compiled distribution data for marine mammals and applied ensemble species distribution models to project their habitats under current and future climate scenarios. Our results show widespread redistribution of marine mammals, with more than 17% of species projected ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Climate change is reshaping marine biodiversity, challenging the efficacy of static conservation strategies like marine protected areas (MPAs). Marine mammals are climate-sensitive taxa that serve as indicators of environmental change. Our study examines how climate change affects the global distribution of marine mammals and MPA coverage for these species. We compiled distribution data for marine mammals and applied ensemble species distribution models to project their habitats under current and future climate scenarios. Our results show widespread redistribution of marine mammals, with more than 17% of species projected to lose suitable habitat. Although biodiversity losses were generally lower within MPAs than in unprotected areas, indicating some buffering effect, substantial spatial mismatches remained. Key conservation priorities were concentrated in coastal and continental shelf regions, and high-latitude seas. Notably, over 80% of these priority areas fall outside current MPA networks, highlighting the mismatch between the dynamic redistribution of marine mammal biodiversity and static MPA boundaries, underscoring the need for adaptive conservation strategies.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "2414eb0dba81fb89a632",
@@ -6295,45 +6341,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "c955aded12c2b0002c83",
-      "title": "Beef industry quietly squashes part of its own science curriculum after ranchers protest",
-      "url": "https://www.theguardian.com/environment/2026/nov/08/beef-industry-climate-impact-education",
-      "date": "2026-11-08T15:00:43Z",
-      "summary": "Lesson for teenagers included how cattle’s methane emissions contribute to climate crisis, but it was then scrapped A beef industry-funded effort to teach teenagers about cattle’s climate impact was quietly scrapped following backlash from some…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "9ab20c4ad23c3c156a77",
-      "title": "Molecular Detection of Spotted Fever Group <i>Rickettsia</i> in Ticks Collected From Wildlife Carcasses at a Bushmeat Market in Ghana.",
-      "date": "2026-11-07T00:00:00Z",
-      "url": "https://doi.org/10.1002/puh2.70451",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Despite extensive bushmeat consumption in Ghana, data on tick-borne zoonotic risks remain limited. This study investigated ticks collected from wildlife carcasses at the Atwemonom Bushmeat Market in Kumasi from April 2020 to April 2021 to assess the presence of zoonotic pathogens. Ticks were morphologically identified using standard taxonomic keys and screened for selected bacterial pathogens using PCR and Sanger sequencing. A total of 211 ticks were recovered from the 46 wildlife carcasses, with Ixodes aulacodi (49.76%) as the predominant species. Ticks were pooled (total pools = 94) by species and host; pool sizes ranged",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Despite extensive bushmeat consumption in Ghana, data on tick‐borne zoonotic risks remain limited. This study investigated ticks collected from wildlife carcasses at the Atwemonom Bushmeat Market in Kumasi from April 2020 to April 2021 to assess the presence of zoonotic pathogens. Ticks were morphologically identified using standard taxonomic keys and screened for selected bacterial pathogens using PCR and Sanger sequencing. A total of 211 ticks were recovered from the 46 wildlife carcasses, with Ixodes aulacodi (49.76%) as the predominant species. Ticks were pooled (total pools = 94) by species and host; pool sizes ranged from 1 to 7 (Median 2). Rickettsial DNA was detected in 10.64% of tick pools, including Rickettsia africae and Rickettsia massiliae , whereas Coxiella burnetii was not detected. These findings highlight an underrecognized wildlife–human interface for potential rickettsial transmission and underscore the need for integrated surveillance and diagnostic capacity. This study establishes an essential epidemiological baseline that may inform future research and evidence‐based vector and disease management strategies.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "de28ab3e40f9e008a4a4",
-      "title": "A systematic map of syntheses on anthropogenic noise impacts on wildlife: evidence gaps, policy attention, and quality appraisal.",
-      "date": "2026-11-07T00:00:00Z",
-      "url": "https://doi.org/10.1007/s11356-026-38268-9",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Autorinnen und Autoren werten laut Abstract vorhandene Forschung aus. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "As systematic reviews on the effects of anthropogenic noise on wildlife increasingly inform policy, a critical evaluation of this secondary evidence is essential. We assessed the scope, quality, and policy attention of existing syntheses in this field. Following a preregistered protocol, we conducted a systematic search in Scopus, Web of Science, and Google Scholar, identifying 50 syntheses (systematic reviews, maps, and meta-analyses). We included all 50 syntheses in the systematic map, critical appraisal, and policy-attention analysis, and found that 23 had received policy citations. We included 47 syntheses in the bibli",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "As systematic reviews on the effects of anthropogenic noise on wildlife increasingly inform policy, a critical evaluation of this secondary evidence is essential. We assessed the scope, quality, and policy attention of existing syntheses in this field. Following a preregistered protocol, we conducted a systematic search in Scopus, Web of Science, and Google Scholar, identifying 50 syntheses (systematic reviews, maps, and meta-analyses). We included all 50 syntheses in the systematic map, critical appraisal, and policy-attention analysis, and found that 23 had received policy citations. We included 47 syntheses in the bibli",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6347,24 +6354,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Understanding how prey dynamics influence the spatial ecology of vulnerable marine predators is crucial for conservation management, particularly for highly selective species with narrow trophic niches. The Rice's whale (Balaenoptera ricei) is listed as Critically Endangered on the IUCN Red List of Threatened Species and Endangered under the US Endangered Species Act. It is the only baleen whale species endemic to the Gulf of America with its known habitat restricted to the outer continental shelf and shelf-break waters. Although the distribution of Rice's whales has been linked to abiotic conditions, the influence of prey",
       "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "23ec1f9ef732107e9abf",
-      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
-      "date": "2026-10-29T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70388",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
-        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
-        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
-      ],
-      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6425,7 +6414,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 37,
+      "count": 54,
       "ok": true
     },
     {
@@ -6449,20 +6438,20 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6477,20 +6466,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

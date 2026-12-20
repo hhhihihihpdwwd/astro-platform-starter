@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T22:02:36.026498Z",
+  "generated_at": "2026-12-20T00:51:55.785464Z",
   "articles": [
+    {
+      "id": "8e3c20ce41eab4980eff",
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "date": "2026-12-19T23:39:51Z",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize, the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "cd21dafe262f7ff6b61e",
+      "title": "Wildlife Trafficking Persists in West, Central Africa Despite Crackdowns: Report - The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN1RaaUdYS3FTc2V5V0lqVlF2dWM0NzRLdWREMjRZZldMN2ZoNFhNc0lrUWFSX3ZmNU56QTNDaEl1bzFLZ1h5YUg3REh4b2I2Y3pRSWFBcmNtVGRPamEtTmFfTjl0TzFySkFmNEZLUktiMHhXMGNmdUw1Y0ZhWGdPRnJ4ancwVDdaZjQzV21kd0JRZ05ka0RHM1VpRFFfS25KLWFmbWRMYWJnVXNNS2ItNVJiZEozMDN5dmJFSm5Sa1k?oc=5",
+      "date": "2026-12-19T23:34:10Z",
+      "summary": "Wildlife Trafficking Persists in West, Central Africa Despite Crackdowns: Report The Good Men Project",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "9acec327d29b768d940d",
       "title": "Wales' longest drought in 20 years comes to an end",
@@ -6284,30 +6302,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "413f9924adbc50fe00cc",
-      "title": "More than 3,000 tarantulas seized at Peru airport in suspected wildlife trafficking operation - Getaway Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkJud3k1S2JVOUpRMGNNei0xZWNZUkJmS1BncnpJb0hmRnFteTkweS1DS0tOaXJHSVRmUXNKeGhiMFZaUEhuRWo5MFJ5TmY4VUhNTXByUVcxdnhYandxSFRWMlg4RFdWNU1WYzEtZW4zbU9vN0xDcWh1M2NSbFBaSWxTRXhnV09lMjVFTDZGZ2ZIUW5WQ0tmc2xFcWJDTkZJNElDc0hielBoaWg3VGlTbS1qZnlqNmpub05Qd3RfWjR3Zw?oc=5",
-      "date": "2026-11-10T08:00:00Z",
-      "summary": "More than 3,000 tarantulas seized at Peru airport in suspected wildlife trafficking operation Getaway Magazine",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2445604f233ce8f96a63",
-      "title": "Life worth living or healthy lives? Stakeholder views on biosecurity and animal welfare in EU organic, extensive and small-scale pig and poultry farming systems.",
-      "date": "2026-11-10T00:00:00Z",
-      "url": "https://doi.org/10.1186/s13567-026-01865-0",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Biosecurity is widely recognized as a cornerstone of disease prevention and animal health management. Organic, extensive and small-scale farming systems face several challenges related to biosecurity that are different to more conventional farming settings. This study investigates how farmers, veterinarians and advisors across six European countries view standard biosecurity measures, their effectiveness and their relationship with animal welfare in alternative farms. On the basis of survey data from 243 respondents, we found high awareness of biosecurity but significant concerns about the practicality and suitability of s",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Biosecurity is widely recognized as a cornerstone of disease prevention and animal health management. Organic, extensive and small-scale farming systems face several challenges related to biosecurity that are different to more conventional farming settings. This study investigates how farmers, veterinarians and advisors across six European countries view standard biosecurity measures, their effectiveness and their relationship with animal welfare in alternative farms. On the basis of survey data from 243 respondents, we found high awareness of biosecurity but significant concerns about the practicality and suitability of standardized measures in non-intensive settings. Alternative farmers prioritized natural behaviours and outdoor access, whereas veterinarians emphasized disease prevention, revealing different understandings of welfare-health interactions. Consistently, farmers attributed significantly greater importance to welfare dimensions related to natural living, freedom of movement and species-specific behaviours than veterinarians and advisors did. The respondents also expressed concerns about restrictive control measures, including bans on outdoor farming and compulsory culling, which they viewed as potentially undermining their values and the overall farming resilience. These findings highlight the need for policy frameworks that are both scientifically robust and adaptable to diverse farming realities.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6369,13 +6363,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 12,
+      "count": 11,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 14,
+      "count": 15,
       "ok": true
     },
     {
@@ -6393,7 +6387,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
+      "count": 9,
       "ok": true
     },
     {
@@ -6429,14 +6423,14 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6455,20 +6449,12 @@
     {
       "source": "Crossref: human wildlife conflict",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "id": "4988d344ac3055337dba"
   }
 }

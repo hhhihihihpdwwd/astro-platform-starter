@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:51:55.785464Z",
+  "generated_at": "2026-12-20T06:11:09.198778Z",
   "articles": [
     {
       "id": "8e3c20ce41eab4980eff",
@@ -5988,10 +5988,10 @@
     },
     {
       "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - Geo.de",
+      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
       "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! Geo.de",
+      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6287,21 +6287,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "a35a86f4503719ecca32",
-      "title": "Distance- and Threshold-Conditioned Associations of Ecosystem Multifunctionality with Climate, Soil Moisture, and Biodiversity in Northwestern China's <i>Populus euphratica</i> Forests.",
-      "date": "2026-11-11T00:00:00Z",
-      "url": "https://doi.org/10.3390/plants15223512",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Modellierung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Dryland riparian forests depend on river-derived water in arid landscapes, but the relative associations of regional climate, local soil moisture, and biodiversity with ecosystem multifunctionality (EMF) remain uncertain. We analysed data from 516 plots in Populus euphratica forests across northwestern China. EMF was quantified from eight vegetation and soil attributes using averaging and multi-threshold approaches. We combined species richness, Rao's quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial l",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "forests across northwestern China. EMF was quantified from eight vegetation and soil attributes using averaging and multi-threshold approaches. We combined species richness, Rao's quadratic entropy, community-weighted trait axes, climate principal components, and soil principal components in mixed-effects models, hierarchical partitioning and partial least-squares path models. EMF declined from near- to far-riparian plots, whereas soil water content did not differ significantly among distance bands. Hydroclimatic stress was negatively associated with EMF, especially in far-riparian plots and at higher thresholds, while soil moisture was positively associated mainly at low-to-intermediate thresholds. The relative explanatory contributions of biodiversity varied across riparian positions and predefined functional thresholds: RaoQ contributed most near rivers at lower thresholds, species richness was more important at intermediate and far positions, and community-weighted traits became prominent under selected high-threshold conditions. Species richness and community-weighted trait axes also changed with riparian distance, whereas RaoQ was comparatively stable. In the PLS-PMs, modelled direct abiotic associations were generally stronger than indirect associations involving biodiversity. Given the observational study design and correlational analyses, these findings indicate context-dependent associations among climate, soil moisture, biodiversity and ecosystem multifunctionality rather than causal relationships.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6332,6 +6317,24 @@
         "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
       ],
       "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "470d5290e0403ffd1302",
+      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
+      "date": "2026-07-07T00:00:00Z",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
+      "source": "PNAS Nexus",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
+        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
+        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
+      ],
+      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6387,19 +6390,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 9,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 38,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 42,
+      "count": 41,
       "ok": true
     },
     {
@@ -6411,14 +6414,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6429,8 +6432,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6447,7 +6450,19 @@
   ],
   "failures": [
     {
-      "source": "Crossref: human wildlife conflict",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: marine mammal conservation",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

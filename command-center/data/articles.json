@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T12:12:40.186754Z",
+  "generated_at": "2026-12-20T17:29:05.097141Z",
   "articles": [
+    {
+      "id": "732f5df8ac6a019c5a55",
+      "title": "Mit Natur- und Artenschutz verträglich: Gegen die Mountainbike-Strecke in Rheinfelden spricht kaum etwas - Südkurier",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWHRhOFlGWWs5MlhwcGxMcVBCRVJodjF3QTh6TWJxVEhzUzczTlA3dWFTMlZCcEkwS3BwbVl3U0hnbFEzb3BPdFZQbS1QdnV1WFFYQTl1VkFUQktsQmJZdXpqcmd4SU9YU1ByX1Q1TFVkWGowUzhfU3Vhekl4dzRFbTR0a3NjVXNKMlIyWFlJSHZ6dzNKMVpFSmkybGdySUJsYlJuaW9RbmEtalZUblRZVVc5RDB2QUwyY2hrLXc2aGMyRWhjZzlTWFE3d1ZTRkY2bjZPc0ZEX1Via0xZVW5DUGFoZw?oc=5",
+      "date": "2026-12-20T11:41:00Z",
+      "summary": "Mit Natur- und Artenschutz verträglich: Gegen die Mountainbike-Strecke in Rheinfelden spricht kaum etwas Südkurier",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "cb1c24bf9e71e6609369",
       "title": "Ancient woodland purchase expands nature reserve",
@@ -6254,21 +6263,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "f8f75f8e7795852e5ecd",
-      "title": "Circulation of Crimean-Congo Hemorrhagic Fever Virus at the Domestic-Wildlife Interface of the Mnisi Community, Mpumalanga Province, South Africa.",
-      "date": "2026-11-11T00:00:00Z",
-      "url": "https://doi.org/10.1177/15303667261501729",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Background Crimean-Congo hemorrhagic fever (CCHF) is caused by an arthropod-borne virus, Crimean-Congo hemorrhagic fever virus (CCHFV), which can infect a wide range of species, including humans, and is endemic in domestic and wild animals in Africa. Materials and methods Sera were collected from livestock (cattle n = 423, goats n = 167), companion animals (dogs n = 152), and wild animals (impala antelope n = 182) in the Mnisi community (Mpumalanga Province, South Africa), an area characterized by frequent interactions between humans and animals susceptible to CCHFV infection. The presence of CCHFV-specifc antibodies was d",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "BACKGROUND: Crimean-Congo hemorrhagic fever (CCHF) is caused by an arthropod-borne virus, Crimean-Congo hemorrhagic fever virus (CCHFV), which can infect a wide range of species, including humans, and is endemic in domestic and wild animals in Africa. MATERIALS AND METHODS: Sera were collected from livestock (cattle n = 423, goats n = 167), companion animals (dogs n = 152), and wild animals (impala antelope n = 182) in the Mnisi community (Mpumalanga Province, South Africa), an area characterized by frequent interactions between humans and animals susceptible to CCHFV infection. The presence of CCHFV-specifc antibodies was determined using a commercial double antigen enzyme-immunosorbent assay. RESULTS: CCHF-specific antibodies were detected in a high proportion of sera from domestic ruminants (72.8% cattle, 95% confidence interval [CI]: 68.3-77.0; 21.6% goats, 95% CI: 15.6-28.6), whereas all sera from impala antelope and dogs tested negative. CONCLUSIONS: CCHFV seroprevalence in domestic ruminants is high, confirming widespread exposure to CCHFV in the Mnisi community and highlighting the potential risk of transmission to humans, particularly cattle herders.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "393e2c76c279093a8c6e",
       "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
       "date": "2026-11-05T00:00:00Z",
@@ -6354,7 +6348,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 14,
       "ok": true
     },
     {
@@ -6378,7 +6372,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 59,
+      "count": 39,
       "ok": true
     },
     {
@@ -6396,8 +6390,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -6414,8 +6408,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6430,7 +6424,16 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: human wildlife conflict",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

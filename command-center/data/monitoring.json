@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T12:13:07.078677Z",
-  "last_successful_at": "2026-12-20T12:13:07.078677Z",
+  "checked_at": "2026-12-20T17:29:16.008069Z",
+  "last_successful_at": "2026-12-20T17:29:16.008069Z",
   "articles": [
+    {
+      "id": "7eb803d590391c24ab75",
+      "title": "IFAW and the moratorium on commercial whaling - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMkJHR2JhVEdoZnNiUEh5QmhHLVZtX2FsT0xIM2hvRmhsNGlzclZjbXlvVmMwR1ZURUJ2UEd6UzkzVTE2Y0NydjdXMmJiUFhvcHcxTjlQYkx1LWpQOTJqR2o5T2pVZVJwZ1dxdEJfMmlOUDhfNzRn?oc=5",
+      "date": "2026-12-20T06:19:08Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "887cedf59899a19e0b9a",
       "title": "The dangerous bushfire emergency gap Australia isn't talking about - International Fund for Animal Welfare | IFAW",
@@ -42,10 +61,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "bea4e620ea97fd09a759",
+      "id": "933360948aab17d56c6e",
       "title": "10 wildlife protection milestones of 2026 - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZHBOaS1VaGE3UlRMZkliaHBueXRfaG1sSXpuZC1EaFY5Nzc2dF8wU1B3dkZlRDhaZTY1YWVLeU5rR0pEVmRSQWlMZkJmVGtLcWFVa2xmWFRGbk1DQVNrR2VONG1NREVlWVdoMk9KaThaRUhpS3V6NmVvOGdHbnNSV2FIM1A?oc=5",
-      "date": "2026-12-18T10:07:23Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQ2V2X0padnBFbmpnZmxYbDE5b2xUVW92Znc4cHJIbUdkUktKMlJpcW5DWUx4b0RHR0E4OXIydWtBY2FDSVFPQjdMNlFRaG9LQTdxUDRMUkVNUG1oUzA4NHY2Q2NKVzk0NHVudGVTQklGLVFLdFE?oc=5",
+      "date": "2026-12-18T12:45:21Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1761,18 +1780,18 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 33
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 7
+      "count": 5
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
@@ -1785,11 +1804,6 @@
       "count": 1
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

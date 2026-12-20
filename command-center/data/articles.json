@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T17:29:05.097141Z",
+  "generated_at": "2026-12-20T20:43:00.379425Z",
   "articles": [
     {
       "id": "732f5df8ac6a019c5a55",
@@ -6372,13 +6372,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 38,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 40,
+      "count": 41,
       "ok": true
     },
     {
@@ -6396,8 +6396,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6408,8 +6408,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6430,7 +6430,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Crossref: wildlife rescue",
+      "source": "Crossref: marine mammal conservation",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

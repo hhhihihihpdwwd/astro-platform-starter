@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T17:29:16.008069Z",
-  "last_successful_at": "2026-12-20T17:29:16.008069Z",
+  "checked_at": "2026-12-20T20:43:16.839524Z",
+  "last_successful_at": "2026-12-20T20:43:16.839524Z",
   "articles": [
     {
       "id": "7eb803d590391c24ab75",
@@ -65,6 +65,25 @@
       "title": "10 wildlife protection milestones of 2026 - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQ2V2X0padnBFbmpnZmxYbDE5b2xUVW92Znc4cHJIbUdkUktKMlJpcW5DWUx4b0RHR0E4OXIydWtBY2FDSVFPQjdMNlFRaG9LQTdxUDRMUkVNUG1oUzA4NHY2Q2NKVzk0NHVudGVTQklGLVFLdFE?oc=5",
       "date": "2026-12-18T12:45:21Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "22c9fab62631dd2ce0ba",
+      "title": "10 milestones for wildlife protection in 2026 - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZHBOaS1VaGE3UlRMZkliaHBueXRfaG1sSXpuZC1EaFY5Nzc2dF8wU1B3dkZlRDhaZTY1YWVLeU5rR0pEVmRSQWlMZkJmVGtLcWFVa2xmWFRGbk1DQVNrR2VONG1NREVlWVdoMk9KaThaRUhpS3V6NmVvOGdHbnNSV2FIM1A?oc=5",
+      "date": "2026-12-18T10:07:23Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1781,7 +1800,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 33
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T06:11:22.525637Z",
-  "last_successful_at": "2026-12-20T06:11:22.525637Z",
+  "checked_at": "2026-12-20T12:13:07.078677Z",
+  "last_successful_at": "2026-12-20T12:13:07.078677Z",
   "articles": [
     {
       "id": "887cedf59899a19e0b9a",
@@ -1761,8 +1761,8 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": true,
-      "count": 34
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -1785,6 +1785,11 @@
       "count": 1
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW · internationale offizielle Pressemitteilungen",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

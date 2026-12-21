@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T20:43:00.379425Z",
+  "generated_at": "2026-12-21T00:21:49.327182Z",
   "articles": [
     {
       "id": "732f5df8ac6a019c5a55",
@@ -264,15 +264,6 @@
       "kind": "media"
     },
     {
-      "id": "23491860f689b515f7b6",
-      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclp2cVd1ZVNPV3Y5eGxDcG5RZ0FNVFpzWTZoSWYtS0cyLWMzeHJEVEtrVXQzcnVYZEVlaHBZTXd3TXJTRFRXb3BabWFCaFlFNThiNlhzUTI3VEwzUDRvSkZHTzV0SzE3Njh0RHNOejV3eHNkUTUwNDJ4QnNoaW9QSUd0RlRQc1VIa2UwVmlWbGNteVFSR2JtR2N3?oc=5",
-      "date": "2026-12-18T01:07:33Z",
-      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "8f7edfa00a80ba940e21",
       "title": "High variability in male blubber testosterone on a humpback whale breeding ground: Insights from long-term monitoring.",
       "date": "2026-12-18T00:00:00Z",
@@ -311,6 +302,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
       "date": "2026-12-17T21:02:24Z",
       "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "1680abf265246e7a207c",
+      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
+      "date": "2026-12-17T20:47:36Z",
+      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -6263,21 +6263,6 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "393e2c76c279093a8c6e",
-      "title": "Influence of prey dynamics on the spatial distribution of a selective batch-feeding baleen whale (Balaenoptera ricei) in an oligotrophic marine ecosystem.",
-      "date": "2026-11-05T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108534",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Understanding how prey dynamics influence the spatial ecology of vulnerable marine predators is crucial for conservation management, particularly for highly selective species with narrow trophic niches. The Rice's whale (Balaenoptera ricei) is listed as Critically Endangered on the IUCN Red List of Threatened Species and Endangered under the US Endangered Species Act. It is the only baleen whale species endemic to the Gulf of America with its known habitat restricted to the outer continental shelf and shelf-break waters. Although the distribution of Rice's whales has been linked to abiotic conditions, the influence of prey",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Understanding how prey dynamics influence the spatial ecology of vulnerable marine predators is crucial for conservation management, particularly for highly selective species with narrow trophic niches. The Rice's whale (Balaenoptera ricei) is listed as Critically Endangered on the IUCN Red List of Threatened Species and Endangered under the US Endangered Species Act. It is the only baleen whale species endemic to the Gulf of America with its known habitat restricted to the outer continental shelf and shelf-break waters. Although the distribution of Rice's whales has been linked to abiotic conditions, the influence of prey",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
       "id": "23ec1f9ef732107e9abf",
       "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
       "date": "2026-10-29T00:00:00Z",
@@ -6311,6 +6296,24 @@
         "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
       ],
       "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "5e6a2eb15c9412692a28",
+      "title": "Ship strikes of fin whales in the north-east atlantic: identifying hotspots and simulating mitigation measures",
+      "date": "2026-03-02T00:00:00Z",
+      "url": "https://doi.org/10.1007/s10531-026-03262-7",
+      "source": "Biodiversity and Conservation",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Studie untersucht Kollisionsrisiken für Finnwale im Nordostatlantik und simuliert unterschiedliche Möglichkeiten, diese Risiken zu verringern. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wo treten im Nordostatlantik besonders hohe Risiken für Kollisionen zwischen Finnwalen und Schiffen auf?",
+        "Vorgehen: Die Veröffentlichung identifiziert räumliche Risikoschwerpunkte und vergleicht modellierte Möglichkeiten, das Kollisionsrisiko zu verringern.",
+        "Einordnung: Für die Pressearbeit wäre die Verbindung von Meeresarten-Schutz und konkreten Schifffahrtsmaßnahmen relevant. Regionale Übertragbarkeit und Modellannahmen müssen im Original geprüft werden."
+      ],
+      "abstract_source_text": "Large whales are likely the marine megafauna most at risk from vessel collisions. However, studies often identify areas of greatest risk by calculating two-dimensional overlap metrics, overlooking vertical overlap in the three-dimensional water column. This study quantifies collision risk for fin whales in the north-east Atlantic by including dynamic parameters in collision risk models and simulates potential mitigation measures. Dive profiles of 21 fin whales instrumented with time-depth recorders in the Azores were used to estimate the proportion of time spent within reach of vessel draughts across the north-east Atlantic. Fin whales were at greater vertical risk at night, with a median dive depth of 5 m compared to 12 m during daylight hours. When dive depths (vertical risk) was integrated into spatio-temporal variation of vessel characteristics and animal distribution, 972 (796–1200 when incorporating uncertainty in animal density estimates) collisions were estimated to occur annually, of which 641 (525–791) were likely to be fatal – when assuming no avoidance response. This is well above the estimated sustainable potential biological removal level of 131 individuals a year in this region. Simulation of potential mitigation measures indicated that re-routeing shipping lanes may be largely infeasible, whereas vessel slowdowns may be more practical and effective to minimize population-level impacts to a vulnerable species. However, how such measures would be accepted by the shipping industry remains to be seen. These findings provide a quantitative assessment of ship-strike risk and inform mitigation methods, providing an invaluable basis for discussions with environmental managers and maritime authorities.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6372,7 +6375,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 57,
       "ok": true
     },
     {
@@ -6390,14 +6393,14 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6424,20 +6427,11 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: human wildlife conflict",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: marine mammal conservation",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-20",
-    "id": "4988d344ac3055337dba"
+    "date": "2026-12-21",
+    "id": "13d89b552354f7d73d42"
   }
 }

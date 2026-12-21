@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T16:08:58.285967Z",
-  "last_successful_at": "2026-12-21T16:08:58.285967Z",
+  "checked_at": "2026-12-21T22:59:39.016314Z",
+  "last_successful_at": "2026-12-21T22:59:39.016314Z",
   "articles": [
+    {
+      "id": "87466528ee5dd8e328ae",
+      "title": "Wild animals are not Christmas gifts, charities warn - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53aldrbjNXZmhFcUhkdTBCX1NhQlo1eXZnRUdiWlhNU3ZKU0lsbnU1ZVp4TXQ1UDlBemhxUmlfY214SzlNMXZ0cWFXa0NzMElDdTNkMXh6dUVaX2tLcHZmeWZ0NmxLRmhGSG9yaFpoR3NOblVDMGVwU1VMaw?oc=5",
+      "date": "2026-12-21T18:00:51Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "e5b2304ad0204b0e0fa4",
+      "title": "African wild dogs and connected landscapes - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jYkIwN25hdXVsRG05bzI0OFZfeHozMUVjRk4tY3J2aDc0N3dPay1jSmdqeThkRFdhcW11TDdOakNnV3NxWnNmSXhaNDZzZ29kdmxKakR5R000RnN6Xy1CQm5tVXA3Mm5odnZ6NEdUSk94UktjNDhMcDd1bjZidw?oc=5",
+      "date": "2026-12-21T09:10:08Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "7eb803d590391c24ab75",
       "title": "IFAW and the moratorium on commercial whaling - International Fund for Animal Welfare | IFAW",
@@ -102,7 +140,7 @@
       "id": "e8b685371977b11a939d",
       "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk8yWGFyZE5vcWl1ZGhiMFlXenc0Q1Z2VWJYQzB1c3R1MWVac05ydmJSTTh3cllMWEpkYjNwakNqUDlZYS1weS1VNWdfNkFzU2NiRXdoWERJU0VLVkdLcHQ0V0JlUDhYR0VsX2pjNV93aEgxNlppelhSa2NyZW1WNFVXVWtJUVdkS2dvekZiTQ?oc=5",
-      "date": "2026-12-18T01:18:45Z",
+      "date": "2026-12-18T01:21:05Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1708,25 +1746,6 @@
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
-    },
-    {
-      "id": "8bb90eebbb8defeb8ca6",
-      "title": "A rescued rhino calf grows stronger in India - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95NXZoVE94SlFfZFpFSTNsNlMyUENmSno5ZkY5SE9QVDBpSWlac0pDRnNIeURoeWQ3Y1Z3Y3cwUml5ZEpQdE1DM1pGWklRQmVjSmU2QWwzbDV4MHdWVDNJemtlYVdDNHF0cVhLdVk5d2lDYzZsQVln?oc=5",
-      "date": "2026-11-05T16:13:17Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
     }
   ],
   "profiles": [
@@ -1799,23 +1818,23 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
@@ -1823,11 +1842,6 @@
       "count": 1
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

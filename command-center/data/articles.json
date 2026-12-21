@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T16:08:30.058105Z",
+  "generated_at": "2026-12-21T22:59:19.190438Z",
   "articles": [
+    {
+      "id": "3eb58900caca67bcb754",
+      "title": "Caribbean fish conservation must look beyond reefs (commentary)",
+      "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+      "date": "2026-12-21T21:54:50Z",
+      "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "427c5d9b962805daf459",
+      "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+      "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+      "date": "2026-12-21T21:03:42Z",
+      "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6d54b425920ec79cd903",
+      "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+      "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+      "date": "2026-12-21T18:53:54Z",
+      "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "595f3b7fa38152b754e2",
+      "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+      "date": "2026-12-21T18:30:41Z",
+      "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces. But the fact that the countries most…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "f201bc5276cd557c994b",
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "date": "2026-12-21T16:32:03Z",
+      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "bcefac04ca29aad552de",
+      "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+      "date": "2026-12-21T16:00:39Z",
+      "summary": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects A rewilding company that once owned three Highland estates has told its scientific staff they could be laid off amid…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "501964fe1855743b37a4",
       "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
@@ -45,6 +99,15 @@
       "date": "2026-12-21T10:00:33Z",
       "summary": "Pollution, poor water quality and low flows have left native species at severe risk of extinction A 10-year plan with a little less fanfare than Andy Burnham’s is to be rolled out across England’s rivers and streams in an attempt to rescue severely…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "9e31b4604fad918b3a63",
+      "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+      "url": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
+      "date": "2026-12-21T07:00:44Z",
+      "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village…",
+      "source": "Mongabay – Conservation News",
       "kind": "media"
     },
     {
@@ -171,6 +234,15 @@
       "date": "2026-12-19T09:56:31Z",
       "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-19T08:00:00Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1242,15 +1314,6 @@
       "date": "2026-12-12T06:00:33Z",
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-12T01:12:51Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6173,39 +6236,6 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "0236b8747d6f702c1867",
-      "title": "From Multidimensional Biodiversity Patterns to Conservation Features in Systematic Conservation Planning.",
-      "date": "2026-11-14T00:00:00Z",
-      "url": "https://doi.org/10.1111/1749-4877.70243",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Systematic conservation planning (SCP) provides a rigorous framework for addressing conservation prioritization by combining explicit objectives, conservation features, representation targets, costs, and implementation constraints. In this article, we advocate incorporating multidimensional indices into the determination of planning-unit weights or soft penalties. Rather than directly treating the spatial patterns of multidimensional biodiversity as features within the SCP framework, this approach ensures that areas with high local genetic, phylogenetic, or functional diversity values are explicitly favored among solutions",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Systematic conservation planning (SCP) provides a rigorous framework for addressing conservation prioritization by combining explicit objectives, conservation features, representation targets, costs, and implementation constraints. In this article, we advocate incorporating multidimensional indices into the determination of planning-unit weights or soft penalties. Rather than directly treating the spatial patterns of multidimensional biodiversity as features within the SCP framework, this approach ensures that areas with high local genetic, phylogenetic, or functional diversity values are explicitly favored among solutions achieving comparable species targets.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "ea32354488f67c069685",
-      "title": "More Than 3,000 Tarantulas Were Found Hidden in Socks During a Major Wildlife Trafficking Bust at an Airport in Lima, Peru - Smithsonian Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNanU3UGpmbGhtclRkUjRSZWUzenVRb01PYkQxb3pXaFUwSGNoM2lLMWthcHFEUm1UdDcyNHZITEZzMkZGaWdZZC1lN2VGcWJPVkJwZ01Ld0xYWFRZdU9LckV5aGlBbVRfQURwRW5jeGhEdlRKNnZKc2E0MzJLaE9nWTZ5WF9GZFNzMndyVHZndHJrc1M5V3J6VHpxS1FySWk1djUyd19KUll6LVpJSHNEdWdrT25nNWNMdm83QlJHUm9WdEhkLW1GcW1td1czRThITV9HaGxURW9CQlBXMlUyZi05NVBzWDM5QlVJTnhoaHczTU1DcVI0dldRNTBnTWMtbHpn?oc=5",
-      "date": "2026-11-13T08:00:00Z",
-      "summary": "More Than 3,000 Tarantulas Were Found Hidden in Socks During a Major Wildlife Trafficking Bust at an Airport in Lima, Peru Smithsonian Magazine",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "7e524520cb0e03646435",
-      "title": "Sozialer Kipppunkt: Bestandsrückgang bei Elefanten erreicht kritische Schwelle - Spektrum der Wissenschaft",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZW1pY1pwaktvaUNEY3JaNS1jTF80RW1HMUlkcHJicjRQSER0aVRGQWtJWEpwempBb2VIMVJBbmlodzlOenJZWHZYMkVHU1RQQm9hbFhDbVBRVnJfMmR1ajFESEZidXNlMjJDNVF6d2JtM0JBR2tGVXlyaEVjalQ2SXAyZXk1MFNy?oc=5",
-      "date": "2026-11-13T08:00:00Z",
-      "summary": "Sozialer Kipppunkt: Bestandsrückgang bei Elefanten erreicht kritische Schwelle Spektrum der Wissenschaft",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6221,45 +6251,6 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "d98531e9b7f0f734391c",
-      "title": "Biodiversity of mosquito fauna (Diptera: Culicidae) associated with bromeliads in Atlantic Forest fragments in the state of Sergipe, Brazil.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.actatropica.2026.108397",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The Culicidae exhibits broad taxonomic diversity and significant ecological importance, especially in phytotelm habitats provided by bromeliads. This study investigated the diversity of mosquitoes associated with bromeliads in two Atlantic Forest fragments in Sergipe State, northeastern Brazil: the Morro do Urubu Environmental Protection Area (Morro do Urubu APA), a more disturbed site, and the Mata do Crasto Private Natural Heritage Reserve (Mata do Crasto RPPN), a more preserved area. Collections were carried out during the rainy season and included 26 groups of epiphytic and terrestrial bromeliads. A total of 2,400 spec",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The Culicidae exhibits broad taxonomic diversity and significant ecological importance, especially in phytotelm habitats provided by bromeliads. This study investigated the diversity of mosquitoes associated with bromeliads in two Atlantic Forest fragments in Sergipe State, northeastern Brazil: the Morro do Urubu Environmental Protection Area (Morro do Urubu APA), a more disturbed site, and the Mata do Crasto Private Natural Heritage Reserve (Mata do Crasto RPPN), a more preserved area. Collections were carried out during the rainy season and included 26 groups of epiphytic and terrestrial bromeliads. A total of 2,400 specimens belonging to 21 species were identified, of which 14 represent new records for Sergipe and three likely correspond to species new to science. The genus Culex was the most abundant, particularly the subgenus Microculex, which occurred prominently in both areas, indicating ecological plasticity. Anopheles (Kerteszia) bellator, a potential vector of bromeliad malaria, was recorded for the first time in the state. Sampling was considered sufficient in the APA, whereas the RPPN indicated potential for additional records. Temperature influenced species abundance and richness, highlighting the importance of environmental heterogeneity in structuring mosquito communities. The results indicate that the more disturbed site concentrated species adapted to altered environments, such as Culex pleuristriatus and Aedes albopictus. In contrast, the better-preserved site exhibited greater diversity, including rare and specialized species. These patterns demonstrate that anthropogenic disturbance negatively affects mosquito richness and diversity, favoring opportunistic species.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "778837c1d56f83b352fa",
-      "title": "Exploring Text-Guided Wildlife Counting in Aerial Imagery Without Additional Training.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.3390/ani16223596",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Reliable wildlife counts support population assessment and conservation planning, while aerial imagery enables surveys over large or inaccessible areas. Most automated counting systems are developed for predefined animal categories and require retraining when targets change. Text-guided zero-shot counting offers a flexible alternative by specifying the target through language without category-specific retraining, but how such methods transfer to aerial wildlife imagery remains underexplored. Existing aerial animal datasets vary widely in tasks, categories, environments, resolution, and acquisition conditions, making consis",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Reliable wildlife counts support population assessment and conservation planning, while aerial imagery enables surveys over large or inaccessible areas. Most automated counting systems are developed for predefined animal categories and require retraining when targets change. Text-guided zero-shot counting offers a flexible alternative by specifying the target through language without category-specific retraining, but how such methods transfer to aerial wildlife imagery remains underexplored. Existing aerial animal datasets vary widely in tasks, categories, environments, resolution, and acquisition conditions, making consistent evaluation difficult. We therefore construct WZSC-5K by consolidating, cleaning, and harmonizing existing resources into a standardized 5000-image benchmark covering 28 animal categories. Existing zero-shot counters developed on natural images face challenges on the aerial wildlife imagery represented in WZSC-5K. Small targets and cluttered backgrounds complicate spatial localization, while top-down views can weaken the correspondence between generic text concepts and animal appearance. We therefore develop a training-free adaptation that uses spatial correspondence from a frozen vision foundation model to improve spatial coherence and incorporates aerial context to improve visual-text alignment. Without additional aerial-domain training, the proposed method reduces MAE and RMSE by 13.82% and 5.35% relative to the baseline model, demonstrating improved transfer under the standardized WZSC-5K evaluation setting.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "c80c6e00d535316b4f5b",
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-12T21:00:00Z",
-      "summary": "China: climate saviour or global villain?",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
       "id": "a6ee0eaa5091671684d0",
       "title": "Old but cool: Historic masonry seawalls provide thermal benefits for marine wildlife along urbanised coasts.",
       "date": "2026-11-11T00:00:00Z",
@@ -6273,24 +6264,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes among historic masonry seawalls, modern concrete infrastructure and natural rock at four UK study sites. Differences in the richness and abundance of canopy-forming species with surface-cooling effects were also quantified to assess the potential contribution of biological cover to thermal conditions on each substrate. Natural rock exhibited the lowest mean external surface temperatures across the study sites. Historic masonry surfaces were consistently cooler than concrete, except at one location, where elevated surface temperatures were associated with extensive colonisation by the black lichen Hydropunctaria maura. Crevices in historic masonry and natural rock provided thermal buffering relative to exposed surfaces, creating greater spatial heterogeneity in thermal conditions than on topographically uniform concrete infrastructure. Historic masonry walls also supported a significantly greater abundance of canopy-forming organisms than the concrete walls at each site. Our findings indicate that historic masonry shares thermally beneficial characteristics with natural rock that are largely absent from modern concrete infrastructure, extending our understanding of the ecological benefits provided by heritage assets along urbanised coasts.",
       "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "23ec1f9ef732107e9abf",
-      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
-      "date": "2026-10-29T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70388",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
-        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
-        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
-      ],
-      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6303,8 +6276,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -6333,7 +6306,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 15,
+      "count": 16,
       "ok": true
     },
     {
@@ -6351,7 +6324,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 57,
+      "count": 36,
       "ok": true
     },
     {
@@ -6387,8 +6360,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 3,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6405,8 +6378,8 @@
   ],
   "failures": [
     {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 500: Server Error"
+      "source": "EU-Kommission – Nachrichten",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "events": [],

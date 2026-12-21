@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:16:24.081418Z",
-  "last_successful_at": "2026-12-21T06:16:24.081418Z",
+  "checked_at": "2026-12-21T16:08:58.285967Z",
+  "last_successful_at": "2026-12-21T16:08:58.285967Z",
   "articles": [
     {
       "id": "7eb803d590391c24ab75",
@@ -1799,18 +1799,18 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": true,
-      "count": 32
-    },
-    {
-      "name": "IFAW · deutscher Medienmarkt",
       "ok": false,
       "count": 0
     },
     {
+      "name": "IFAW · deutscher Medienmarkt",
+      "ok": true,
+      "count": 9
+    },
+    {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
@@ -1825,7 +1825,7 @@
   ],
   "failures": [
     {
-      "source": "IFAW · deutscher Medienmarkt",
+      "source": "IFAW · internationale offizielle Pressemitteilungen",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T06:15:58.189958Z",
+  "generated_at": "2026-12-21T16:08:30.058105Z",
   "articles": [
+    {
+      "id": "501964fe1855743b37a4",
+      "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+      "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+      "date": "2026-12-21T13:00:36Z",
+      "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "cadc80b404a894c79885",
+      "title": "Bürger-Ideen für ein Neubaugebiet in Fröndenberg Starkregen, Erschließung und Artenschutz - Hellweger Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNenE1VUdBa2R0SFF6Y3gxZTdPRlExd1YzNFlNLWRiR0l5VGxfQ2xDeVAwRXpkMUE4TElXbU5MQk5HdEdNY0NNOVAwMExIZnJOMGNROGJNazl5d2xvLU5YLXloOURVR3MycVFsbUlFdkZqc0h0ZGF0WGpKaGxZMzFqMUpqNlJ5YTl3ZDh5WFpZTjRWUXZJcEdNNVh6MU9lWnVDRW52SmZqWjFkT05jakIxUE9hZ3F3R1ZNeDVBYmIyQkNPXzc3VVhSbkhQQ2taZ29NSjNVcWFCeEU5T24yZm90NW5IdDVWWFI4VDFTSg?oc=5",
+      "date": "2026-12-21T12:21:00Z",
+      "summary": "Bürger-Ideen für ein Neubaugebiet in Fröndenberg Starkregen, Erschließung und Artenschutz Hellweger Anzeiger",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "9c281ffc58388635bd4d",
+      "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+      "date": "2026-12-21T12:00:35Z",
+      "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke on the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "6342d4963114d49f776a",
+      "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+      "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+      "date": "2026-12-21T11:00:34Z",
+      "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "cd46f1734c883860c7f6",
+      "title": "England’s rivers to get 10-year plan to save endangered salmon",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
+      "date": "2026-12-21T10:00:33Z",
+      "summary": "Pollution, poor water quality and low flows have left native species at severe risk of extinction A 10-year plan with a little less fanfare than Andy Burnham’s is to be rolled out across England’s rivers and streams in an attempt to rescue severely…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "0759094c553badba7d32",
       "title": "In memoriam: 94 lives devoted to nature",
@@ -9,6 +54,15 @@
       "date": "2026-12-21T01:36:55Z",
       "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "91b24b61846f6dddc3ca",
+      "title": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo - Perth Zoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUgzc09lZDRoOFBXbFZZbXRaTk5XQUlKc082MW9abzlYaHg1YXBweUFFZG1WT3VWNndZZWRaVy0zdFNNaWZ4c3ZnbkVGUlVHRFdfeUdtdGowTC0tRGhQdWp4NTB2WVJ1UHY5RWVzcWN1ZlJZbE1ycmd1SVRzbmJZYWhHc1JvcmMxV0xQZVhKWU9sQVdKZ3MtS0xxdTkyOXhfTzZ3MWJJcW05Wl8zQk9RVUt3?oc=5",
+      "date": "2026-12-20T22:58:44Z",
+      "summary": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo Perth Zoo",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -36,15 +90,6 @@
       "date": "2026-12-20T06:00:59Z",
       "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "91b24b61846f6dddc3ca",
-      "title": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo - Perth Zoo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUgzc09lZDRoOFBXbFZZbXRaTk5XQUlKc082MW9abzlYaHg1YXBweUFFZG1WT3VWNndZZWRaVy0zdFNNaWZ4c3ZnbkVGUlVHRFdfeUdtdGowTC0tRGhQdWp4NTB2WVJ1UHY5RWVzcWN1ZlJZbE1ycmd1SVRzbmJZYWhHc1JvcmMxV0xQZVhKWU9sQVdKZ3MtS0xxdTkyOXhfTzZ3MWJJcW05Wl8zQk9RVUt3?oc=5",
-      "date": "2026-12-20T05:11:51Z",
-      "summary": "Rare reptiles rescued from the illegal wildlife trade find home at Perth Zoo Perth Zoo",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -273,6 +318,15 @@
       "kind": "media"
     },
     {
+      "id": "e8b685371977b11a939d",
+      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk8yWGFyZE5vcWl1ZGhiMFlXenc0Q1Z2VWJYQzB1c3R1MWVac05ydmJSTTh3cllMWEpkYjNwakNqUDlZYS1weS1VNWdfNkFzU2NiRXdoWERJU0VLVkdLcHQ0V0JlUDhYR0VsX2pjNV93aEgxNlppelhSa2NyZW1WNFVXVWtJUVdkS2dvekZiTQ?oc=5",
+      "date": "2026-12-18T01:21:05Z",
+      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "8f7edfa00a80ba940e21",
       "title": "High variability in male blubber testosterone on a humpback whale breeding ground: Insights from long-term monitoring.",
       "date": "2026-12-18T00:00:00Z",
@@ -311,15 +365,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
       "date": "2026-12-17T21:02:24Z",
       "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "1680abf265246e7a207c",
-      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
-      "date": "2026-12-17T20:47:36Z",
-      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -373,7 +418,7 @@
       "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
       "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
       "date": "2026-12-17T14:02:28Z",
-      "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits…",
+      "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and the costs and benefits of extraction depending…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
     },
@@ -1140,7 +1185,7 @@
       "id": "d9fa024668733e42c0c9",
       "title": "Three sentenced to five years in Odisha wildlife trafficking case - The New Indian Express",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnFSTXlxNzlFaS12TzBNdVFrRHVMaVR6Q2pRb1BtRW0xaXNwaDlLZDdtMUU5eVlsX2RWa01uZ3JxM3VIazNEakt3djdDZGdJVjYyVl9oSGQwakZ2UmRDanM0LUN4NGJGOE1DcW9lbnM1eXdZN0hiQkc0LVJCVGR5aWxqTWdlUWo5cUtneWFkc1NJTDdFYWZJN1I3bGNacU5XOTA2eTc5aWZCenhwREMyaThXRWdEdkJJTjAzWkFud2FmZ9IBzwFBVV95cUxQa2J1UmY2U1FFV3VRSXRnQ1NLLURrNmRNVTJQdFlDdDFYUU90dUFiZm5udDktZG5icENfYWR6T1NWakRDNDZuejlQdjBDNk5jV25WT3V0WmZzTmFyTDYtblRRU2E3cElqR2dITDY0SEI1UzRrVnY1TC1sbWM2R19QUm8yVnVtdTc3Wk14V1Y4VU42bUk2dUtQR2RfNGhVLTNhRUZXQXAtSjFpLU9HamVEQnVuMGk4QUdZOU93NkhqUS1xUE4wNXAzZXVQVDdfcGM?oc=5",
-      "date": "2026-12-13T04:13:38Z",
+      "date": "2026-12-13T08:00:00Z",
       "summary": "Three sentenced to five years in Odisha wildlife trafficking case The New Indian Express",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -1437,15 +1482,6 @@
       "kind": "media"
     },
     {
-      "id": "11dbd7df09fe55a0325b",
-      "title": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 - Humane World for Animals",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkliMkJDMUtpNTF1UWtIUmVfekR5clNaSl9lOW5SaEFjTG94YjdZMXR5dkxrX3dIdkh4c1Bja2s1OEFuUFhlV0dfRFE0a2tKdXJqUGVSbE4tUVZ0OGVLX2hxY0N1NTJJMEdBUlRKNkJwNENfMEk2dXo5OGJ0RXM2aFFIR3NlYzJzWVdXUVJJeGhVZ2ZxOVFDdWljMFFHbzA?oc=5",
-      "date": "2026-12-10T21:33:12Z",
-      "summary": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 Humane World for Animals",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "30051fe0b89b1937dba1",
       "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
       "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
@@ -1596,6 +1632,15 @@
       "date": "2026-12-10T09:48:00Z",
       "summary": "Nationalpark: Eine Million Euro für Artenschutz Dolomitenstadt",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "11dbd7df09fe55a0325b",
+      "title": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 - Humane World for Animals",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkliMkJDMUtpNTF1UWtIUmVfekR5clNaSl9lOW5SaEFjTG94YjdZMXR5dkxrX3dIdkh4c1Bja2s1OEFuUFhlV0dfRFE0a2tKdXJqUGVSbE4tUVZ0OGVLX2hxY0N1NTJJMEdBUlRKNkJwNENfMEk2dXo5OGJ0RXM2aFFIR3NlYzJzWVdXUVJJeGhVZ2ZxOVFDdWljMFFHbzA?oc=5",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "MEPs and EU stakeholders call for stronger action against wildlife trafficking beyond 2027 Humane World for Animals",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6215,48 +6260,6 @@
       "kind": "media"
     },
     {
-      "id": "25a7aa9669cb2a0ff101",
-      "title": "First guidelines on attempts to manipulate the ocean put spotlight on geoengineering industry",
-      "url": "https://www.theguardian.com/environment/2026/nov/12/canada-climate-geoengineering-marine-carbon-credits-biology-ocean-alkalinity-enhancement",
-      "date": "2026-11-12T11:00:47Z",
-      "summary": "Proponents argue ocean carbon removal is necessary to counteract the effects of the climate crisis but critics say more research is needed A cluster of candy cane-striped smoke stacks dots the horizon of Tufts Cove in Nova Scotia, Canada. Deep in…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "b0c35ca92413725a84da",
-      "title": "Vorschau: Unkraut • Kreuzotter, Kammmolch & Co – Im Einsatz für den Artenschutz - ARD Mediathek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44SG1vRXRBeDNXdFp1VjJTR0tvZXc5Q2ZDSERxQmIxcXVrTFp0OUFLOVctQXl4YUFxZFRmMjd1Z082OVpNNGV5RWxIZ3dJUC1KZ01QQWk2ZnFRU2FCRnVwYkJuRFJHYVpNTkkxZ0phU3JDUQ?oc=5",
-      "date": "2026-11-12T04:45:00Z",
-      "summary": "Vorschau: Unkraut • Kreuzotter, Kammmolch & Co – Im Einsatz für den Artenschutz ARD Mediathek",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "4b6239d6940b3ce41dfc",
-      "title": "Exploring <i>Toxoplasma gondii</i> Allelic and Haplotypic Diversity in Wildlife from Panama Using the alt SAG2, GRA6, and Apico Markers.",
-      "date": "2026-11-12T00:00:00Z",
-      "url": "https://doi.org/10.3390/genes17111425",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Background: Panama is recognized as a global biodiversity hotspot; however, little is known about the genetic diversity patterns of Toxoplasma gondii in wildlife. This exploratory study evaluated the allelic and haplotypic diversity of the alt SAG2, GRA6, and Apico markers using wildlife tissue samples; additionally, it compared the genealogical relationships between the identified variants and a defined panel of reference sequences. Methods: Amplicons from each tissue sample and locus collected from 13 wild animals were analyzed using Sanger sequencing. The resulting sequences were then examined using NeighborNet networks",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Background: Panama is recognized as a global biodiversity hotspot; however, little is known about the genetic diversity patterns of Toxoplasma gondii in wildlife. This exploratory study evaluated the allelic and haplotypic diversity of the alt SAG2, GRA6, and Apico markers using wildlife tissue samples; additionally, it compared the genealogical relationships between the identified variants and a defined panel of reference sequences. Methods: Amplicons from each tissue sample and locus collected from 13 wild animals were analyzed using Sanger sequencing. The resulting sequences were then examined using NeighborNet networks and unrooted Neighbor-Joining trees. Results: A total of 162 sequences were generated for each locus. The alt SAG2 variants clustered with reference alleles associated with T. gondii types II and III, whereas GRA6 variants clustered with reference alleles associated with types I, II, and III. The Apico fragment did not separate the type I, II, and III reference sequences. Multiple sequence variants were recovered from several sets of clones derived from the same tissue. Conclusions: The genetic variation detected in Panamanian wildlife comprises a heterogeneous set of T. gondii sequence variants associated with archetypal clonal variants and with sequence variants described in geographically distant regions. These findings suggest that the allelic variation present in the analyzed wildlife is not restricted to the regional context but is part of a broader pattern of T. gondii diversity in the Neotropics.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "7e21b80a3ae2df3b0a2a",
-      "title": "Artenschutz - Laborjournal",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42cmlveC1vMEFnbHdLeHVScHI1Y05HYjFBdk1aQkZqU3NNVVJTX3NkREZpU3k1Z2t3VVhac3F3Mk9DNHFvQXRVUDB1dnQ4ZDVFQV9Db3JiaUlucVJienc?oc=5",
-      "date": "2026-11-11T08:00:00Z",
-      "summary": "Artenschutz Laborjournal",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "a6ee0eaa5091671684d0",
       "title": "Old but cool: Historic masonry seawalls provide thermal benefits for marine wildlife along urbanised coasts.",
       "date": "2026-11-11T00:00:00Z",
@@ -6288,24 +6291,6 @@
       ],
       "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "470d5290e0403ffd1302",
-      "title": "An expanding human footprint drives escalating human–elephant conflict across a transboundary African landscape through 2085",
-      "date": "2026-07-07T00:00:00Z",
-      "url": "https://doi.org/10.1093/pnasnexus/pgag205",
-      "source": "PNAS Nexus",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Arbeit modelliert mögliche künftige Mensch-Elefant-Konflikte in einer grenzüberschreitenden afrikanischen Landschaft unter veränderten Landnutzungsbedingungen. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie verändern menschliche Nutzung, Bevölkerungsentwicklung und Klimafaktoren das Risiko von Mensch-Elefant-Konflikten bis 2085?",
-        "Vorgehen: Die Autorinnen und Autoren verknüpfen Konfliktaufzeichnungen aus einer grenzüberschreitenden Landschaft im südlichen Afrika mit räumlichen Daten und Zukunftsszenarien.",
-        "Einordnung: Laut Studie spielen unter anderem die Ausweitung von Ackerflächen, Bevölkerungswachstum und zunehmende Trockenheit eine wichtige Rolle. Die Projektionen sind keine Vorhersage einzelner Konflikte."
-      ],
-      "abstract_source_text": "Rapid land-use change is compressing the space between people and wildlife at an unprecedented pace, elevating concerns of conflict between people and keystone megafauna such as the African savanna elephant (Loxodonta africana). However, the underlying drivers of human-elephant conflict (HEC) are often inferred but not causally identified, and forecasting under future scenarios is limited, restricting our ability to anticipate where and why conflict will intensify. Using a dataset on conflict events from 2004 to 2020 across a transboundary landscape in Southern Africa, we integrate causal inference (panel data regressions) and machine learning (point process models) to link mechanisms with spatial forecasts. We find that human population growth, cropland expansion, and climate-driven aridity in core elephant-protected areas drive conflict risk. Furthermore, we show that landscape features such as wildlife fences and roads constrain elephant movement in ways that drive HEC. Applying these models to projected land use, population, and climate under future coupled climate-development scenarios, we find that the area at high risk of HEC increases by 33 to 100% by 2085 with corresponding rises in event frequency. Aggressive human land-use expansion leads to the most dramatic increases in conflict, with climate impacts playing a significant but smaller role. These results identify emerging conflict hotspots decades in advance, offering actionable foresight for land-use planning and mitigation in a region critical to elephant conservation.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6336,13 +6321,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 12,
+      "count": 9,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 14,
+      "count": 16,
       "ok": true
     },
     {
@@ -6366,14 +6351,14 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 57,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 41,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6402,8 +6387,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6420,12 +6405,8 @@
   ],
   "failures": [
     {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 500: Server Error"
     }
   ],
   "events": [],

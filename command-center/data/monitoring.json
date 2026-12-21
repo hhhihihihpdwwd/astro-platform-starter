@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T00:22:11.148741Z",
-  "last_successful_at": "2026-12-21T00:22:11.148741Z",
+  "checked_at": "2026-12-21T06:16:24.081418Z",
+  "last_successful_at": "2026-12-21T06:16:24.081418Z",
   "articles": [
     {
       "id": "7eb803d590391c24ab75",
@@ -213,6 +213,25 @@
       "collected_via": "Google News RSS"
     },
     {
+      "id": "4eba2430f4fa684f95d9",
+      "title": "Global wildlife trade affects over 107,000 species - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRcnZ5ak94ZDliLUxrZ1dFZk9jdDhDc1VaSHN5a2JoN29RR1o1X1ZoM2hCTXpybE0xdS1KZko3N3l3Vk81LVAtM0V5d1hDeEE4YnIycGZnQlljaGwwbDhwUi1PMUQtVm1XY2R3V0hBalpjVXpvOVYwRkl0THU?oc=5",
+      "date": "2026-12-17T10:13:45Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
       "id": "6d8ac9797f323eab8633",
       "title": "Bill and Tom Kaulitz - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ2pEOTIzTmY1MkNpVVZ0MEp1aWROVnJyeUFmc2R1UmxwWlhZMVc2WmppaURpNG84cTE2dmZudkFERGxsLXBwQjhBX2o5TzIydTM5aG93MEh0MlpybXZhVUY0eXFoWDlIc0xhemR3V1N4S2plZnlvUEpYWjJpa2s?oc=5",
@@ -236,25 +255,6 @@
       "title": "Wildtiere gehören nicht unter den Weihnachtsbaum - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTZxd0RQRUhERUlHZzFNaHVNNjBhV0hLU3kzeXlCbE1ScmFBOEU1LTRNbmwtb19KX2VodkNTbDVvRjc4S0I2Qjc5MFo3OE1xaVpfVVM2cjV4VS1WenRRdE9HbUMwYlVKV3pqWERBMGpYaE5MWFlmRG9ockluazJNbmdmRQ?oc=5",
       "date": "2026-12-17T08:19:58Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "f357e31d608e7c746103",
-      "title": "Global wildlife trade affects over 107,000 species - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdkZzNDhlcEMwQTZsR0VldktaRlVBN0NjOXNLWF9mbGFFc2xnRl9CTnM4djJYWk9xbzZ4TXlNTnRMbkJhWkZhTGNPdzBOMFU4SGNJSE10a2cweDJISG5hSW4zU3hDQkZ5N3dscFhYVlFOZmcxSFBSMXBxZ0NLZ1VRdw?oc=5",
-      "date": "2026-12-16T21:54:24Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -573,10 +573,10 @@
       "collected_via": "Google News RSS"
     },
     {
-      "id": "90a475a62b7f75d3f7b7",
+      "id": "d64eb2c2609ec16f0911",
       "title": "How community rangers help people and Asian elephants coexist in China - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUc3VzNHbHFUYlRpQXU4UlI1X1NZeXB2QnBubzNsT0pPNExPaHNfX19IRllkVmZPX1RDY3dwSnRMMEF6RUNTZ29obldsLWxEa1M2SXNGX0s5YXVXa09zU3hXT2FWN053YmYxdWlDTU43d0llQ1l1Q2YzQkNIZVp3SHp1Vlo1UQ?oc=5",
-      "date": "2026-12-10T00:29:03Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamNhZm9sUjNQNmU1TURNUEVrZ3g5NVJYQndLd284WWNXNTYxcFNYaC1pSUpBTVBBbThlc05tOUZ4YzZhdTI4WWVkN3p1bnI5Ukg1QklUOFpEcWdudHZyelVVYWw3UFJBWkxvdkFOY2FsWnNsUy14ZjN0M2dKRUFXNGQ3RU1aLXptNWRCMGpB?oc=5",
+      "date": "2026-12-10T01:10:32Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1800,12 +1800,12 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 29
+      "count": 32
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
@@ -1815,7 +1815,7 @@
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
@@ -1823,6 +1823,11 @@
       "count": 1
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW · deutscher Medienmarkt",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

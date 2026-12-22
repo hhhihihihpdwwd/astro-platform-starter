@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T03:51:55.675040Z",
+  "generated_at": "2026-12-22T11:26:04.336176Z",
   "articles": [
+    {
+      "id": "0a2e446b3767b3686b9d",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T11:04:36Z",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "1cdc8e0df0e5c0c36139",
+      "title": "10 notable books on conservation and the environment published in 2026",
+      "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+      "date": "2026-12-22T09:00:20Z",
+      "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "bf54d30481f08fb63276",
+      "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+      "date": "2026-12-22T09:00:03Z",
+      "summary": "The Wildlife Trusts’ annual marine review offers reasons to be cheerful amid growing pressures on UK seas, with warm-water arrivals and ambitious habitat restoration Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "1e6c6b16b4e7e170fd3a",
+      "title": "Guardian readers raise more than £400,000 for charity appeal",
+      "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
+      "date": "2026-12-22T08:14:35Z",
+      "summary": "Donations from thousands of people will help emergency responses to climate-related disasters around the world Donate to the 2026 Guardian charity appeal here More than £400,000 has been raised so far by generous readers for this year’s Guardian…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "9920aa6e7733afa33a22",
+      "title": "RiffReporter Podcast: Was der Artenschutz von der Klimadebatte lernen kann - RiffReporter",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3lnYmEwV3k5QV80NG40MHFJRTdYRVJUcnZFb3BPLURNMHFSNzI1VDJRM0NUbEVaaENvTHNhLUhDeDFOTW4tU3FYa2tkZjVKZWF3TWZXdDJnbVRiTVFwX2FjSTJ2SnNjX3RZUGYxTWYycmFwcTdSeWY5UG92R0VrcWY5WThFZjVqY3BHazlkSUs?oc=5",
+      "date": "2026-12-22T07:57:22Z",
+      "summary": "RiffReporter Podcast: Was der Artenschutz von der Klimadebatte lernen kann RiffReporter",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "61318ecdbe697cde9991",
       "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
@@ -6176,69 +6221,6 @@
       "kind": "media"
     },
     {
-      "id": "6030e13c3b79ef88ac1f",
-      "title": "2024 wurden die Pläne für das Artenschutz-Aquarium präsentiert. - Heute",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0pfcl9hYXZpWWU3Y242WDRhWlRXcndCZzZld3ZmY01XZnRYYl9vNFFjUkcyZVU0WEdlbk5XSncyMUhkRjBvRTY1TkgwTVRqVnNpM0JGSW4xVzNnVTNUQUFvN0djUldIdFg5eUNRSHZtelI1RVZLS05YZmYzb2Y4QUpvM0t3eU1WZnJRTm5YZGNRZDNhUFNqSEt5ZnJDT1ozb2c?oc=5",
-      "date": "2026-11-16T05:06:10Z",
-      "summary": "2024 wurden die Pläne für das Artenschutz-Aquarium präsentiert. Heute",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ab32a2ef56134512631b",
-      "title": "Europe’s Wadden Sea is a natural wonder. So why might it join the world heritage in danger list?",
-      "url": "https://www.theguardian.com/environment/2026/nov/16/europes-wadden-sea-is-a-natural-wonder-so-why-might-it-join-the-world-heritage-in-danger-list",
-      "date": "2026-11-16T05:00:34Z",
-      "summary": "Along the coasts of the Netherlands, Germany and Denmark, its intertidal flats host a wealth of marine life and birds. But extraction industries, tourism and fishing are taking their toll Stand on the coastline at high tide and you look out over…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "569f6d984dd0041ad52d",
-      "title": "Evaluation of Pre-Diagnostic Inflammatory and Nutritional Indices in Rhino-Cerebral Mucormycosis: A Matched Case-Control Study.",
-      "date": "2026-11-16T00:00:00Z",
-      "url": "https://doi.org/10.3390/jof12110859",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Background and Objective: Rhino-cerebral mucormycosis (RCM) is an invasive fungal infection characterized by rapid progression and high mortality. We evaluated the association of routine inflammatory and nutritional indices, obtained before the otorhinolaryngology consultation prompted by sinonasal symptoms, with RCM in immunosuppressed patients. Materials and Methods: This retrospective, two-center, matched case-control study included 35 patients with RCM, defined by histopathologically identified hyphae consistent with Mucorales in debrided tissue (invasion or tissue damage documented in 12), and 79 immunosuppressed cont",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Background and Objective: Rhino-cerebral mucormycosis (RCM) is an invasive fungal infection characterized by rapid progression and high mortality. We evaluated the association of routine inflammatory and nutritional indices, obtained before the otorhinolaryngology consultation prompted by sinonasal symptoms, with RCM in immunosuppressed patients. Materials and Methods: This retrospective, two-center, matched case–control study included 35 patients with RCM, defined by histopathologically identified hyphae consistent with Mucorales in debrided tissue (invasion or tissue damage documented in 12), and 79 immunosuppressed controls (2013–2026). Laboratory values were obtained a median of 10 days before this consultation. The neutrophil–lymphocyte ratio (NLR), systemic immune–inflammation index (SII), prognostic nutritional index (PNI), and C-reactive protein/albumin ratio (CAR) were evaluated using ROC analysis and conditional and penalized logistic regression. Results: NLR and SII did not differ between groups. The AUC was 0.846 (95% CI: 0.759–0.905) for CAR and 0.832 (95% CI: 0.731–0.900) for PNI; CRP alone performed similarly (AUC 0.833), and CAR added no information beyond CRP. In conditional analysis adjusted for neutropenia, both log2(CAR) (OR 1.85 per doubling; 95% CI: 1.15–2.99) and PNI (OR 0.88 per unit; 95% CI: 0.80–0.98) remained associated with RCM; in penalized models, the association of PNI was of borderline significance (p = 0.052–0.069). Conclusions: Elevated CAR measured before this consultation, largely reflecting CRP, was consistently associated with RCM; the association of low PNI was suggestive but model-dependent. These exploratory findings cannot be used to rule out RCM and require prospective validation.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "740bbe2110e0773fa74e",
-      "title": "Impacts of traditional and industrial approaches to oil palm cultivation on bird biodiversity and conservation in a West African rainforest landscape.",
-      "date": "2026-11-16T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jenvman.2026.131333",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Agricultural expansion threatens tropical ecosystems worldwide. Oil palm is cultivated primarily in Southeast Asia, but production in West Africa (its native range) is increasing rapidly. Here, oil palm is cultivated under traditional and industrial management, and the impacts on native West African ecosystems are poorly understood. Working within the framework of the Sustainable Oil Palm in West Africa (SOPWA) Project in Sinoe County, Liberia, we derived bird occurrence data using point count surveys across 54 plots in January-February 2023, spanning rainforest ('forest'), traditionally managed oil palm ('country palm'), and industrial oil palm systems, to investigate differences in bird species richness, community composition and community-level trait associations. Forest and country palm had comparable species richness, which was significantly higher than industrial oil palm. Taxonomic community composition differed across systems, with assemblages in country palm representing a mix of those in forest and industrial oil palm. Further, communities in forest and country palm were more associated with foraging in high strata, ant-associated behaviour, and an invertebrate diet. We detected four species of conservation concern in all systems, showing no consistent collective response to any specific system. Our findings show that country palm offers a promising option to preserve relatively high biodiversity as well as traditional cultivation practices in Liberia's managed landscape, although country palm is likely less productive than industrial oil palm. Oil palm systems are no replacement for rainforest ecosystems, and protection and designation of reserves and remnant forest patches are critical for wider bird conservation across West Africa.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "e7c46ca46e0f38927534",
-      "title": "A lightweight edge-based wild boar detection framework for wildlife monitoring and decision support in agroecosystems.",
-      "date": "2026-11-16T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jenvman.2026.131317",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Konflikte zwischen Menschen und Wildtieren. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wild boar (Sus scrofa) intrusions in agricultural environments cause severe crop damage and economic losses and have become an increasingly prominent human-wildlife conflict. Effective wildlife monitoring is therefore essential for sustainable agricultural ecosystem management. However, wild boar detection in real-world scenarios remains challenging due to frequent occlusion and complex backgrounds. Meanwhile, edge devices deployed in farmland environments typically have limited computational resources, imposing strict requirements on lightweight model design and inference efficiency. To address these challenges, this stud",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6264,8 +6246,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 1,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -6282,19 +6264,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 8,
+      "count": 10,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -6306,14 +6288,14 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 35,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
@@ -6364,7 +6346,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "EU-Kommission – Nachrichten",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

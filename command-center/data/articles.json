@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T22:59:19.190438Z",
+  "generated_at": "2026-12-22T03:51:55.675040Z",
   "articles": [
+    {
+      "id": "61318ecdbe697cde9991",
+      "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+      "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+      "date": "2026-12-22T00:11:12Z",
+      "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "0f71550b95e273e1705b",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T23:06:49Z",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
     {
       "id": "3eb58900caca67bcb754",
       "title": "Caribbean fish conservation must look beyond reefs (commentary)",
@@ -43,7 +61,7 @@
       "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
       "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "date": "2026-12-21T16:32:03Z",
-      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a…",
+      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic…",
       "source": "The Guardian – Environment",
       "kind": "media"
     },
@@ -2450,6 +2468,15 @@
       "kind": "media"
     },
     {
+      "id": "a4df2a6185e53fa814d2",
+      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjdfWXRFRFo3REN0UE9VZzhFVTJ0SmhvSUE5QkswY1ZaTnd3S093Z1g3RWhCZ3JjRlVTbnNsc2RjeV9FNTBOMjZyLVNXckN5N1ZKTlRScmRhUlpwSVpLdDlFU0JCbjVNVklhc2R1OHZ4T3JTR2hlOVpuMHRva2FqTGUyUmdBWGtCTHRnX0d2cEFVQkVSUFRFWTFhVVRFcnNKQjY0ZnNkdFZncjJkSUhHeEhHSGFFUm9WbDk5a01LMUV2akdyWWVTam1kVDZEdUkzU1V6YTBXczFCR3hmNUs3Y245Vm1vLUlf?oc=5",
+      "date": "2026-12-07T11:58:57Z",
+      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "b15980eacbbc44c8f4bf",
       "title": "Otters returning to Welsh rivers after 50 years",
       "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
@@ -2474,15 +2501,6 @@
       "date": "2026-12-07T10:11:49Z",
       "summary": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate into hunting concessions from protected areas, a new study suggests. At 140,000,…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "ad83ef10bfc14923fd20",
-      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVhFWFZWczVhdElsVVV4YjlNaTZ5UVFpOFIyeTVEZ2w1ZzU2YTBzczhUQzlIRS01cks4OGtyN29XanVwcTRLeVpXV2xnc0lVOVJsTFNRSXlrdDRFTzRnUDA0SHoydnduRTZwV05BU3JlS2JvaEcyNy1XYXVGRFg3eXJtbVpnYzJndXp2RWlBblc1SkJ6djJldzRuVHQ2Z2JPamNtMzF3MEJRUWhtQlBzT1QxeW5ta1dTT1NCa0xXS0lqVXJLVmJxY3NxSlFWWDNJSGVxOVpTQQ?oc=5",
-      "date": "2026-12-07T09:55:25Z",
-      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6221,21 +6239,6 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "81387b9f83ce0d5acc6e",
-      "title": "Ecosystem Carbon Pools and Fluxes Under Contrasting Land-Use Systems in the Indo-Burma Biodiversity Hotspot of Northeast India: Enhancing Nature-based Solutions (NbS).",
-      "date": "2026-11-15T00:00:00Z",
-      "url": "https://doi.org/10.1007/s00267-026-02649-0",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Land-use change profoundly affects carbon (C) stocks and sequestration potential, yet integrated assessments across natural forests, plantations, fallows, degraded forests, and agricultural fields remain scarce in the Indo-Burma Biodiversity Hotspot. We quantified C stocks (biomass and SOC) and sequestration-related processes (litter dynamics, NPP, and carbon turnover) in five contrasting land-use systems (e.g., pine plantation, PP; community-managed watershed, CMWs; fallow land, FL; degraded forest, DF, and paddy field, PF) in Manipur, Northeast India. Total vegetation C stock was highest in PP (124.51 Mg C ha⁻¹) and CMWs",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Land-use change profoundly affects carbon (C) stocks and sequestration potential, yet integrated assessments across natural forests, plantations, fallows, degraded forests, and agricultural fields remain scarce in the Indo-Burma Biodiversity Hotspot. We quantified C stocks (biomass and SOC) and sequestration-related processes (litter dynamics, NPP, and carbon turnover) in five contrasting land-use systems (e.g., pine plantation, PP; community-managed watershed, CMWs; fallow land, FL; degraded forest, DF, and paddy field, PF) in Manipur, Northeast India. Total vegetation C stock was highest in PP (124.51 Mg C ha⁻¹) and CMWs",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6249,21 +6252,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
       "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "a6ee0eaa5091671684d0",
-      "title": "Old but cool: Historic masonry seawalls provide thermal benefits for marine wildlife along urbanised coasts.",
-      "date": "2026-11-11T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108551",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes among historic masonry seawalls, modern concrete infrastructure and natural rock at four UK study sites. Differences in the richness and abundance of canopy-forming species with surface-cooling effects were also quantified to assess the potential contribution of biological cover to thermal conditions on each substrate. Natural rock exhibited the lowest mean external surface temperatures across the study sites. Historic masonry surfaces were consistently cooler than concrete, except at one location, where elevated surface temperatures were associated with extensive colonisation by the black lichen Hydropunctaria maura. Crevices in historic masonry and natural rock provided thermal buffering relative to exposed surfaces, creating greater spatial heterogeneity in thermal conditions than on topographically uniform concrete infrastructure. Historic masonry walls also supported a significantly greater abundance of canopy-forming organisms than the concrete walls at each site. Our findings indicate that historic masonry shares thermally beneficial characteristics with natural rock that are largely absent from modern concrete infrastructure, extending our understanding of the ecological benefits provided by heritage assets along urbanised coasts.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6276,8 +6264,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -6294,7 +6282,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 9,
+      "count": 8,
       "ok": true
     },
     {
@@ -6324,13 +6312,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 36,
+      "count": 35,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 41,
+      "count": 40,
       "ok": true
     },
     {
@@ -6376,16 +6364,11 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "EU-Kommission – Nachrichten",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-21",
-    "id": "13d89b552354f7d73d42"
+    "date": "2026-12-22",
+    "id": "30eda152dcd7343745bc"
   }
 }

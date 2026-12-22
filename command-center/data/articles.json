@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:14:42.979906Z",
+  "generated_at": "2026-12-22T23:31:22.198840Z",
   "articles": [
+    {
+      "id": "26b2b764e05c03faa3b5",
+      "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+      "date": "2026-12-22T22:56:18Z",
+      "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5af9d564cf3a33413baf",
+      "title": "environmental crime - Interpol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa05DdjkyNk1MTkhCWWxNb051Qmo2WFltVEg0Z2lIanJoamZPODJJVk1tQ3NDSHczQUF6dmFFVWVRRmVNcjFjNnF4NTdSd0VzbzN1NlljRUYxYmh6NmZmcE02UVhLMHBibk4wdm1vaGVUM1V3WUNndXQ4aHlJRjV0cjRtUXV3bjlreFNZWTUwSm52bmFxVERSTUNXbEhXZEtWQk1MZUptTjJJYzVWWGNsaDJ2Z3BQaWVMY2Q3dU41NHV0Zjd3dXVNVTVjU2xOYjg?oc=5",
+      "date": "2026-12-22T21:31:48Z",
+      "summary": "environmental crime Interpol",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "bd7c43ae21b909c8edc9",
+      "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+      "date": "2026-12-22T21:15:51Z",
+      "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "7e58443c0f1a1b33ae35",
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "date": "2026-12-22T18:00:09Z",
+      "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "d30248ebaf0b846a90ba",
       "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
@@ -18,6 +54,15 @@
       "date": "2026-12-22T15:47:44Z",
       "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "16b71608ba95dee1c5a7",
+      "title": "KI-gestützter Artenschutz: Chunghwa Telecom stellt Projekte vor- Nachrichten-Radio Taiwan International - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94TzJGektWNWFYWTFGOVVtSmVFRmwzUklhb1lVYnVpdlJCMThBMmVFQXpYZnBYZjFXa3hVaFFOMXpvWHBtbmYtT2h6WElJTlQxVjd6SWpKRklNdlJD?oc=5",
+      "date": "2026-12-22T13:53:27Z",
+      "summary": "KI-gestützter Artenschutz: Chunghwa Telecom stellt Projekte vor- Nachrichten-Radio Taiwan International Rti 中央廣播電臺",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -834,15 +879,6 @@
       "date": "2026-12-16T10:31:53Z",
       "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "bc37944d263c5c5ef3e0",
-      "title": "environmental crime - Interpol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWtDV3JNTnNaM2NNdlZOU05kTFQzbzZlelZXNnZzVXVOSmVZTkRsSmlTcHhPU294ekVLdUk3c1EybGlTWXdVUG1SeW40YUNWSnRVTG1UckJqNDd3b0owbWp1VUFrczBmbVQ4dXRYSEtZWnBSMWdodmtJOGRoV0dmWEZKc1gycU13bjR4LUVqbHhmTEdJbHdqOU9VSWkzRUR5YU1QSUk3VkJtY21icmFwSXUyZUstNXpwR0lPZGNtVnlRRHJPeWlLWHFHMkk3ZVEwRTZfdlZfOUhUeUl3dXVnZ1l3?oc=5",
-      "date": "2026-12-16T08:00:00Z",
-      "summary": "environmental crime Interpol",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5231,11 +5267,11 @@
       "kind": "media"
     },
     {
-      "id": "f7884314f4856028c2d2",
-      "title": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist - Wildtierschutz Deutschland e.V.",
+      "id": "91c43b51412e3c927660",
+      "title": "Artenrückgang: Jagd behebt keine Lebensraumverluste - Wildtierschutz Deutschland e.V.",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
       "date": "2026-11-24T08:00:00Z",
-      "summary": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist Wildtierschutz Deutschland e.V.",
+      "summary": "Artenrückgang: Jagd behebt keine Lebensraumverluste Wildtierschutz Deutschland e.V.",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6185,55 +6221,19 @@
       "kind": "media"
     },
     {
-      "id": "a6cc78a90c79818d19a1",
-      "title": "Tropical land-use intensification restructures biodiversity.",
-      "date": "2026-11-18T00:00:00Z",
-      "url": "https://doi.org/10.1038/s41586-026-11298-6",
+      "id": "db6fa911b4cfc178b50a",
+      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
+      "date": "2026-11-13T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.envres.2026.126190",
       "source": "Europe PMC",
       "kind": "study",
       "study_source": "Europe PMC",
       "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Tropical land-use intensification threatens global biodiversity, yet most assessments of tropical agricultural landscapes focus on local-scale biodiversity, overlooking how land use restructures biodiversity across space and multiple taxa. Here we provide an ecosystem-wide assessment of 24 taxonomic groups across all domains of life-encompassing 40,049 species-along a land-use intensification gradient from lowland forests to intensively managed smallholder cash-crop monocultures in Indonesian landscapes. Despite widespread losses of landscape and local multidiversity 1 in monocultures (approximately 78% and 50%, respective",
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Tropical land-use intensification threatens global biodiversity, yet most assessments of tropical agricultural landscapes focus on local-scale biodiversity, overlooking how land use restructures biodiversity across space and multiple taxa. Here we provide an ecosystem-wide assessment of 24 taxonomic groups across all domains of life-encompassing 40,049 species-along a land-use intensification gradient from lowland forests to intensively managed smallholder cash-crop monocultures in Indonesian landscapes. Despite widespread losses of landscape and local multidiversity1 in monocultures (approximately 78% and 50%, respectively), we found no evidence for consistent community homogenization with land-use intensification. Instead, monocultures exhibit a systematic shift from turnover to nestedness for aboveground taxa. Such patterns of differentiation may mask trajectories towards biotic homogenization via early stages of assemblage simplification. Biotic differentiation has the potential to partly mitigate biodiversity losses by positively affecting γ-diversity. This opens management options, including the conservation of existing remnants of traditional agriculture and the implementation of sustainable management practices2-4. Our results demonstrate that tropical land-use intensification restructures biodiversity not only through species loss, but also via a pervasive reorganization of community composition across trophic levels. Conserving tropical biodiversity, therefore, requires a multi-taxon, landscape-scale perspective that explicitly integrates agricultural land uses with the protection of natural and semi-natural habitats to reconcile agricultural production and conservation.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "95fd76beaefed5cc4be5",
-      "title": "Artenschutz in Gütersloh: Fledermaushäuser zeigen erste Wirkung - Die Glocke",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbENKNE51N3hUTXljVHQ2M1ViQmhCN1hTajdQenM5RU1fOFdtZ0hmREhzd25aeHEtQnFZdVBCSWZhbFZrb2FaNEdGWnR6UllpY3lpMTRlSkpIZEtCUzRuQ0FOZ19YUk1qRWdYcXhfRjVadEJac1ZfXy1ILWR4T1ZvRlZaRmpFZjZEalc2ZDNMYkR0SUZlV2RQcmpwZ2x6MERmUE1vWXg3UzgzRkJ3NnJIZktvcUFORXR6VllVVUk0YTUwN2J6aVBJcHlOVWdCclpyTWpF?oc=5",
-      "date": "2026-11-17T23:00:00Z",
-      "summary": "Artenschutz in Gütersloh: Fledermaushäuser zeigen erste Wirkung Die Glocke",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "b34111e9ebde703da31e",
-      "title": "The Guardian view on climate and debt: a vicious cycle the world must break at Cop31 | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/17/the-guardian-view-on-climate-debt-a-vicious-cycle-the-world-must-break-at-cop31",
-      "date": "2026-11-17T19:08:05Z",
-      "summary": "Poor countries are paying creditors instead of preparing for climate disasters. The international financial system must stop deepening their vulnerability The catastrophe that struck Nepal’s Himalayas in August began with a collapsing glacier. An…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "a0e37d3f41dca227d34d",
-      "title": "Where do people want to see Britain’s climate action plan working? On their own doorstep | Miatta Fahnbulleh",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/17/britain-climate-action-plan-working-cop31-voters-jobs-home-prices",
-      "date": "2026-11-17T13:32:44Z",
-      "summary": "I am at Cop31 – concerned about the crisis around the world, but mindful that voters want jobs, warmer homes and cheaper prices Miatta Fahnbulleh is the UK secretary of state for energy security and net zero In this cold weather, it is easy to…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "d99162bda34daa76cd6a",
-      "title": "Förderung für kommunale Biodiversitätsstrategien im Bundesprogramm Biologische Vielfalt",
-      "url": "https://www.bundesumweltministerium.de/pressemitteilung/foerderung-fuer-kommunale-biodiversitaetsstrategien-im-bundesprogramm-biologische-vielfalt",
-      "date": "2026-11-17T13:04:00Z",
-      "summary": "Städte und Gemeinden können Fördermittel für kommunale Biodiversitätsstrategien und beispielhafte Naturschutzmaßnahmen beantragen. Projektskizzen für neue Strategien müssen bis zum 1. März 2027 eingereicht werden.",
-      "source": "Bundesumweltministerium – Naturschutz",
-      "kind": "policy"
+      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
+      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6264,13 +6264,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 9,
+      "count": 8,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 17,
       "ok": true
     },
     {
@@ -6282,25 +6282,25 @@
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 32,
+      "count": 31,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 41,
       "ok": true
     },
     {
@@ -6330,13 +6330,13 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 3,
+      "count": 4,
       "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -6346,11 +6346,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "id": "30eda152dcd7343745bc"
   }
 }

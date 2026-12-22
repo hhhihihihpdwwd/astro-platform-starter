@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T11:26:04.336176Z",
+  "generated_at": "2026-12-22T18:14:42.979906Z",
   "articles": [
+    {
+      "id": "d30248ebaf0b846a90ba",
+      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+      "date": "2026-12-22T16:53:01Z",
+      "summary": "Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds Mother sea turtles are passing fragments of plastic into their eggs, revealing an intergenerational transfer of…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "918b9de3b2253368769d",
+      "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+      "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+      "date": "2026-12-22T15:47:44Z",
+      "summary": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing. The Pawna River is an upstream tributary of the Mula River, which then…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "e5d24d061368cec58fc9",
+      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+      "date": "2026-12-22T13:02:28Z",
+      "summary": "Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "70e9f3abe9bd4d255670",
+      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+      "date": "2026-12-22T13:00:04Z",
+      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "0f71550b95e273e1705b",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T12:25:25Z",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "98852d37acad64058e78",
+      "title": "Artenschutz in der Region Karlsruhe: Finanzierung für 2027 bleibt aus Sicht von Naturschützern offen - Badische Neueste Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRG1FNEdpYVdTd3F2ZjdSemtqdEdHSHlkSlFJMkNkU1NObVFla0JweGpyczVyRnZhQ3JiNTM0bm9vMGZOcjQ1eWcwc3hoaERMTGpaTThDZkR1SWpDbEhmNzl5NVhySnhtdElCTGlmRE5mVHRVVEstbHFyU1R5RmNxOGRyN2lmMXZfeVB6RTY4bUg0LVZoNHBWUFZhSUdIRDg1LXZ0SlV1RzZfbTFhdkRuZ1JSaTVrYzZoVllCQmlHQ3VXNmFFZzQtUno4bW45S29LbXJmOGlB?oc=5",
+      "date": "2026-12-22T11:30:07Z",
+      "summary": "Artenschutz in der Region Karlsruhe: Finanzierung für 2027 bleibt aus Sicht von Naturschützern offen Badische Neueste Nachrichten",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "0a2e446b3767b3686b9d",
       "title": "'Extraordinary response' as charity raises £13m to save historic estate",
@@ -54,15 +108,6 @@
       "date": "2026-12-22T00:11:12Z",
       "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "0f71550b95e273e1705b",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T23:06:49Z",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "source": "BBC – Wissenschaft & Umwelt",
       "kind": "media"
     },
     {
@@ -181,6 +226,21 @@
       "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
+    },
+    {
+      "id": "64882b16585e1ad06707",
+      "title": "Update and Analyses of Residue Unit Doses for Wildlife Vegetative Dietary Items.",
+      "date": "2026-12-21T00:00:00Z",
+      "url": "https://doi.org/10.1093/inteam/vjag193",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "To estimate initial concentrations in wildlife foods following pesticide applications, regulatory screening-level risk assessments rely on nomograms or residue unit doses. Residue unit doses (RUDs) represent concentrations in potential wildlife foods (e.g., foliage, fruits) immediately following spray applications normalized to application rate (i.e., mg a.i. [active ingredient]/kg ww [wet weight]/1 lb a.i./A or mg a.i./kg ww/1 kg a.i./ha). In the United States, vegetative RUDs are available for broadleaf foliage, fruits, short grass, and tall grass but have not been updated since 1994. In Europe, vegetative RUDs are avail",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "To estimate initial concentrations in wildlife foods following pesticide applications, regulatory screening-level risk assessments rely on nomograms or residue unit doses. Residue unit doses (RUDs) represent concentrations in potential wildlife foods (e.g., foliage, fruits) immediately following spray applications normalized to application rate (i.e., mg a.i. [active ingredient]/kg ww [wet weight]/1 lb a.i./A or mg a.i./kg ww/1 kg a.i./ha). In the United States, vegetative RUDs are available for broadleaf foliage, fruits, short grass, and tall grass but have not been updated since 1994. In Europe, vegetative RUDs are available for a wider range of dietary items and were recently updated in 2023. Considerable data have been generated in recent decades in North and South America, Europe, Asia and elsewhere that can be used to update and refine the vegetative RUDs. There have been many changes in application technologies, formulation chemistries, and other factors that could affect pesticide concentrations after foliar applications. Although the EFSA update is recent, that update was restricted to residue data collected in the European Union. In this study, we collected data from pesticide registrants and other sources that considerably expanded the database for deriving updated RUDs. This update focuses on the vegetative categories currently used by the EPA and EFSA. We found that the EPA's RUDs are considerably overestimated, except for tall grass. Our results were generally consistent with the RUDs recently derived in Europe for acute and long-term risk assessments. We did, however, observe high variability in the relationship between initial concentration and application rate for nearly all dietary categories. This relationship is the foundational assumption for the use of RUDs in wildlife risk assessments for pesticides. Given the observed variability, we derived both point estimate RUDs (i.e., 50th and 90th percentiles) and RUD distributions. The latter are designed for use in refined probabilistic assessments.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "91b24b61846f6dddc3ca",
@@ -354,9 +414,9 @@
       "kind": "media"
     },
     {
-      "id": "87cf30af5a254498fa44",
+      "id": "28591a3afea24fa4dd08",
       "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/",
       "date": "2026-12-18T14:21:35Z",
       "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC),…",
       "source": "Mongabay – Conservation News",
@@ -774,6 +834,15 @@
       "date": "2026-12-16T10:31:53Z",
       "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "bc37944d263c5c5ef3e0",
+      "title": "environmental crime - Interpol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWtDV3JNTnNaM2NNdlZOU05kTFQzbzZlelZXNnZzVXVOSmVZTkRsSmlTcHhPU294ekVLdUk3c1EybGlTWXdVUG1SeW40YUNWSnRVTG1UckJqNDd3b0owbWp1VUFrczBmbVQ4dXRYSEtZWnBSMWdodmtJOGRoV0dmWEZKc1gycU13bjR4LUVqbHhmTEdJbHdqOU9VSWkzRUR5YU1QSUk3VkJtY21icmFwSXUyZUstNXpwR0lPZGNtVnlRRHJPeWlLWHFHMkk3ZVEwRTZfdlZfOUhUeUl3dXVnZ1l3?oc=5",
+      "date": "2026-12-16T08:00:00Z",
+      "summary": "environmental crime Interpol",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5081,15 +5150,6 @@
       "kind": "media"
     },
     {
-      "id": "bcfb4f66de61dd4c5dba",
-      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2FhcGY1dFNSMUZDU2dpb3VOTGNNWTNPV0FFNlJ2TE9MUFJ3ek5jQmU0aGhVcGdLYm55cWFVUGlidTNEVUNFSDVJbTd3bVFtQ3lGQ18wSTRRdnFMRi1JQ19QRFlfMzF2aW5BVEZLaVNKSHIyX0NoUmpDMGROeDc1VjBqS0dSMC1kd0ZYN3pxUGR1M0hPZy1KcnNzX0pUR0U2QkRnLVFRU2luM2IxSlhxYjFLT0FFZlRmN3dQZzNDa3gxeGdJZU9yVjhLSERaR3Z3Q0xIYkJuUFM4cjNTamJ6Yw?oc=5",
-      "date": "2026-11-24T13:13:04Z",
-      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network The Detroit News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "b628cd5254f42e629e4d",
       "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - The Courier-Journal",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVTVjRzlJUVJLcnd3M1R1X0lWLVk2VUhDeXdaVWpnUTRLbzdNUDI3YXk2NWw1VU9Yelk4czQ2VVI0RzVFV0RQaVU5ZkdrRzFRN3Jnd1pCZUkzNzVONlktbmNoU1d2ekd6UklBMlZLRU9rdXFYNHNKQUR3c2tUS2lZc3B2ZGwzcHNjcWd1b0ltR3JuMFN4XzQzVHhCRWJnaVdkcG1xdjFEb1RPWm5sLU4zaGlDZmFYVE9WUlZ5VkdITEJNdU5fOUU2TE5LWVpNTkdDa3lTVGpndENaTWNsZTFSeGtsUzFEQQ?oc=5",
@@ -5162,6 +5222,15 @@
       "kind": "media"
     },
     {
+      "id": "bcfb4f66de61dd4c5dba",
+      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2FhcGY1dFNSMUZDU2dpb3VOTGNNWTNPV0FFNlJ2TE9MUFJ3ek5jQmU0aGhVcGdLYm55cWFVUGlidTNEVUNFSDVJbTd3bVFtQ3lGQ18wSTRRdnFMRi1JQ19QRFlfMzF2aW5BVEZLaVNKSHIyX0NoUmpDMGROeDc1VjBqS0dSMC1kd0ZYN3pxUGR1M0hPZy1KcnNzX0pUR0U2QkRnLVFRU2luM2IxSlhxYjFLT0FFZlRmN3dQZzNDa3gxeGdJZU9yVjhLSERaR3Z3Q0xIYkJuUFM4cjNTamJ6Yw?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network The Detroit News",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "f7884314f4856028c2d2",
       "title": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist - Wildtierschutz Deutschland e.V.",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
@@ -5212,6 +5281,15 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHU4X1lyU0FQRDBheXh1aU1aY0c5UXVEMWpSOFB4NU9aWVkzZ1NULTkzZWY4Y0g0NWI1Uk1zQkdBYVJ1aHI3VkhYbEtrOFg5dE9oN1RpcHJZeWh2Yl9ZbDNJX002OExBVUlJQmZQWlBDbkhMY1gwSmJpRHBNaUs1NzN2SXBsWGJsbTg5MzhqN2VmOGl6NkRZUDV5emw2VUV2OTBfYlpERXFmUWN5U2RDSVFxSEJyU2hCcmhVU0ZaWk5KUGhCeGU4LU1acl9hT2pPb3BpNmxaUERYdHA2SUkxZg?oc=5",
       "date": "2026-11-24T08:00:00Z",
       "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Tallahassee Democrat",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "600fd87655dc33739158",
+      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - Star-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbE80OHhXRl9jSVQwbDdlbWdfSlVFdHVBSXFZeWtoRVBqXzZoMlYzc283RHRqbFE1M3dGcmFvbXloUWdhS1h3X09sRlVuMDR1NjQxMmZLbzJtZDRmVE5OVFR3S2EzdW53cWtNWVVJMEU1elQ5cmJsczI1b0t5NGEwWjdrWG9nUzBSWDVqQmhCSWtoNUtoUjJGdnc0dmJCNnR0RmIybnpzQVF6V1UySVZ2M29NY0xCcm1QSWlrVEpIenU3TGxZNlloZ0pZUUt0OFVSNjl3R2czX3d4VlJ6MV9CMA?oc=5",
+      "date": "2026-11-24T08:00:00Z",
+      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Star-Gazette",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
@@ -6156,84 +6234,6 @@
       "summary": "Städte und Gemeinden können Fördermittel für kommunale Biodiversitätsstrategien und beispielhafte Naturschutzmaßnahmen beantragen. Projektskizzen für neue Strategien müssen bis zum 1. März 2027 eingereicht werden.",
       "source": "Bundesumweltministerium – Naturschutz",
       "kind": "policy"
-    },
-    {
-      "id": "fffe335f1f4a210c23dc",
-      "title": "Sinsheim bewilligt 5000 Euro für Fuchsfallen - Wildtierschutz Deutschland e.V.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVRpZkpKb3JpbkVZLUxHRFo0RE1sdTR0azhzTlNOa0tMQjNmMmVzaXpPOGxRYU11VV9hNTQyamdYeXdRZ3k1SlUtckVLak13WVhpVW1CNXdrdjViYnFtR3ZmNGdjaHZoa2FKS0MteU1Fa2tnLWZYQjFuaTJMQ01QTEFqNnc3Qjc0NDAwNkdn?oc=5",
-      "date": "2026-11-17T10:00:25Z",
-      "summary": "Sinsheim bewilligt 5000 Euro für Fuchsfallen Wildtierschutz Deutschland e.V.",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "277ebd9655452ce32901",
-      "title": "25 countries back Wildlife for Climate Declaration at COP31 - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOV9rbkE3OGlQVDN2WTE2VHJZY2xrTzJXSVlESHE0MF9oMGluSGU1bWtFRG5nbUc5U2pWc2lwWnRtX19pdjZLZi12NlE3aDI0dW5GempBSlRiQlhpXzN5SkJQVjU2NGhPWV9HSnVIM1ZTSVM3UDB5dHZqSlRQUjk5cGNDNG9BTkNyZjF6QQ?oc=5",
-      "date": "2026-11-17T08:00:00Z",
-      "summary": "25 countries back Wildlife for Climate Declaration at COP31 International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ecfc5218070353ea908b",
-      "title": "Young artists invited to reimagine how people and wildlife share the planet - United Nations Development Programme",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0psXzduVnMxa3pwY29PZjEwVkZjeEZPbzhqQ29kT001T2NCaXVMMGNvNUxGQVM3cW90ZU5rVmNTc3VRNFNpMDQ5clhlMWQyaHQ2bVpIYjgxUzB2LWNqcmJMRktSMWpQOFd3c0kycHlJTFFVd2Jya1RwWUpnZEl5aXJWU09zNWkwdF9HRzZZRjREakMyTlAwVlJVRjZIWVFRa1hLSWFfWQ?oc=5",
-      "date": "2026-11-17T08:00:00Z",
-      "summary": "Young artists invited to reimagine how people and wildlife share the planet United Nations Development Programme",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "2c4c6b6483697e8028c5",
-      "title": "Working in Cape Cod’s waters, he saw an unusual clam. It was the start of an invasion",
-      "url": "https://www.theguardian.com/environment/2026/nov/16/cape-cod-invasive-manila-clams",
-      "date": "2026-11-16T12:00:58Z",
-      "summary": "The unfamiliar mollusk first turned up in this harvester’s haul in 2023. He asked a scientist to identify it, and together they realized they were seeing a potentially harmful, non-native species Send us your climate questions for the next Stateside…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "8f81816a17856dff8575",
-      "title": "Indonesia urges international action against wildlife trafficking - ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDVFazFpYWp0bjRtczI0LVNHVGZzTHhPRUVFMWV2X2szNndTNVV5X2xOQ2t1UEtrb1JOQUFJQnBERmpmbmxRRlU1NExzSjc4QXN5Uks2dUhNVWZWQzVOemRFUEZ6NGkwal8yRndWX3NDWGd1VTB6aGZjcW5PdXJseDllVVF5aFdzbW9BZXNLVnJadk9aZy14N0FSWDFvUktTcDZveEF30gGrAUFVX3lxTE10SEdyNlB2SXE3d0FPTlFFYzQ1R1R6N01FTlpzVzRsT1Y4RGItRXIwUm5SSUF3azdfVjhNNHNNZGI2VHU4bkdGLTA2M1UxNm52SlItRllHS2piM1ZBV081bDQyT0pFTTRjR2lJeFpOamJVdTFycWY0eVE1Qld3QkZPdHVJWHFzZ2xvTjJoa0oyVEZlbXo3ZGg1anVxQjg1eHhPbm51VEJVODhVSQ?oc=5",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "Indonesia urges international action against wildlife trafficking ANTARA News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "03ab7309060eb12a326f",
-      "title": "Klimaschutz ist Artenschutz – Testet euer Wissen! - geo.de",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGVGMzg3bWJrTktEZVN5WVZJZjYtTnUwcDVIN25pOVdSaXJvU2tVZ0pKNHR2RkVnZkZNUDFKdmZhdUFiN21aU3hWTDdwVTlYVW81b2swVDdJZFhSMEFER19qbWZDSnk3QlQ1VjFLcXF4d0U2cVFNbVRhaUlDWnMzSENIR0lwMVVlVDR6Z1pyOGVjcmVNM2s0?oc=5",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "Klimaschutz ist Artenschutz – Testet euer Wissen! geo.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "6fac7bc16f91609d472d",
-      "title": "How wildlife trafficking fuels money laundering, organised crime in Nigeria - The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGlTVzZoc3pRU0lSOU9uOVlGTWV4WnVEbjZOTGszMXNHWkw4OHlhU2YtLVNmSVdIR0xsTVpadFEzSXJPMnpWaG5USEdDZVBteXJITEVPRXgxbi1YTlBIVkM1LWNXZS1FUkZybGV6V0gyOW1uSkhJd3oyNF9RUUFMVjExTlVzb2lSbC1TZEZzbEx0dVlETUpxZXJlaEZTaUwyM2FTRGs3dw?oc=5",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "How wildlife trafficking fuels money laundering, organised crime in Nigeria The Guardian Nigeria News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "db6fa911b4cfc178b50a",
-      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.envres.2026.126190",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6246,8 +6246,8 @@
     {
       "name": "EU-Kommission – Nachrichten",
       "kind": "policy",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "EU-Rat – Pressemitteilungen",
@@ -6264,7 +6264,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 10,
+      "count": 9,
       "ok": true
     },
     {
@@ -6276,7 +6276,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 15,
+      "count": 13,
       "ok": true
     },
     {
@@ -6288,19 +6288,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 8,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 32,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 40,
+      "count": 39,
       "ok": true
     },
     {
@@ -6346,20 +6346,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "EU-Kommission – Nachrichten",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

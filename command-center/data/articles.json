@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T10:52:43.826712Z",
+  "generated_at": "2026-12-23T17:52:22.010109Z",
   "articles": [
+    {
+      "id": "dde762e1c73df391223f",
+      "title": "Young people take on the challenges of protecting the natural world in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
+      "date": "2026-12-23T16:00:33Z",
+      "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "2889bb7646ca94479b4b",
+      "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+      "date": "2026-12-23T15:14:20Z",
+      "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "d58d27c54ac45bdc69d8",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "date": "2026-12-23T14:57:51Z",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "973c1ee7c6c95e0f3e08",
+      "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+      "date": "2026-12-23T14:49:58Z",
+      "summary": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "f48c88e67d4ec48723ce",
+      "title": "This ancient plant is saving Mali’s herds",
+      "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+      "date": "2026-12-23T10:47:32Z",
+      "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "bbc52a91861d580bf7ed",
       "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
@@ -6183,57 +6228,6 @@
       "summary": "Three arrested after lion and tiger cubs found in suspected illegal wildlife trade ECR",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
-    },
-    {
-      "id": "72efef3bae5c6c11dcde",
-      "title": "After 49 years, Nasa’s Voyager 1 is one light-day away from us. Can we save this ‘pale blue dot’? | Kim Heacox",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/18/nasa-voyager-1-pale-blue-dot",
-      "date": "2026-11-18T11:00:56Z",
-      "summary": "Since the spacecraft’s 1977 launch, our wonderful and terrible species has done great damage to our planet. Voyager has offered us a clear view of ourselves Imagine traveling nonstop for 49 years, alone in the dark with no destination in sight,…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "c15fbf00a2b38c4efff2",
-      "title": "Wie schützt man Elefanten und die Ernte? - deutschland.de",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWFRUUw5QnJmVEVZR0FkOXJSay16WllSQ01IRzZSV1lnTXpfdjBuQV9HaXVQLXBDMW5oNUs2RlpFNmpvWi1iWnRpQkE0RlVJYVVxbFU5czl1MTJmZGtSaW1HSUpGUE55QVNmdF8zSlprRUlwdHM5OHh1cDZFTXdSd09R?oc=5",
-      "date": "2026-11-18T08:00:00Z",
-      "summary": "Wie schützt man Elefanten und die Ernte? deutschland.de",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "58b03183a390d06872c5",
-      "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnZsMUFvS0ttMEo1aHpOYUpDZWkxWjdyc3FON2xvQlRBanBTRlhDRmwtamhUWGlLV3RSSGNUaEhDa3NzQ2ZTNjIxZUJVMWNGTGdwSmZqVnN0LWFYOWFfSFgxN2hfQnJKNVhINl92dncyMlNBMHZUUHd0b1JKSkluRWNmSGpXbVNQVkRjU1N1dF9MZ0Q1ejBBNVdFbDQxc0FsN2xYRWxzWlFHWW44aWUzWVA2RdIBuAFBVV95cUxOdmdtZVEydVEtczdfWmVib2lxOWpOZngzeEJmckFBSkd2VlRmdXB0c3BiTTZPWFZ3SEtDNWRDZFVVTmdjUzJuMEx6T0tDZzREVkIyVWRRVmR3U1ZoeVFVNUpsTGRkRUtGdFBJMWluVzRPSmJBNm55SHJUbUFqTlRPNF9LNzJsSGxYRjF3QUlvNzdYZ1lWbHNfQktaVHp3cXNpcjhyVlE2Nnl4VXVteWV2c2J5VzI0aEZf?oc=5",
-      "date": "2026-11-18T08:00:00Z",
-      "summary": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report Mongabay",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "c89f41e9f27d1e8c908d",
-      "title": "Young artists to reimagine people & wildlife sharing the planet - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUG9zb2FsSFRRbHpzSVZqLWl3WXUyeHFoQjRuWmNTbV9XMG0zWFh2dEs3bnB2M2cyRXZiNEh1b3BHenJuTnpRd2l1ZDJJek5pcnl2NDJNYS1FUWctS2lnSXFiZHdmRGEtQ3dXd1hURDk5Z0hBR3VBOTdwV2F0MkFNVXllUUNHNHRiMEZn?oc=5",
-      "date": "2026-11-18T08:00:00Z",
-      "summary": "Young artists to reimagine people & wildlife sharing the planet International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "db6fa911b4cfc178b50a",
-      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.envres.2026.126190",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6270,38 +6264,38 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 15,
+      "count": 13,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 12,
+      "count": 13,
       "ok": true
     },
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 30,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 40,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6346,7 +6340,24 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

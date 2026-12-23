@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-22T23:31:39.054099Z",
-  "last_successful_at": "2026-12-22T23:31:39.054099Z",
+  "checked_at": "2026-12-23T03:38:35.481077Z",
+  "last_successful_at": "2026-12-23T03:38:35.481077Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1797,7 +1797,7 @@
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",

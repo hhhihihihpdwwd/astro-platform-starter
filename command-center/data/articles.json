@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T03:37:46.071820Z",
+  "generated_at": "2026-12-23T10:52:43.826712Z",
   "articles": [
+    {
+      "id": "bbc52a91861d580bf7ed",
+      "title": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
+      "url": "https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe",
+      "date": "2026-12-23T09:00:28Z",
+      "summary": "After moving to Ynys Enlli, off the north Wales coast, we are getting to grips with the isolation of our new life as farmers and custodians of a very special ecosystem To read the piece in Welsh, please scroll to the end When we left our jobs to…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "90e5211ed660eeb73926",
+      "title": "Tierischer Artenschutz – Bekommt die Katze mit dem kräftigsten Biss eine Chance? - Heute",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wenpHXzRkZVZuNS1qTmszdGhfblRsUDBhYUF3azVxV2VHVzRBbDBlUXh6Z3JUODlfb2g4bzZYNFlGUmlpMklTSlhKUzJLQ2piYkh3OF9IR1hxM2lfX0FOZVM5M0tFU2d6a3FnLUJFeXA3UXY5SzdqM1ZPUUhBUDA?oc=5",
+      "date": "2026-12-23T07:32:00Z",
+      "summary": "Tierischer Artenschutz – Bekommt die Katze mit dem kräftigsten Biss eine Chance? Heute",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "67c8790a41e662d5c06b",
       "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
@@ -6203,15 +6221,6 @@
       "kind": "media"
     },
     {
-      "id": "4e03d1f144e3699dd53d",
-      "title": "Police arrest three suspects linked to illegal wildlife trafficking in Pretoria - SABC News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkZMSEZNYWJDbU5RaGhuaW5wNWJvbGc1dmp0SG5Ic3k2UzBlZ3cwamxNZ09zN2t6dUJVcERtLTBFaE54XzcxMmFXay1Hb3VGazBzelFXeXhUMkZlLTBDRkhMdVl2UTE2OFR6NjN0MW10MXZsYk0tcHdlNWZ1V0dETnZzbkpGRlhiUUlZa2ZrS25FNWFIX1hBVVNvRFVzQ203ZmVpOFRkdGVZZlRnT29VUVNMRnA?oc=5",
-      "date": "2026-11-18T08:00:00Z",
-      "summary": "Police arrest three suspects linked to illegal wildlife trafficking in Pretoria SABC News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6225,21 +6234,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
       "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "a6ee0eaa5091671684d0",
-      "title": "Old but cool: Historic masonry seawalls provide thermal benefits for marine wildlife along urbanised coasts.",
-      "date": "2026-11-11T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108551",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes among historic masonry seawalls, modern concrete infrastructure and natural rock at four UK study sites. Differences in the richness and abundance of canopy-forming species with surface-cooling effects were also quantified to assess the potential contribution of biological cover to thermal conditions on each substrate. Natural rock exhibited the lowest mean external surface temperatures across the study sites. Historic masonry surfaces were consistently cooler than concrete, except at one location, where elevated surface temperatures were associated with extensive colonisation by the black lichen Hydropunctaria maura. Crevices in historic masonry and natural rock provided thermal buffering relative to exposed surfaces, creating greater spatial heterogeneity in thermal conditions than on topographically uniform concrete infrastructure. Historic masonry walls also supported a significantly greater abundance of canopy-forming organisms than the concrete walls at each site. Our findings indicate that historic masonry shares thermally beneficial characteristics with natural rock that are largely absent from modern concrete infrastructure, extending our understanding of the ecological benefits provided by heritage assets along urbanised coasts.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6276,7 +6270,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
@@ -6300,13 +6294,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 31,
+      "count": 30,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 41,
+      "count": 40,
       "ok": true
     },
     {
@@ -6318,8 +6312,8 @@
     {
       "name": "Crossref: human wildlife conflict",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 1,
+      "ok": true
     },
     {
       "name": "Crossref: marine mammal conservation",
@@ -6352,12 +6346,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: human wildlife conflict",
-      "error": "The read operation timed out"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

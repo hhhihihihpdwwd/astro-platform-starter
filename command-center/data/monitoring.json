@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T17:53:23.380194Z",
-  "last_successful_at": "2026-12-23T10:53:31.477529Z",
+  "checked_at": "2026-12-23T22:51:04.853307Z",
+  "last_successful_at": "2026-12-23T22:51:04.853307Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1781,51 +1781,30 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 34
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 5
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · deutscher Medienmarkt",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · deutsches Team in deutschen Medien",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · internationales Team in deutschen Medien",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

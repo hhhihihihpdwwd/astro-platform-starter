@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T17:40:53.878059Z",
+  "generated_at": "2026-12-24T22:11:49.045967Z",
   "articles": [
+    {
+      "id": "0e42491aa6d1034a04c7",
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+      "date": "2026-12-24T21:12:24Z",
+      "summary": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "fc65eba620cb7e764338",
       "title": "Ladakh forms SIT to probe ibex poaching, hunt for wildlife trafficking network; hotelier among six arrested - IBTimes India",
@@ -6194,22 +6203,19 @@
       "kind": "media"
     },
     {
-      "id": "135958d97ef2d0026cea",
-      "title": "Wildlife conservation cash targets ex-colliery sites",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2785nzpw2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T06:21:50Z",
-      "summary": "The project aims to create and restore habitats for amphibians and lizards at sites in Yorkshire.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "ff8688aec32b4bd6b93e",
-      "title": "As Nepal celebrates the crow, urban sprawl and waste drive strain",
-      "url": "https://news.mongabay.com/short-article/2026/11/as-nepal-celebrates-the-crow-urban-sprawl-and-waste-drive-strain/",
-      "date": "2026-11-20T05:33:03Z",
-      "summary": "Every year around the Hindu festival of Diwali, or Deepavali, residents in Nepal observe Kaag Tihar, an annual festival day dedicated to worshipping house crows as divine messengers. However, in the country’s capital, rapid urban sprawl, habitat…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
+      "id": "db6fa911b4cfc178b50a",
+      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
+      "date": "2026-11-13T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.envres.2026.126190",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
+      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6240,7 +6246,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 6,
+      "count": 5,
       "ok": true
     },
     {
@@ -6276,7 +6282,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 40,
+      "count": 38,
       "ok": true
     },
     {

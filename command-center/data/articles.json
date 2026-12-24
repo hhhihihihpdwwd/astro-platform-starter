@@ -1,7 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T03:11:36.157605Z",
+  "generated_at": "2026-12-24T10:53:50.109844Z",
   "articles": [
+    {
+      "id": "4d1395c114ceba9c0e97",
+      "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+      "date": "2026-12-24T09:00:01Z",
+      "summary": "Close encounters, a chick’s first cry and heartbreaking loss, one researcher describes the highs and lows of monitoring emperor and Adélie colonies on Petrel Island as Christmas approaches When Milan Chabin first heard the cry of a penguin chick, he…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "00ae7b9f614082e4709e",
+      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+      "date": "2026-12-24T08:00:55Z",
+      "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief The UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "53e9005886dfa5a0f043",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "date": "2026-12-24T06:00:54Z",
+      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-24T05:49:41Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "083394c3c59085112f35",
+      "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+      "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+      "date": "2026-12-24T05:44:08Z",
+      "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "1791ead19020431f08c3",
+      "title": "Gemeinsam für den Artenschutz: Sechs Feuersalamander in Wartenberg gerettet - Oberhessen-Live",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlJzQVhVUzhLZDZvZzN1TTBwdjNQTnZEOEFsaE9iTnRMZjZWMmYyZ3VhTG9xX0JmbmJLdDlWUnQ1cWRyME82VU9xQm9EMEk2ekxQQTZOQ3U4YldtM2k1eU5KVEtrUHViR1RLaEZ2RDhESFF1V0UyUC1NQklCaXotVlN5R0NsS0pLTHpQTjZ4SnBLUW5NU3IyT2o0eURLcW96bmFHaUh6M2NESXVkSzdRYWgtZ19lOE1hcHc?oc=5",
+      "date": "2026-12-24T05:01:55Z",
+      "summary": "Gemeinsam für den Artenschutz: Sechs Feuersalamander in Wartenberg gerettet Oberhessen-Live",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "c11c6ae8b6cd3a3eacb6",
+      "title": "Laos nationals detained over wildlife trafficking in Srepok sanctuary - Phnom Penh Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemtIUXI4XzljYmtWNzViS3BGMnZ6VEV3ZFUtVHh4R1Z4LW9HOHVsUjZMeHJyd1VLamdzOWRtcjF3VTdlcjYxU1lrUFpJdkZmUElMd1VpZzdqSVg0N2pLU1lCMGRENUJtTXhyQ0tBOTJlUldSLXAwalQ4ZDRELTZzNWx1SXVUM2RWNGdlNHBJZTU4U1k3dUMzcHBPRlppUWVZU0czY2g3YU0?oc=5",
+      "date": "2026-12-24T04:03:26Z",
+      "summary": "Laos nationals detained over wildlife trafficking in Srepok sanctuary Phnom Penh Post",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "d58d27c54ac45bdc69d8",
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
@@ -179,6 +242,15 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94TzJGektWNWFYWTFGOVVtSmVFRmwzUklhb1lVYnVpdlJCMThBMmVFQXpYZnBYZjFXa3hVaFFOMXpvWHBtbmYtT2h6WElJTlQxVjd6SWpKRklNdlJD?oc=5",
       "date": "2026-12-22T13:53:27Z",
       "summary": "KI-gestützter Artenschutz: Chunghwa Telecom stellt Projekte vor- Nachrichten-Radio Taiwan International Rti 中央廣播電臺",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "6dc15cab50662c07548f",
+      "title": "1,8 Millionen Euro für den Tier- und Artenschutz in Sachsenhagen - Nds. Ministerium für Ernährung, Landwirtschaft und Verbraucherschutz",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWlJQ09RQ2tmV2xOTWRuN0xnT09sakp2cll2emhwQWVDM1BObFVHaVdVNHdjUlg0a3F1cnpnRmFxNW5LNGhQdGp6U1RXQzY4cExOUWw5UlJ6a0JPbE9nQTR0SmtUYU5FeWVrZVlkUTczalRkUk1BcmJFSUpUTmV5aktteGZRNi1sdGRNSFRRYktJS1ZXSTd0RVVSRl9IcmItUVVYaElJeWxQU1YyOFRQWjFKX1o0RzU1ajFYYmhDWnlRSmFEX29WcjdBaG1nQQ?oc=5",
+      "date": "2026-12-22T13:28:13Z",
+      "summary": "1,8 Millionen Euro für den Tier- und Artenschutz in Sachsenhagen Nds. Ministerium für Ernährung, Landwirtschaft und Verbraucherschutz",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -1590,15 +1662,6 @@
       "date": "2026-12-12T06:00:33Z",
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-12T01:12:51Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6146,75 +6209,6 @@
       "kind": "media"
     },
     {
-      "id": "3a46ad92ec71c5b4fd10",
-      "title": "Threatened species make up half of shark catches at Indonesian fishing port, study finds",
-      "url": "https://news.mongabay.com/2026/11/threatened-species-make-up-half-of-shark-catches-at-indonesian-fishing-port-study-finds/",
-      "date": "2026-11-19T10:57:05Z",
-      "summary": "JAKARTA — In Muncar, a busy fishing port on the southeastern coast of Indonesia’s East Java province, sharks can fetch as much as 1.5 million rupiah each, or about $82. However, their value to fishing communities comes at a cost to conservation:…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "ad529c47c983782701a4",
-      "title": "Council calls for action to empower young people in an evolving information environment",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/council-calls-for-action-to-empower-young-people-in-an-evolving-information-environment/",
-      "date": "2026-11-19T09:30:00Z",
-      "summary": "The Council has approved conclusions aimed at empowering young people in an evolving information environment.",
-      "source": "EU-Rat – Pressemitteilungen",
-      "kind": "policy"
-    },
-    {
-      "id": "3a2713035b2968a39d8a",
-      "title": "CITES SC81 outcomes and the future of wildlife protection - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX19BSFBNT29hOGRGSC02bDI1RUppSUNvSjZZakZiSGpfeDVNbGRNbTUxZlVsWTM4V1QxaGt0TDVPZUlCMmEyakFKWURoTHpWYUhFcGlzS1BvZTVXMkxSd1p2SG5KWm9pdHNTaFZuU0lYVWdSLTJZRzJXNDctZ2tYSUtpOUUzUGtvM0JXTFVn?oc=5",
-      "date": "2026-11-19T08:00:00Z",
-      "summary": "CITES SC81 outcomes and the future of wildlife protection International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "1db137d22d5e89537c35",
-      "title": "Race to replant five South African baobabs after export blocked | Illegal wildlife trade - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWU4MWdRRzJGLWdJeS1KYzN5c3hEUVMxS19maXJDM2JySHZ0Y1NYTGJOQkh1cVBZS0RmVlA2eWhjSF9JTjI2RVA4dTZjU3F0b0JydEdVNG5ZYzJsZEdUM0o4VmdVUUxiUXdRZzNMMVk0V2ZfZHVsRFZXank4Ri0wRnU4bUtyTncxZGZRSmx5M0lKb0RTT3M4VTdOZEd3ZjZsRlZXSVVQMVBYNXg4enJFQUlkVEVPbU0?oc=5",
-      "date": "2026-11-19T08:00:00Z",
-      "summary": "Race to replant five South African baobabs after export blocked | Illegal wildlife trade The Guardian",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "9a88fddfe9aba2a4008e",
-      "title": "IFAW: 25 countries backed wildlife declaration at COP31 - Denkstrom",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjFmUy1WYnh3UE5fN2NXZ0J3X1dTbVNYOUVCWHlEbXN1NWwxWjJQQjdHa0hVbk9FOHU2ejVpSkdQUnJpM2dNY2VPcnQwTnRDTENZTzRhc3ZialFtOHMxX3YyNWhMR3piMDRUbFJ5Yy1zSzR2dXQyVmNreXRUR0h2MmJhNm5rQm9tRlBmQ2FXR0tlbjQ?oc=5",
-      "date": "2026-11-19T08:00:00Z",
-      "summary": "IFAW: 25 countries backed wildlife declaration at COP31 Denkstrom",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "475b911f2db379b20e01",
-      "title": "UAE shuts down 600,000 websites in wildlife trafficking crackdown - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbE5mU0JreHZsUnkydE9raEdzdXZhVGJQMFUwOHRWemZYck1sRXdabmJQZFhQWG5wam01Tk5KOTB4UGpFYWRoSW8xWUpiT19KWjNGWEFVWFBIRGZGbkQ1VWZqQ1RmN0FyMmpQeC1OeHV3UnV6cmQ2eDNOQ21LMFIyN2EwU21zbXhyVzlCbXlsZ3pKdTNRUllfUFVGc3BmX3pVa21v0gGzAUFVX3lxTE1McFJiWTdWekVBM3JINjJVUXVzRXBhN3JKenZPdXdLTU1rSXNvc2VuTVFXYlZLeUMtQVJZNjVCcWMwZlZmR0VZWk96YndWeFk1dG9OaFlhdy1vTXVDM0V6REJNWnNjRDBocGNxTnlvZkoya3NQT3FGcmljczZ5aTlFdzY1N0otYTBOVFp6cU9faGlhLVNCRTYzZmxBelRBbEdhcFlqUndYTWRtS2R3bEdDUHAw?oc=5",
-      "date": "2026-11-19T08:00:00Z",
-      "summary": "UAE shuts down 600,000 websites in wildlife trafficking crackdown Gulf News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "7a8651dc81613d27db12",
-      "title": "Machine Learning-Enhanced Vibrational Spectroscopy for Mammalian Wildlife: A Critical Review of Conservation and Forensic Applications.",
-      "date": "2026-11-19T00:00:00Z",
-      "url": "https://doi.org/10.1002/ece3.74728",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Mammalian species differ in the biochemical composition of their tissues and fluids-subtle but statistically discriminable variation that vibrational spectroscopy can detect and machine learning can decode for applications spanning forensic investigation, conservation monitoring, and physiological assessment. This review critically examines machine learning applications across near-infrared (NIR), mid-infrared (MIR/FTIR), and Raman spectroscopy specifically for mammalian wildlife samples. We examine unsupervised and supervised learning methods, from principal component analysis and hierarchical clustering to partial least ",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Mammalian species differ in the biochemical composition of their tissues and fluids-subtle but statistically discriminable variation that vibrational spectroscopy can detect and machine learning can decode for applications spanning forensic investigation, conservation monitoring, and physiological assessment. This review critically examines machine learning applications across near-infrared (NIR), mid-infrared (MIR/FTIR), and Raman spectroscopy specifically for mammalian wildlife samples. We examine unsupervised and supervised learning methods, from principal component analysis and hierarchical clustering to partial least squares discriminant analysis, support vector machines, random forests, and deep learning architectures, alongside the preprocessing, validation, and performance assessment strategies essential for reliable deployment in wildlife contexts. Each approach is evaluated with theoretical grounding and specific mammalian case studies spanning blood species identification, live animal monitoring, tissue analysis, and fecal dietary profiling. Despite reported classification accuracies frequently exceeding 95%, the field remains fragmented by inconsistent validation practices, limited external testing across species and geographic populations, and a critical shortage of standardized mammalian spectral reference databases, constraints that limit reproducibility and translation from controlled laboratory conditions to operational conservation and forensic practice. By bridging these methodological gaps, this review provides wildlife researchers, conservation biologists, and forensic scientists with a critical synthesis and practical framework for implementing machine learning-enhanced spectroscopy in mammalian wildlife conservation and crime investigation.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6258,19 +6252,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 8,
+      "count": 7,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 13,
+      "count": 15,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 13,
+      "count": 14,
       "ok": true
     },
     {
@@ -6282,13 +6276,13 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 9,
+      "count": 8,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 46,
+      "count": 29,
       "ok": true
     },
     {
@@ -6318,14 +6312,14 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 12,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6340,16 +6334,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: elephant conservation",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "The read operation timed out"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

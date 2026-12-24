@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:50:39.600058Z",
+  "generated_at": "2026-12-24T03:11:36.157605Z",
   "articles": [
+    {
+      "id": "d58d27c54ac45bdc69d8",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "date": "2026-12-23T22:46:32Z",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "dde762e1c73df391223f",
       "title": "Young people take on the challenges of protecting the natural world in 2026",
@@ -27,15 +36,6 @@
       "date": "2026-12-23T15:14:20Z",
       "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "d58d27c54ac45bdc69d8",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "date": "2026-12-23T14:57:51Z",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American…",
-      "source": "The Guardian – Environment",
       "kind": "media"
     },
     {
@@ -6282,7 +6282,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
+      "count": 9,
       "ok": true
     },
     {
@@ -6294,7 +6294,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 40,
+      "count": 39,
       "ok": true
     },
     {
@@ -6318,14 +6318,14 @@
     {
       "name": "Crossref: elephant conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6340,11 +6340,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: elephant conservation",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "The read operation timed out"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-23",
-    "id": "30eda152dcd7343745bc"
+    "date": "2026-12-24",
+    "id": "231addc86fb31f829c63"
   }
 }

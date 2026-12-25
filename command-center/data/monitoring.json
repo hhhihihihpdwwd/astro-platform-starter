@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T02:50:26.572977Z",
-  "last_successful_at": "2026-12-25T02:50:26.572977Z",
+  "checked_at": "2026-12-25T10:19:26.199865Z",
+  "last_successful_at": "2026-12-25T10:19:26.199865Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1710,24 +1710,6 @@
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
-    },
-    {
-      "id": "f0f57218e52263756514",
-      "title": "How a 25-year partnership is protecting wildlife and communities in Zimbabwe - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXNhOUVXY1piMmY4ZmVhdEh5czVqYzVOTTA1RGNZWVYwVUpteTNIQkJ0RmZBLUVCd0JFdDJORko2cVA2UUZrdVYxNUFfUWsyNGIxZng2MTNxMmNJelF4UUVfRklrNmRMVk1BdWRTX21HaGJDY0ZHQng3N0tmc211MDVhV1REODlIOTdSczBoNDZLNFk3YXpyc2p1Y001NjNaQ0E?oc=5",
-      "date": "2026-11-09T08:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
     }
   ],
   "profiles": [
@@ -1801,12 +1783,12 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 28
+      "count": 26
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",

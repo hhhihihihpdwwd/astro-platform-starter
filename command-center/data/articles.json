@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T17:22:44.400862Z",
+  "generated_at": "2026-12-25T22:10:24.775869Z",
   "articles": [
     {
       "id": "66da98bcc9310c89a14c",
@@ -1050,10 +1050,10 @@
       "kind": "media"
     },
     {
-      "id": "d5ce2cb456f6329cb139",
+      "id": "1680abf265246e7a207c",
       "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pxWGEyU2N1MHYzOTJhSmk5VEJyWi01TlY2SFRsQjYzdFZYanFNdGNWQ28yazhzQ3NlcjVWSkJzdnFBZUI4aHBoWEViUThSaFdQWXdkR2pZWTEzS0Jyc01oLW5VUXh4TEVNMWl2NHhleVFaRFdyQnp2VUFVX01TbXhZVWIycVk?oc=5",
-      "date": "2026-12-17T20:45:34Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
+      "date": "2026-12-17T20:47:36Z",
       "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -6209,13 +6209,19 @@
       "kind": "media"
     },
     {
-      "id": "361ca564df7ac7342443",
-      "title": "Could a short tail mean a new monkey species in Laos? Some scientists think so",
-      "url": "https://news.mongabay.com/2026/11/could-a-short-tail-mean-a-new-monkey-species-in-laos-some-scientists-think-so/",
-      "date": "2026-11-20T17:30:56Z",
-      "summary": "There is no body. No genetic evidence — yet. There are just photos, but some scientists say those photos show a distinct enough primate to declare it a new species: the short-tailed langur, or Trachypithecus brevicaudus. The proposed species was…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
+      "id": "db6fa911b4cfc178b50a",
+      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
+      "date": "2026-11-13T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.envres.2026.126190",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
+      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6282,7 +6288,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 38,
       "ok": true
     },
     {

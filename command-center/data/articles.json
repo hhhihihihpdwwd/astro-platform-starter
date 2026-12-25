@@ -1,7 +1,61 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T10:18:47.040767Z",
+  "generated_at": "2026-12-25T17:22:44.400862Z",
   "articles": [
+    {
+      "id": "66da98bcc9310c89a14c",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+      "date": "2026-12-25T14:50:45Z",
+      "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "f5ba9f7cdb8bbb1c7869",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "date": "2026-12-25T14:43:02Z",
+      "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "dfd7b9787b98df3fa51e",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "date": "2026-12-25T12:00:53Z",
+      "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "75f6b8c15a59ad1b7202",
+      "title": "Artenschutz in Warendorf: Gemeinsamer Einsatz rettet Rohrweihen-Nachwuchs - Die Glocke",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWDQ3NFAwZjBIRW9EeGZJclE1VkRNeGpqa185Tk5jNVhRQlh0dlZXQ0xpRXV5dGxmTWlZZlgtQXhpQjAwNlFSbnlnN2RKTmFyOU1zN1VOQmRlVmRVUkpYTW5qMEtBcXBMa0NYRmVOWm9lc1NoYTBuejlVczlaMnZIZ2ZRZTNJcEgwMHRmWWZMdUxCUFVlOVN1Szg0cjBpclBYV2ZhUWg4NVlTdnktRDBubzEySHU3d3NiSjJRUE44ZVBrS21VLWdtRC1ZU0t0OVAwWG8yNTBKcmNJZWRpd1E?oc=5",
+      "date": "2026-12-25T12:00:00Z",
+      "summary": "Artenschutz in Warendorf: Gemeinsamer Einsatz rettet Rohrweihen-Nachwuchs Die Glocke",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "07795d6199e137dd6228",
+      "title": "Artenschutz neu gedacht: Forscher definieren globale Hotspots der Biodiversität - FAZ",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnIyOXB0aW5BckRSbDh6WkVEQTN2Z21hTWRFWHNrVHFNMWhuandtLWp4NWVWWW43enJudU93TTFVSXRGWjUzNVNBVGJ0XzRlS1pyYUkzV09xdklWU3psYjhQcmNsb2dfNTJ0VW1Ka2I0UGVsWlYzQXBXRm9kNU54SWYwRnJyc2M1aGhUYXJWalFpUWdSYTdJSFBlNVpnTmJEbjJ3Y3EydHMxSlU1bWlELXRxN1FGcEpoZ3pmb0ZPVDlWV3p6eEMxV2VtNG1tSWFPZzc3UGxVaWxPNHJlSlE?oc=5",
+      "date": "2026-12-25T11:55:39Z",
+      "summary": "Artenschutz neu gedacht: Forscher definieren globale Hotspots der Biodiversität FAZ",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "cb788bde57d0b746eddd",
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+      "date": "2026-12-25T09:22:07Z",
+      "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "d920421afeb15beb210a",
       "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
@@ -99,6 +153,15 @@
       "date": "2026-12-24T15:10:09Z",
       "summary": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "49926b32fbf3445dee64",
+      "title": "16 Talking Parrots Rescued in Córdoba and Alleged Illegal Wildlife Trade Network Dismantled - Noticias Ambientales",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWdGZjY2VDh3b3Bvb2l1TlV2bXBXVnFMZGxkcEhlbEpDWU5rbUk0Q0JvZXdCcUdqa2l5U3pZZktQd29CMGNxbkVOR09oUHY5SkZWMHpheHdEZldtZU1IZ1hXbmRvQUVZT3k2NG9vNnJ6OThSM3JUOENUcGFueXc1bkFBUTFPdE9DRmZ3RTBsdUM0MVFUR29RNE9ycU9OT20wMWtXMGlTWExXdkxGWTc5X3hQbFBzWGlxSG9pbkNDX1hwRUw3UWVOX1VYRzfSAdIBQVVfeXFMUF84dGZSRkZBMERzSEE3V2NYWFV6QXNJNG5NT1p0NHlwaFM5SFBFS21zZVNCX3BJOFljMUpJRV9ueHB6aDQ4Z3RYNWtfbHZFSms5bXNWU0xsUkxaeVpjZTJubzNsSFBQV1o4NEJnLWpaY29UTVhOaGhSMWptMDhSejVaUTFDODJFYUdLTjF6TnU4Zk5PMllWV3RJV3FVNUlOendFbU84NnFVRjRRX1BGcnRzQkdLQW95UFBQZlZRMlpqY2RlVFdfaC1zS3Q3d0RKSXNn?oc=5",
+      "date": "2026-12-24T15:05:16Z",
+      "summary": "16 Talking Parrots Rescued in Córdoba and Alleged Illegal Wildlife Trade Network Dismantled Noticias Ambientales",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -226,6 +289,21 @@
       "summary": "Laos nationals detained over wildlife trafficking in Srepok sanctuary Phnom Penh Post",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
+    },
+    {
+      "id": "b01c6ee93dc70c03a420",
+      "title": "Comparative assessment of macrofaunal biodiversity in kelp aquaculture sites: Implications for marine ecosystems.",
+      "date": "2026-12-24T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120761",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Understanding the ecological effects of seaweed aquaculture is essential for informed licensing as European production expands. Seaweed farms can alter seabed biodiversity through organic matter deposition while also enhancing biodiversity by providing habitat and feeding opportunities. However, seaweed farms may also facilitate the spread of invasive non-native species, acting as dispersal stepping stones, with potential consequences for biodiversity, and ecosystem resilience. This study quantified biodiversity associated with seaweed farms and evaluated their role in local food webs. Two cultivated kelp species, Sacchari",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Understanding the ecological effects of seaweed aquaculture is essential for informed licensing as European production expands. Seaweed farms can alter seabed biodiversity through organic matter deposition while also enhancing biodiversity by providing habitat and feeding opportunities. However, seaweed farms may also facilitate the spread of invasive non-native species, acting as dispersal stepping stones, with potential consequences for biodiversity, and ecosystem resilience. This study quantified biodiversity associated with seaweed farms and evaluated their role in local food webs. Two cultivated kelp species, Sacchari",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "d58d27c54ac45bdc69d8",
@@ -972,10 +1050,10 @@
       "kind": "media"
     },
     {
-      "id": "1680abf265246e7a207c",
+      "id": "d5ce2cb456f6329cb139",
       "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
-      "date": "2026-12-17T20:47:36Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pxWGEyU2N1MHYzOTJhSmk5VEJyWi01TlY2SFRsQjYzdFZYanFNdGNWQ28yazhzQ3NlcjVWSkJzdnFBZUI4aHBoWEViUThSaFdQWXdkR2pZWTEzS0Jyc01oLW5VUXh4TEVNMWl2NHhleVFaRFdyQnp2VUFVX01TbXhZVWIycVk?oc=5",
+      "date": "2026-12-17T20:45:34Z",
       "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -2076,15 +2154,6 @@
       "kind": "media"
     },
     {
-      "id": "8627f9accb502b6f5d07",
-      "title": "What DNA evidence could reveal in Australia’s wildlife trafficking cases - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzRqTGlNdTltLW00U2d4b0t1aDZWR04zUHliV2ItRnZNR01GRlhXeXlTWlVMRUc1ajBJQ2ZCcFhmVzBCbllkS1czVzJrbFZhRjFRWFllMzAyQmwyd3lpOE5SM1hPYTdVdDBYaGJMTXF4T0I2WFFNczVxcHpXMUY5MlFhZFg2UmxlS3ZHWDlEZnE3ZEo0ZVp4WWNhcXV2ckx2UUNwSA?oc=5",
-      "date": "2026-12-10T21:35:01Z",
-      "summary": "What DNA evidence could reveal in Australia’s wildlife trafficking cases Earth.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "30051fe0b89b1937dba1",
       "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
       "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
@@ -2235,6 +2304,15 @@
       "date": "2026-12-10T09:48:00Z",
       "summary": "Nationalpark: Eine Million Euro für Artenschutz Dolomitenstadt",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "8627f9accb502b6f5d07",
+      "title": "What DNA evidence could reveal in Australia’s wildlife trafficking cases - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzRqTGlNdTltLW00U2d4b0t1aDZWR04zUHliV2ItRnZNR01GRlhXeXlTWlVMRUc1ajBJQ2ZCcFhmVzBCbllkS1czVzJrbFZhRjFRWFllMzAyQmwyd3lpOE5SM1hPYTdVdDBYaGJMTXF4T0I2WFFNczVxcHpXMUY5MlFhZFg2UmxlS3ZHWDlEZnE3ZEo0ZVp4WWNhcXV2ckx2UUNwSA?oc=5",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "What DNA evidence could reveal in Australia’s wildlife trafficking cases Earth.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6138,84 +6216,6 @@
       "summary": "There is no body. No genetic evidence — yet. There are just photos, but some scientists say those photos show a distinct enough primate to declare it a new species: the short-tailed langur, or Trachypithecus brevicaudus. The proposed species was…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
-    },
-    {
-      "id": "9c887c39b3bb5d9ea3c7",
-      "title": "UN climate talks slammed by activists, leaders as fossil fuels go unmentioned in draft agreement",
-      "url": "https://news.mongabay.com/short-article/2026/11/un-climate-talks-slammed-by-activists-leaders-as-fossil-fuels-go-unmentioned-in-draft-agreement/",
-      "date": "2026-11-20T17:07:44Z",
-      "summary": "ANTALYA, Turkey (AP) — Negotiators are still seeking concrete commitments for nations to transition away from fossil fuels, as this year’s U.N. climate summit reaches its final day. Friday marks the official end of this year’s two-week summit, known…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "c5dbf4528ca614e14967",
-      "title": "Floating wind is building ‘A lot of momentum’ toward commercialization",
-      "url": "https://news.mongabay.com/2026/11/floating-wind-is-building-a-lot-of-momentum-toward-commercialization/",
-      "date": "2026-11-20T15:18:42Z",
-      "summary": "It’s a little-known, nascent sustainable technology on the verge of commercialization: Floating wind turbines deployed across deep ocean waters could unlock vast amounts of renewable energy in the coming decades. For some countries (including China,…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "7e5fe61c0a2e2ffa7edb",
-      "title": "US Senate approves bill to speed up permitting reviews for energy projects and datacenters",
-      "url": "https://www.theguardian.com/us-news/2026/nov/20/senate-energy-datacenters-review-bill",
-      "date": "2026-11-20T15:09:09Z",
-      "summary": "Bipartisan legislation now goes to the House amid concerns by some Democrats and environmental groups The Senate approved bipartisan legislation on Thursday aimed at speeding up permitting reviews to build power plants, transmission lines and other…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "5f4e3978f648ecb3fb48",
-      "title": "Der Kreis muss bezahlbare Lösungen finden: Südlohn zahlt hohen Preis für Artenschutz - Münsterland Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk5CcG9xcGFXS2o3YjFVSGRuLVVEdDhPMjY1d2xuWDk0UlpwWjNmQklBd3NSVFhSaW5hTGgzVk12aE5yVnBTV192Z1VDdmxZNWZ2WGxHYjd2MWEzcWZIbmZOekhGTDJkeVlOY2pOR3Q4Yjg3WVhRLTVuWEJCV3FXRlZUandCakd4UGNzbW45QlU1VHhpOVFCcDVqMTVRRllOMWxUVmdCN2dXNWJDbURqTVRCSXhDTXNCcWdCYlVKWWRIeWk0YkxTOWJTUGF5UTBNWEdtbmhwY0l6clk?oc=5",
-      "date": "2026-11-20T14:35:00Z",
-      "summary": "Der Kreis muss bezahlbare Lösungen finden: Südlohn zahlt hohen Preis für Artenschutz Münsterland Zeitung",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f21bb3e058a31feca787",
-      "title": "Media advisory - Agriculture and Fisheries Council of 23 November 2026",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/media-advisory-agriculture-and-fisheries-council-of-23-november-2026/",
-      "date": "2026-11-20T14:30:00Z",
-      "summary": "Main agenda items, approximate timing, public sessions and press opportunities.",
-      "source": "EU-Rat – Pressemitteilungen",
-      "kind": "policy"
-    },
-    {
-      "id": "f10acf8616337e68ccee",
-      "title": "These US fishers see offshore wind as a ‘godsend’. Trump wants to shut it down",
-      "url": "https://www.theguardian.com/environment/2026/nov/20/offshore-wind-farms-trump-fishers",
-      "date": "2026-11-20T14:00:31Z",
-      "summary": "Despite the president’s attacks, Sea Services is training New England fishers in offshore wind construction and providing them with a second income stream On a rainy September morning, the Pamela Ann, a rusty, 86ft (26-metre) scallop boat, docked in…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "da3d31f8cf5c5bfa4223",
-      "title": "Last Javan rhino habitat caught between mining plans and relocation debate",
-      "url": "https://news.mongabay.com/2026/11/last-javan-rhino-habitat-caught-between-mining-plans-and-relocation-debate/",
-      "date": "2026-11-20T12:30:07Z",
-      "summary": "JAKARTA — Indonesian lawmakers and environmental groups are urging the government to revoke a mining map covering part of the waters around Ujung Kulon National Park, home to the world’s last surviving Javan rhinos. The calls were in response to a…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "db6fa911b4cfc178b50a",
-      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.envres.2026.126190",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6258,7 +6258,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 20,
+      "count": 21,
       "ok": true
     },
     {
@@ -6270,7 +6270,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
+      "count": 7,
       "ok": true
     },
     {
@@ -6282,7 +6282,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 39,
       "ok": true
     },
     {

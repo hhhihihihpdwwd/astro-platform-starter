@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T10:19:26.199865Z",
-  "last_successful_at": "2026-12-25T10:19:26.199865Z",
+  "checked_at": "2026-12-25T17:23:17.609808Z",
+  "last_successful_at": "2026-12-25T17:23:17.609808Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1783,12 +1783,12 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 26
+      "count": 24
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
@@ -1798,7 +1798,7 @@
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",

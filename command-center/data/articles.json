@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T22:11:49.045967Z",
+  "generated_at": "2026-12-25T02:45:05.888062Z",
   "articles": [
+    {
+      "id": "91721c8772707a241a4e",
+      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+      "date": "2026-12-24T22:55:12Z",
+      "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "0e42491aa6d1034a04c7",
       "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
@@ -2022,15 +2031,6 @@
       "kind": "media"
     },
     {
-      "id": "8627f9accb502b6f5d07",
-      "title": "What DNA evidence could reveal in Australia’s wildlife trafficking cases - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzRqTGlNdTltLW00U2d4b0t1aDZWR04zUHliV2ItRnZNR01GRlhXeXlTWlVMRUc1ajBJQ2ZCcFhmVzBCbllkS1czVzJrbFZhRjFRWFllMzAyQmwyd3lpOE5SM1hPYTdVdDBYaGJMTXF4T0I2WFFNczVxcHpXMUY5MlFhZFg2UmxlS3ZHWDlEZnE3ZEo0ZVp4WWNhcXV2ckx2UUNwSA?oc=5",
-      "date": "2026-12-10T21:35:01Z",
-      "summary": "What DNA evidence could reveal in Australia’s wildlife trafficking cases Earth.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "30051fe0b89b1937dba1",
       "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
       "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
@@ -2181,6 +2181,15 @@
       "date": "2026-12-10T09:48:00Z",
       "summary": "Nationalpark: Eine Million Euro für Artenschutz Dolomitenstadt",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "8627f9accb502b6f5d07",
+      "title": "What DNA evidence could reveal in Australia’s wildlife trafficking cases - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzRqTGlNdTltLW00U2d4b0t1aDZWR04zUHliV2ItRnZNR01GRlhXeXlTWlVMRUc1ajBJQ2ZCcFhmVzBCbllkS1czVzJrbFZhRjFRWFllMzAyQmwyd3lpOE5SM1hPYTdVdDBYaGJMTXF4T0I2WFFNczVxcHpXMUY5MlFhZFg2UmxlS3ZHWDlEZnE3ZEo0ZVp4WWNhcXV2ckx2UUNwSA?oc=5",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "What DNA evidence could reveal in Australia’s wildlife trafficking cases Earth.com",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -5585,11 +5594,11 @@
       "kind": "media"
     },
     {
-      "id": "91c43b51412e3c927660",
-      "title": "Artenrückgang: Jagd behebt keine Lebensraumverluste - Wildtierschutz Deutschland e.V.",
+      "id": "f7884314f4856028c2d2",
+      "title": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist - Wildtierschutz Deutschland e.V.",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
       "date": "2026-11-24T08:00:00Z",
-      "summary": "Artenrückgang: Jagd behebt keine Lebensraumverluste Wildtierschutz Deutschland e.V.",
+      "summary": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist Wildtierschutz Deutschland e.V.",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6185,24 +6194,6 @@
       "kind": "media"
     },
     {
-      "id": "a875abbffbef59a8b568",
-      "title": "Three Lion Cubs, Two Tiger Cubs and Other Protected Animals Seized in Suspected Wildlife Trafficking Operation - Central News South Africa",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0xadGtrb0Nza2VicUJhNFhhOVJVOTczUmR4UkVsbXlINldGYk16QmtDVGlqcUEwcTI1cXQxSWdjUjNZdUxMUGZnZWRhSnFxR3ZtbXYzdnhnaUxnNXJYNVZvTmJYdGM1UjZDMHZHaDl5YVJJa2RJTTN1a19PcmRkb1RWVDJWRjhpSVFfdUhoOGxMUWRobjkwYkl4ZHAtalBYZEgwTVh2LTFseElBbFZHcFFFbTVzRVBjYjVlN09pNDR4LTJLRHBKZWNTM1RDQmZOTkE?oc=5",
-      "date": "2026-11-20T10:00:15Z",
-      "summary": "Three Lion Cubs, Two Tiger Cubs and Other Protected Animals Seized in Suspected Wildlife Trafficking Operation Central News South Africa",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "bf963e5b855f92a30d8c",
-      "title": "Week in wildlife: Christmas crabs, a shy possum and baboons taking liberties",
-      "url": "https://www.theguardian.com/environment/gallery/2026/nov/20/week-in-wildlife-christmas-crabs-a-shy-possum-and-baboons-taking-liberties",
-      "date": "2026-11-20T08:00:25Z",
-      "summary": "This week’s best wildlife photographs from around the world Continue reading...",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6216,6 +6207,21 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
       "abstract_origin": "Europe PMC abstract excerpt"
+    },
+    {
+      "id": "a6ee0eaa5091671684d0",
+      "title": "Old but cool: Historic masonry seawalls provide thermal benefits for marine wildlife along urbanised coasts.",
+      "date": "2026-11-11T00:00:00Z",
+      "url": "https://doi.org/10.1016/j.marenvres.2026.108551",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes ",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Crevices and overhangs are characteristic features of historic masonry in coastal structures including seawalls, harbours and breakwaters. By providing shelter from heat and desiccation, these features may act as important refuges for colonising wildlife during prolonged periods of aerial exposure. However, unlike natural rock and modern coastal infrastructure, the thermal characteristics of historic masonry structures and their associated microhabitats have not been quantitatively assessed. Temperature logging and infrared thermography were used to compare external (exposed surface) and internal (crevice) thermal regimes among historic masonry seawalls, modern concrete infrastructure and natural rock at four UK study sites. Differences in the richness and abundance of canopy-forming species with surface-cooling effects were also quantified to assess the potential contribution of biological cover to thermal conditions on each substrate. Natural rock exhibited the lowest mean external surface temperatures across the study sites. Historic masonry surfaces were consistently cooler than concrete, except at one location, where elevated surface temperatures were associated with extensive colonisation by the black lichen Hydropunctaria maura. Crevices in historic masonry and natural rock provided thermal buffering relative to exposed surfaces, creating greater spatial heterogeneity in thermal conditions than on topographically uniform concrete infrastructure. Historic masonry walls also supported a significantly greater abundance of canopy-forming organisms than the concrete walls at each site. Our findings indicate that historic masonry shares thermally beneficial characteristics with natural rock that are largely absent from modern concrete infrastructure, extending our understanding of the ecological benefits provided by heritage assets along urbanised coasts.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6276,13 +6282,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 30,
+      "count": 29,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 36,
       "ok": true
     },
     {
@@ -6300,8 +6306,8 @@
     {
       "name": "Crossref: marine mammal conservation",
       "kind": "study",
-      "count": 12,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: elephant conservation",
@@ -6328,11 +6334,16 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: marine mammal conservation",
+      "error": "The read operation timed out"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "id": "231addc86fb31f829c63"
   }
 }

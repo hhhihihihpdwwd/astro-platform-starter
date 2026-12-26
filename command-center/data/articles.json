@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T15:39:12.090291Z",
+  "generated_at": "2026-12-26T19:42:21.020811Z",
   "articles": [
+    {
+      "id": "a77ad48f80e4a882fce4",
+      "title": "Mission Artenschutz - Hilfe für bedrohte Wildtiere (Doku-Reihe): Samstag, 26.12., 15:00, Phoenix - tele.at",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3FqS0hxdWduSFRjczdtYUc0QjFfNElveDVuWFBhSk42NG1WbDh6eWQ3MC1FdnpGSFpaOW1VMnN3Mlo0a2V6emlSbDJNeGpoVEJFSXVqc1ktRTlNUjkwampqZjlwYklLNEpKdUZpWmZEdG1VZnA0Vk0yNl9YaDBJUjE3elh5Nkt0MEJ0ZkR1UklsOFZtR1dILTgyS2h5UQ?oc=5",
+      "date": "2026-12-26T12:35:58Z",
+      "summary": "Mission Artenschutz - Hilfe für bedrohte Wildtiere (Doku-Reihe): Samstag, 26.12., 15:00, Phoenix tele.at",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "ad9a9cb7d0758a041f4a",
       "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
@@ -6194,15 +6203,6 @@
       "kind": "media"
     },
     {
-      "id": "9c3bf8e87c521fcaa201",
-      "title": "Hormuz swim highlights environmental cost of war",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1gr27xplo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-21T16:12:31Z",
-      "summary": "Ocean campaigner Lewis Pugh completes Hormuz challenge and warns of lasting environmental damage.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6270,19 +6270,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 29,
+      "count": 30,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 37,
+      "count": 39,
       "ok": true
     },
     {

@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T02:19:19.726399Z",
+  "generated_at": "2026-12-26T09:01:16.214960Z",
   "articles": [
+    {
+      "id": "cd6eb293c7777560e194",
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "date": "2026-12-26T08:00:17Z",
+      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "233b93f268fd5b8c45e2",
+      "title": "Year in wildlife – in pictures",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+      "date": "2026-12-26T08:00:16Z",
+      "summary": "We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the world Continue reading...",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "fb8c6990a7e746f7cd1a",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "date": "2026-12-26T07:27:33Z",
+      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "ebe5bc97c7511b3f6a6c",
+      "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+      "date": "2026-12-26T06:00:14Z",
+      "summary": "The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of success From above, the Mesola forest looks like a green island in a human-made sea of fields, canals and…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "66da98bcc9310c89a14c",
       "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
@@ -252,15 +288,6 @@
       "date": "2026-12-24T06:00:54Z",
       "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s…",
       "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "eb1fac43e8d8c7f6711a",
-      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
-      "date": "2026-12-24T05:49:41Z",
-      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1932,6 +1959,15 @@
       "date": "2026-12-12T06:00:33Z",
       "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "eb1fac43e8d8c7f6711a",
+      "title": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku - ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNXpDSzBkYTJNVmVJUVYtWTJBN1ZvNzhnT3hqdTBXYi1sUFFYLW0wMXowN3RGSWlEcWxVa2thOUtLbVhRdHVidTN5TDFKV0h3aXNvYkJya2tnek1MdDgtLUtKQWwyb2Rm?oc=5",
+      "date": "2026-12-12T01:12:51Z",
+      "summary": "360° Reportage - Kambodscha, wo der Artenschutz neue Wege geht - Die ganze Doku ARTE.tv",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6167,48 +6203,6 @@
       "kind": "media"
     },
     {
-      "id": "4f87b529b60104c71cd5",
-      "title": "Life cycle assessment of marine biodiversity restoration: Case study of European flat oyster (Ostrea edulis) in Nora Lagoon.",
-      "date": "2026-11-21T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.jenvman.2026.131407",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Marine ecosystem restoration is increasingly recognized as a key strategy to reverse biodiversity loss and support the recovery of ecosystem services. However, the environmental burdens generated by restoration activities are rarely quantified. This study investigates whether Life Cycle Assessment (LCA) can support the design and management of environmentally sustainable marine restoration interventions. Using the restoration of the European flat oyster (Ostrea edulis) in the Nora Lagoon (Italy) as a case study, a cradle-to-deployment LCA was performed, including adult collection, hatchery stage at laboratory scale, transp",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Marine ecosystem restoration is increasingly recognized as a key strategy to reverse biodiversity loss and support the recovery of ecosystem services. However, the environmental burdens generated by restoration activities are rarely quantified. This study investigates whether Life Cycle Assessment (LCA) can support the design and management of environmentally sustainable marine restoration interventions. Using the restoration of the European flat oyster (Ostrea edulis) in the Nora Lagoon (Italy) as a case study, a cradle-to-deployment LCA was performed, including adult collection, hatchery stage at laboratory scale, transportation, and field deployment. Environmental impacts were assessed and complemented by LCA-based biodiversity indicators, sensitivity analyses, and an evaluation of shell-based carbon sequestration potential. Results showed that the deployment phase was the main contributor to global warming potential, marine eutrophication, and biodiversity impacts, whereas hatchery stage dominated cumulative energy demand and water use. The nursery stage of laboratory rearing and the use of imported commercial feed emerged as major hotspots. Alternative scenarios based on renewable electricity and modified transport logistics reduced several impact categories, with local feed production providing potentially the most balanced improvements. Although restored oysters stored biogenic carbon, sequestration remained negligible compared with project emissions over a 10-year period. The study demonstrates that LCA is an effective decision-support tool for identifying environmental hotspots, optimizing restoration strategies, and integrating sustainability considerations into marine biodiversity restoration planning.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "e2afe720fd225339567f",
-      "title": "Birds killed in blaze at one of the largest foie gras farms in the US",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gn0dg9194o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T22:57:26Z",
-      "summary": "Hundreds of young birds were also rescued from the fire, which comes as foie gras is under renewed scrutiny over animal welfare concerns.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "68cd764eddf744cbf907",
-      "title": "Renovated BUGarium in the US aims to connect people and insects",
-      "url": "https://news.mongabay.com/short-article/2026/11/renovated-bugarium-in-the-us-aims-to-connect-people-and-insects/",
-      "date": "2026-11-20T19:59:10Z",
-      "summary": "For many people a trip to the zoo is an opportunity to see favorite animals like gorillas, giraffes and lions. But in Alburquerque, New Mexico, U.S., visitors can add spiders, scorpions and ants to their must-see list at the ABQ BioPark BUGarium.…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "5ff66ea091226c9cb8a6",
-      "title": "Where family foundations can help marine conservation",
-      "url": "https://news.mongabay.com/2026/11/where-family-foundations-can-help-marine-conservation/",
-      "date": "2026-11-20T17:48:02Z",
-      "summary": "COP17 ended in Armenia amid disappointment over the lack of concrete measures to reduce biodiversity loss by 2030. Finance was a sore point. Philanthropy is only a small part of that picture, but foundations can take risks that public agencies often…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6258,7 +6252,7 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 13,
+      "count": 16,
       "ok": true
     },
     {
@@ -6276,19 +6270,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 7,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 29,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 38,
       "ok": true
     },
     {
@@ -6324,8 +6318,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 4,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6334,7 +6328,20 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Crossref: illegal wildlife trade",
+      "error": "The read operation timed out"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

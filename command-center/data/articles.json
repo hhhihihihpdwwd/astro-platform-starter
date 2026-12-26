@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T09:01:16.214960Z",
+  "generated_at": "2026-12-26T15:39:12.090291Z",
   "articles": [
+    {
+      "id": "ad9a9cb7d0758a041f4a",
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "date": "2026-12-26T11:00:21Z",
+      "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "cd6eb293c7777560e194",
       "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
@@ -717,6 +726,15 @@
       "kind": "media"
     },
     {
+      "id": "1b053fc9120d3d2e6536",
+      "title": "What four African wild dogs teach us about connected landscapes - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaWkxcWQtTVpISmRPdDFnakFLUnM5ZWlYSkZ2OWtGUjFMUjE4VFBELUxNalNsY0tqTk1wOGVYTnhSVUJCamhSNC1KZGdWZFMySGQ4U1Q0TlVERWJoQjRUU2JmN01nNjBlTkczTHFPNU9mNG1OZGhNU3Z3ejRhRGtHSU9NdzZKS0J4?oc=5",
+      "date": "2026-12-21T10:01:28Z",
+      "summary": "What four African wild dogs teach us about connected landscapes International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "cd46f1734c883860c7f6",
       "title": "England’s rivers to get 10-year plan to save endangered salmon",
       "url": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
@@ -828,6 +846,15 @@
       "date": "2026-12-19T19:17:14Z",
       "summary": "Parts of the country were under drought status for a total of 148 days.",
       "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "ae95b62b233e17d632bc",
+      "title": "IFAW Invites Children and Teens in Turkmenistan to Enter Wildlife Art Contest - Turkmenportal.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWxBUC1lbFdPZGpRcHRKN1ZMT3VhVGxyUk94YzFQUXRSSEh4aGxWanZuV1BKSk5yRWVxXzRKaFNrS2xHb0RzcjRUWEtsZ2FvbzJ4a1c5Qk5mM2k4RjFyZDNqbG5TTHZtQmZtZHU0RzdwaHpqMTYtejgyOUhXX3RBRklxZkNFQnhqS3ZiV1RHOXl2c29zZDhCUTNZZWgzTU1WRTZ0eWVKanlEc1QxUVdOY21CdklIYVpMOFE?oc=5",
+      "date": "2026-12-19T17:27:00Z",
+      "summary": "IFAW Invites Children and Teens in Turkmenistan to Enter Wildlife Art Contest Turkmenportal.com",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1077,15 +1104,6 @@
       "kind": "media"
     },
     {
-      "id": "d5ce2cb456f6329cb139",
-      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pxWGEyU2N1MHYzOTJhSmk5VEJyWi01TlY2SFRsQjYzdFZYanFNdGNWQ28yazhzQ3NlcjVWSkJzdnFBZUI4aHBoWEViUThSaFdQWXdkR2pZWTEzS0Jyc01oLW5VUXh4TEVNMWl2NHhleVFaRFdyQnp2VUFVX01TbXhZVWIycVk?oc=5",
-      "date": "2026-12-17T20:45:34Z",
-      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "24c157b18416efe538d5",
       "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
       "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
@@ -1155,6 +1173,15 @@
       "date": "2026-12-17T14:00:41Z",
       "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "d5ce2cb456f6329cb139",
+      "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pxWGEyU2N1MHYzOTJhSmk5VEJyWi01TlY2SFRsQjYzdFZYanFNdGNWQ28yazhzQ3NlcjVWSkJzdnFBZUI4aHBoWEViUThSaFdQWXdkR2pZWTEzS0Jyc01oLW5VUXh4TEVNMWl2NHhleVFaRFdyQnp2VUFVX01TbXhZVWIycVk?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6176,33 +6203,6 @@
       "kind": "media"
     },
     {
-      "id": "b33808a31864ea9520d8",
-      "title": "How red squirrels made island their home",
-      "url": "https://www.bbc.co.uk/news/articles/c61k9mwxmplxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-21T12:18:55Z",
-      "summary": "Conservationists say that, with red squirrels dwindling in the UK, Jersey is an \"important refuge\".",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "25b8187d8a6c4ed49df3",
-      "title": "‘Legally, they don’t exist’: the hybrid crabs puzzling biologists and fishers",
-      "url": "https://www.theguardian.com/environment/2026/nov/21/alaska-bering-sea-heatwave-snow-tanner-hybrid-crabs-fishing-quotas",
-      "date": "2026-11-21T11:00:57Z",
-      "summary": "A heatwave in the Bering Sea that killed 10bn snow crabs has led to a new hybrid emerging that has no fishing quotas Somewhere out on the Bering Sea, hundreds of miles off the coast of Alaska, a group of researchers onboard the trawler Alaska Knight…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "eef0dfa244a7462bda08",
-      "title": "The British island that made a deal with nature",
-      "url": "https://news.mongabay.com/video/2026/11/the-british-island-that-made-a-deal-with-nature/",
-      "date": "2026-11-21T09:10:37Z",
-      "summary": "LUNDY ISLAND — United Kingdom. Out in the Bristol Channel, nestled between Wales and England, the rugged island of Lundy is one of the UK’s most pioneering conservation stories. From the return of thousands of seabirds to thriving marine life…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6270,19 +6270,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 11,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 29,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 37,
       "ok": true
     },
     {
@@ -6318,8 +6318,8 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 4,
+      "ok": true
     },
     {
       "name": "Europe PMC – Studien & Abstracts",
@@ -6328,20 +6328,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crossref: illegal wildlife trade",
-      "error": "The read operation timed out"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

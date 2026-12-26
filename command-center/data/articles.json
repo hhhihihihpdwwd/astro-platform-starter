@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:42:21.020811Z",
+  "generated_at": "2026-12-26T23:36:57.895065Z",
   "articles": [
     {
       "id": "a77ad48f80e4a882fce4",
@@ -3140,15 +3140,6 @@
       "kind": "media"
     },
     {
-      "id": "a4df2a6185e53fa814d2",
-      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjdfWXRFRFo3REN0UE9VZzhFVTJ0SmhvSUE5QkswY1ZaTnd3S093Z1g3RWhCZ3JjRlVTbnNsc2RjeV9FNTBOMjZyLVNXckN5N1ZKTlRScmRhUlpwSVpLdDlFU0JCbjVNVklhc2R1OHZ4T3JTR2hlOVpuMHRva2FqTGUyUmdBWGtCTHRnX0d2cEFVQkVSUFRFWTFhVVRFcnNKQjY0ZnNkdFZncjJkSUhHeEhHSGFFUm9WbDk5a01LMUV2akdyWWVTam1kVDZEdUkzU1V6YTBXczFCR3hmNUs3Y245Vm1vLUlf?oc=5",
-      "date": "2026-12-07T11:58:57Z",
-      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "b15980eacbbc44c8f4bf",
       "title": "Otters returning to Welsh rivers after 50 years",
       "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
@@ -3200,6 +3191,15 @@
       "date": "2026-12-07T08:01:07Z",
       "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "ad83ef10bfc14923fd20",
+      "title": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest - EKIBA | Evangelische Landeskirche in Baden",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVhFWFZWczVhdElsVVV4YjlNaTZ5UVFpOFIyeTVEZ2w1ZzU2YTBzczhUQzlIRS01cks4OGtyN29XanVwcTRLeVpXV2xnc0lVOVJsTFNRSXlrdDRFTzRnUDA0SHoydnduRTZwV05BU3JlS2JvaEcyNy1XYXVGRFg3eXJtbVpnYzJndXp2RWlBblc1SkJ6djJldzRuVHQ2Z2JPamNtMzF3MEJRUWhtQlBzT1QxeW5ta1dTT1NCa0xXS0lqVXJLVmJxY3NxSlFWWDNJSGVxOVpTQQ?oc=5",
+      "date": "2026-12-07T08:00:00Z",
+      "summary": "Kirchentür auf für den Artenschutz: Erste Pilotgemeinden stehen fest EKIBA | Evangelische Landeskirche in Baden",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6270,7 +6270,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 9,
       "ok": true
     },
     {
@@ -6332,7 +6332,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-26",
-    "id": "38bc0bd2a00c1f2cabc2"
+    "date": "2026-12-27",
+    "id": "6e2fb7a317728a7b5cd3"
   }
 }

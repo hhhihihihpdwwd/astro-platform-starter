@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T19:42:47.713018Z",
-  "last_successful_at": "2026-12-26T19:42:47.713018Z",
+  "checked_at": "2026-12-26T23:37:27.514641Z",
+  "last_successful_at": "2026-12-26T23:37:27.514641Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1672,25 +1672,6 @@
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
-    },
-    {
-      "id": "b87b1409c7feb3e0da28",
-      "title": "How Makona Ranger Station protects wildlife in Zimbabwe - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXk5Z2M5RzQ4azMzN2pRQTlucUVBV1lsQUt0VlBJQnFLT3Z4cTNQUUNnS0phRmNYMnQ4MGY4U09SU1MxWnluenRIbTVyN09TYjR6bERWSG5rNlRQRFFMVW94TWVFVk54VVlrcFF4R0ozSnNjZ05qWGhlVTNHVXJSUnp0RkZxSHk3M1E?oc=5",
-      "date": "2026-11-10T23:07:27Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
     }
   ],
   "profiles": [
@@ -1764,7 +1745,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 20
+      "count": 21
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

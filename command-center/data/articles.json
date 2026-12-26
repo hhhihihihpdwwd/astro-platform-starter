@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T22:10:24.775869Z",
+  "generated_at": "2026-12-26T02:19:19.726399Z",
   "articles": [
     {
       "id": "66da98bcc9310c89a14c",
@@ -1050,10 +1050,10 @@
       "kind": "media"
     },
     {
-      "id": "1680abf265246e7a207c",
+      "id": "d5ce2cb456f6329cb139",
       "title": "Brazil strengthens wildlife trafficking laws - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUlvdnF6T3JBOEU1Nlc3bmFmMHdqYUJGcWFBXzhjdWdhNmJBdEo1RXk2SjhYTHZYZ3RzZGhGYjRXT0FwV21vZUs4bUJBdVk2c2xnZllHRDctWFotenI3OXRFUUE0SmlFRzkwVWVEVnYwZU9vc0Rvd1RQMFJOSHJrcTVTd1VwR1RIX3Vr?oc=5",
-      "date": "2026-12-17T20:47:36Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pxWGEyU2N1MHYzOTJhSmk5VEJyWi01TlY2SFRsQjYzdFZYanFNdGNWQ28yazhzQ3NlcjVWSkJzdnFBZUI4aHBoWEViUThSaFdQWXdkR2pZWTEzS0Jyc01oLW5VUXh4TEVNMWl2NHhleVFaRFdyQnp2VUFVX01TbXhZVWIycVk?oc=5",
+      "date": "2026-12-17T20:45:34Z",
       "summary": "Brazil strengthens wildlife trafficking laws International Fund for Animal Welfare | IFAW",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -6288,7 +6288,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 39,
       "ok": true
     },
     {
@@ -6338,7 +6338,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-25",
-    "id": "231addc86fb31f829c63"
+    "date": "2026-12-26",
+    "id": "38bc0bd2a00c1f2cabc2"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T23:36:57.895065Z",
+  "generated_at": "2026-12-27T02:50:28.113589Z",
   "articles": [
     {
       "id": "a77ad48f80e4a882fce4",
@@ -4607,6 +4607,19 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
+      "id": "685feb829f8aee437bc1",
+      "title": "Admixed Tree Species in Beech Forests Increase Landscape-Scale Biodiversity but Not Fully Preserve Natural Communities.",
+      "date": "2026-12-01T00:00:00Z",
+      "url": "https://doi.org/10.1002/eap.70414",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "A diversification of tree species composition in managed forests is seen as beneficial for forest productivity, stability, and biodiversity. In Central Europe, mixed forests of European beech, the naturally predominant tree species, with other tree species are currently promoted to increase forest stability, for example, against the effects of climate change. However, the impact of such tree species mixtures on biodiversity can vary between taxonomic and functional groups, and with the identity of the admixed tree species. They can also cause distinct shifts in species composition. By combining 41 mature forest stands of a",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+    },
+    {
       "id": "2414eb0dba81fb89a632",
       "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
       "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
@@ -6201,21 +6214,6 @@
       "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
       "source": "BBC – Wissenschaft & Umwelt",
       "kind": "media"
-    },
-    {
-      "id": "db6fa911b4cfc178b50a",
-      "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
-      "date": "2026-11-13T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.envres.2026.126190",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wildfire is an escalating threat to forest ecosystem health, yet post-fire management still lacks the timely and systematic consideration of biodiversity loss and biotic disruption. Here, we present an integrative eDNA-satellite-AI monitoring framework that combines environmental DNA (eDNA) metabarcoding, satellite-derived burn-severity mapping, and explainable AI (XAI) to quantify post-fire ecosystem changes. Using Sentinel-2 imagery, we first quantitatively assessed the wildfire severity at study sites differentiated by the extent of fire damage (control, damaged, and extremely damaged). eDNA was then collected from wate",
-      "abstract_origin": "Europe PMC abstract excerpt"
     }
   ],
   "sources": [
@@ -6282,7 +6280,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 39,
+      "count": 37,
       "ok": true
     },
     {

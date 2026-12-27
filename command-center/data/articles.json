@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T16:55:48.224036Z",
+  "generated_at": "2026-12-27T21:25:07.340726Z",
   "articles": [
     {
       "id": "f6de459c03490a6d2a64",
@@ -6276,13 +6276,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 30,
+      "count": 29,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 38,
+      "count": 37,
       "ok": true
     },
     {

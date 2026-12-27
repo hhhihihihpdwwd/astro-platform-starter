@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T10:06:28.802247Z",
+  "generated_at": "2026-12-27T16:55:48.224036Z",
   "articles": [
+    {
+      "id": "f6de459c03490a6d2a64",
+      "title": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis - MOZ.de",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPczAxQ2FuMUdKNkl6TUNNcnB5ZVQ2V2xKbno1WTBsNC11UzdMUzVUdVA3OGpjNE42b3NwS2Y3c2VsM0JUSndsUjR0Q2IzRWhUTFR2THVvLUJpZ1JoX3M3anFNdC1Tcy1xRTZXU09WVkUya0lBcTdNM0RjNHRGX2w0aHVSa0lqNEhZQ25RdjhNbzVtY3hjdTJCc1NxbHoxaWU2LTVoMlptZTAyY0NOVHVMdVBxQ1RSMzVVZ20zc2ZVME4ySzZOYVEta0E5SnJ3MW41STdCYXRmRWhBdXJH?oc=5",
+      "date": "2026-12-27T15:00:00Z",
+      "summary": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis MOZ.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "41c66bb9b3145945d876",
+      "title": "France steps up efforts to tackle illegal wildlife trade fuelled by social media - Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GYjhaTHNIRUstVXZiVVJtbkNqTzRTYUtrQ1hVQjdXaDFJWGxtZ0NWUDREUDJGQ0lubTk3eV9PRGxCU1JlbkN1WVoyT3QtQVVwZHU4dmM1ZlVtYno2eEtYUEVqVEJ2WmfSAVxBVV95cUxQMlVyWVdmdEZMSGRWcVktaTRaZWstMm1GTXpSZWJhRW1lNUwydFFDVElBa2wzNWFhd0FXb3VlVVJjT0VxU29ZZmVnWEx4Snl3YlVTSVFEY051cTFlMA?oc=5",
+      "date": "2026-12-27T13:40:00Z",
+      "summary": "France steps up efforts to tackle illegal wildlife trade fuelled by social media Modern Ghana",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "a25d73eba359132c3b19",
       "title": "Beavers and their baby create new wetland habitat",
@@ -24,7 +42,7 @@
       "id": "4c6379719333a3ba9151",
       "title": "Wildlife trafficking crackdown leads to arrests - Daily Express Malaysia",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3AwYy16TWMzN3h1azlLUXFoRHRleFdRejlrNjVrRTliQ1BDMDZtNndrZnh2c09BWkRVMkV4YWt4M2gxRE8wa09JX04wOVpaZUNnRnhIZnhrVXVVN3EwWUVXbVdGM0hRc1ZrTTlRUEktU09YOFk0YXV3X2xzMGlIaHlvXzhjZlVEQm90SFZHUFVIYS1UY193?oc=5",
-      "date": "2026-12-27T04:27:22Z",
+      "date": "2026-12-27T04:42:29Z",
       "summary": "Wildlife trafficking crackdown leads to arrests Daily Express Malaysia",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
@@ -6185,24 +6203,6 @@
       "kind": "media"
     },
     {
-      "id": "be4216e13a2d75b8ffea",
-      "title": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-      "url": "https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war",
-      "date": "2026-11-22T13:36:01Z",
-      "summary": "UN patron Lewis Pugh saw ships ablaze and fighter jets overhead during three-day swim as Iran conflict continues A British endurance swimmer has completed a three-day swim through the strait of Hormuz to highlight the environmental cost of the Iran…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "83d9ad3014ecc740a48d",
-      "title": "New draft deal aims to avert collapse of talks at COP31 climate summit",
-      "url": "https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-22T06:54:06Z",
-      "summary": "The UN COP31 meeting in Turkey enters a second day of overtime as countries struggle to reach an agreement.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6276,7 +6276,7 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 28,
+      "count": 30,
       "ok": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T02:51:05.008716Z",
-  "last_successful_at": "2026-12-27T02:51:05.008716Z",
+  "checked_at": "2026-12-27T10:06:52.246165Z",
+  "last_successful_at": "2026-12-27T10:06:52.246165Z",
   "articles": [
     {
       "id": "93a269fd625504c424c3",
@@ -1749,34 +1749,25 @@
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · deutscher Medienmarkt",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "IFAW · deutsches Team in deutschen Medien",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

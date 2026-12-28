@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T01:40:56.228691Z",
-  "last_successful_at": "2026-12-28T01:40:56.228691Z",
+  "checked_at": "2026-12-28T08:53:11.978786Z",
+  "last_successful_at": "2026-12-28T08:53:11.978786Z",
   "articles": [
+    {
+      "id": "f6d4915fa7e5e064054a",
+      "title": "Protecting wildlife rangers in Zambia - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG95QVpJUG15Q2F2VDk3UFY5MFk4Vzdld2JWbk5XS1pLMFE1c19rbHZXQ1Jka0M4bnVFQkVmS3U3QmtQNFVnaVVsY29Xb2p5UXhMaEN4djEwbkRwUFE3Xzc0ZTlOVUQ5U3kzZGE2LVY1NjVwdlE0S2x0TWZ0YThmYXJOdw?oc=5",
+      "date": "2026-12-28T08:40:30Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "93a269fd625504c424c3",
       "title": "Advancing and defending US wildlife protections in 2026 - International Fund for Animal Welfare | IFAW",
@@ -1744,8 +1763,8 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 23
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
@@ -1768,11 +1787,6 @@
       "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

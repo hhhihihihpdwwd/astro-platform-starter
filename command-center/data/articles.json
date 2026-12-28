@@ -1,7 +1,52 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T01:40:12.201341Z",
+  "generated_at": "2026-12-28T08:52:08.608836Z",
   "articles": [
+    {
+      "id": "f6d4915fa7e5e064054a",
+      "title": "Protecting wildlife rangers in Zambia - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG95QVpJUG15Q2F2VDk3UFY5MFk4Vzdld2JWbk5XS1pLMFE1c19rbHZXQ1Jka0M4bnVFQkVmS3U3QmtQNFVnaVVsY29Xb2p5UXhMaEN4djEwbkRwUFE3Xzc0ZTlOVUQ5U3kzZGE2LVY1NjVwdlE0S2x0TWZ0YThmYXJOdw?oc=5",
+      "date": "2026-12-28T08:40:30Z",
+      "summary": "Protecting wildlife rangers in Zambia International Fund for Animal Welfare | IFAW",
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "f36dc7f356cd45eb1585",
+      "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+      "url": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+      "date": "2026-12-28T07:46:41Z",
+      "summary": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "faf83b2384cc69ca9fb5",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - STERN.de",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVU1SMTlJeWZxRTZqY1hGV3hQSmJocG5YV1Q4dDBfM3VuOHZBQ0h6YjJwNC05S21Vbl9EZDhIXzBFc21oaWNNM2ZsVEdtRnVjcVE3TlhrRWs5MC1XX3c3M3Z3TUxEYm1Wb1FFcGxEMV8xNjUwRUpEM2ZZYWs5MGZzSXR5Nzh2eWpvOWw1MVlVbzJHTzZTRTJDanFGZ2hpV19hNUtTUERJcl96NkE0d2xUaEM4dzdzZFVPXzdJYmpmQS1XQWROY1NMX2EzYmNTM2NiWUcybjVn?oc=5",
+      "date": "2026-12-28T07:19:22Z",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer STERN.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "05808ed1f7581f7341b0",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Saarbrücker Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVJUV2czX1puOVRNVHdBcEZ5WU54SDhiUC1ldmRac0Qya2ZjSkZGMnEyblNkdU4taVJjWlhWUmF4ajhlVVllOG85N0JVQmFxTzZwdFJQa29FQkowb2RmVjZxbWw5YVRUYmlPZHRwemFXM3lKYXJibldGcTVRVW83YmhMNFJzVHpwWllwek9FTkRMNzJSQWx1RUZLWElyWEtLMVRUSTU3amZIbWcwVmRPdXRZYy11RWxDYXRjTzNvbGxsZw?oc=5",
+      "date": "2026-12-28T04:11:51Z",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Saarbrücker Zeitung",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "927ce9ef81c33983250c",
+      "title": "Artenschutz-Bilanz 2026: WWF kürt die Gewinner und Verlierer des Tierreichs - WWF Österreich",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNam1ITlNXLXgzZXhtem0zQWJTc0JadGRNdmdnX1h6dndndnN5dDdWeGoxMjdOUUZqOXc2ZWtHbllFbFJEZjV0bTZjeVV3aEt3bU5lNVg3cjNvazFjaWVfQTBhSmFPSEI1c2FReWM5Q2NvNk80dkVweHgxN2xwLXZuaEhrRUJOYmJWWFdvQWNuQXY0QXVjQ25rRld6SQ?oc=5",
+      "date": "2026-12-28T04:07:30Z",
+      "summary": "Artenschutz-Bilanz 2026: WWF kürt die Gewinner und Verlierer des Tierreichs WWF Österreich",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "342a8c1369573f023a11",
       "title": "Six held for illegal wildlife trade near Umerkot - Dawn",
@@ -6152,57 +6197,6 @@
       "kind": "media"
     },
     {
-      "id": "aa44aba1474c2cb17856",
-      "title": "Israel’s destruction of Gaza has created a ‘toxic wasteland’, experts find",
-      "url": "https://www.theguardian.com/world/2026/nov/23/israel-gaza-destruction-created-toxic-wasteland-oxfam-report",
-      "date": "2026-11-23T04:00:45Z",
-      "summary": "Scientific and satellite findings warn of widespread contamination in Gaza, posing grave threats to public health ‘for generations to come’ Israel’s destruction of Gaza has left a devastating environmental legacy with poisoned water, contaminated…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "a81b527ec3cd78743e8f",
-      "title": "Optimizing Wildlife Survey Design: Simulating Drone and Helicopter Surveys for Moose Detection and Population Estimation.",
-      "date": "2026-11-23T00:00:00Z",
-      "url": "https://doi.org/10.1002/ece3.74734",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Der Abstract nennt eine Befragung. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Estimating population sizes is crucial for wildlife management, but conventional crewed aerial surveys are expensive and pose safety risks. Drone platforms offer a effective alternative, yet optimal survey designs remain unclear. This simulation study examined the influence of survey design, camera configuration, and moose ( Alces alces Linnaeus, 1758) density on the accuracy, precision and efficiency of drone surveys (fixed-wing and quadcopter) compared to helicopter surveys, using line-transect distance sampling with density surface models. Simulations used existing moose survey data from five wildlife management units i",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Estimating population sizes is crucial for wildlife management, but conventional crewed aerial surveys are expensive and pose safety risks. Drone platforms offer a effective alternative, yet optimal survey designs remain unclear. This simulation study examined the influence of survey design, camera configuration, and moose (Alces alces Linnaeus, 1758) density on the accuracy, precision and efficiency of drone surveys (fixed‐wing and quadcopter) compared to helicopter surveys, using line‐transect distance sampling with density surface models. Simulations used existing moose survey data from five wildlife management units in Alberta, Canada (2132–12,034 km 2). Systematic, zigzag and segmented grid transects for fixed‐wing drones and systematic transects for quadcopters were compared to the helicopter's segmented grid design at equal survey effort. All simulated designs produced unbiased density estimates. Precision depended mainly on the assumed camera configuration rather than on the platform or the area covered: drones with a gimbal‐mounted camera covered about 40% of each area but matched the precision of the helicopter, which covered 88% (coefficient of variation 0.07–0.08 vs. 0.08), whereas the narrow two‐camera and nadir configurations increased the coefficient of variation by 60%–90%. Survey design influenced efficiency but not accuracy: zigzag designs achieved the highest proportion of on‐transect flight (95%), and concentrating effort in subplots performed as well as spreading it across the whole area. Quadcopters were limited by low efficiency and the logistics of surveying many small subplots rather than by accuracy. These results are conditional on the simulated designs and assumed detection functions, and suggest that, if comparable drone detection is achieved in the field, fixed‐wing drones with wide‐swath cameras could provide an alternative to helicopter surveys. Field validation of drone detection for moose is needed, as canopy cover, snow, temperature and animal movement, which were not simulated, may affect real‐world performance.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "d4cd0a47d7fda1402c05",
-      "title": "The good news out of Cop31? That most of the world’s governments said no to an agreement stripped of meaning | Bill Hare",
-      "url": "https://www.theguardian.com/environment/commentisfree/2026/nov/23/cop31-climate-summit-no-agreement",
-      "date": "2026-11-22T22:30:48Z",
-      "summary": "Co-chairing global climate talks is clearly not something to be repeated, certainly not by Australia, which is exporting climate pain The failure of Cop31 in Antalya was a line in the sand moment, a victory for multilateralism as countries stood up…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "4e9428841cdf4660c9b7",
-      "title": "What's next after no deal at COP31 climate summit?",
-      "url": "https://www.bbc.co.uk/news/videos/cx987g7q019go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-22T18:28:48Z",
-      "summary": "The COP31 climate summit in Turkey has formally come to an end after countries failed to agree a deal.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "c59118f905b144f53051",
-      "title": "Cop31 as it happened: EU and others reject deal as longest climate summit comes to fractious end",
-      "url": "https://www.theguardian.com/environment/live/2026/nov/22/cop31-climate-crisis-talks-turkey-latest-news-updates",
-      "date": "2026-11-22T16:45:37Z",
-      "summary": "Countries failed to reach consensus on a key deal that did not mention fossil fuels Full report: Cop31 climate talks set to end in deep division as key deal rejected Mohamed Adow, director of Power Shift Africa, has been looking through the text and…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
       "id": "db6fa911b4cfc178b50a",
       "title": "Monitoring ecosystem biodiversity and interaction after forest wildfire: An environmental-DNA-satellite-data-driven artificial intelligence modeling framework.",
       "date": "2026-11-13T00:00:00Z",
@@ -6258,7 +6252,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 21,
+      "count": 22,
       "ok": true
     },
     {
@@ -6270,26 +6264,26 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
+      "count": 9,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 30,
+      "count": 29,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 36,
+      "count": 41,
       "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
       "kind": "study",
-      "count": 8,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: human wildlife conflict",
@@ -6312,8 +6306,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 6,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6328,7 +6322,16 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: wildlife trafficking",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "The read operation timed out"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

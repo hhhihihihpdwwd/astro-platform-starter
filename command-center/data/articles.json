@@ -1,7 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T02:54:54.370514Z",
+  "generated_at": "2026-12-29T10:47:54.676458Z",
   "articles": [
+    {
+      "id": "e790b3ff6f82da9c1525",
+      "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+      "date": "2026-12-29T09:12:42Z",
+      "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "6ccac995c56deb857a26",
+      "title": "Watch Mongabay’s top videos of 2026",
+      "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+      "date": "2026-12-29T08:30:31Z",
+      "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b321527379b5465b6cbc",
+      "title": "Wildlife shelter to honour farmer",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T08:11:52Z",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "f3b43384af125cb4a545",
+      "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+      "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+      "date": "2026-12-29T06:17:55Z",
+      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the last patches of native forest in parts of Ethiopia are found around churches. In India’s Western Ghats,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5bb7791e1a6a86d895b7",
+      "title": "Husemann: „Bildung führt zu Artenschutz“ - MV Online",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxU0NCNWZhcjRDLXM2T0VMTUdzUGRDN3k0MGVaSk9oZXA0SUdveVRNeHRzQkhyZGZTXzNyNTdxbGVhY1M4dXpOMmQyUjZheWJQcVE?oc=5",
+      "date": "2026-12-29T06:01:43Z",
+      "summary": "Husemann: „Bildung führt zu Artenschutz“ MV Online",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "7f7b43092a8973f1e468",
+      "title": "Climate change amplified most extreme weather events studied in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+      "date": "2026-12-29T05:12:19Z",
+      "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was released today by World Weather Attribution (WWA), a global network of researchers who analyze the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "70c8cfb6ac7c60d09bcc",
+      "title": "High court sets three-month window for wildlife trafficking trial, permits renewed bail plea - NYOOOZ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkZHRzdRMWFvMG1Rak5aeGJzRHJmaW5tbFBTeU5Nb192dnoxdEZaaWtZSzI2T3kybGtnS0lIUGV6ZW9PeDBpbkxfRkJZWXZLSDB3c3FhVVpPVTZEX00wOGZMdHlBNEFLWV94Q0pjTHdubnFZakc0RVRiVnlzSXVuV1dPYkxEeklWcU83VjRKTjA4aVNqT3BEVmNpSlhEMVFvTFE?oc=5",
+      "date": "2026-12-29T02:33:13Z",
+      "summary": "High court sets three-month window for wildlife trafficking trial, permits renewed bail plea NYOOOZ",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "5a1682175454a113bef3",
       "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
@@ -220,7 +283,9 @@
       "abstract_available": true,
       "summary": "Die Veröffentlichung behandelt Meeressäuger und ihren Schutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung."
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations exhibit pronounced phenotypic distinctiveness, suggesting separate alpha taxonomic status. Yet, genomic evidence reveals admixture between lineages and signatures of long-range dispersal, complicating our interpretation of population divergence. Overall diversity is relatively low, suggesting the possibility of a dynamic demographic history. We include two pairs of long-term male associates and show that while in each case they likely share the same mother, their fathers are from different distant geographical populations. This indicates some level of male-biased long-distance gene flow. At the same time, data from autosomal sequences group samples by geography and suggest wide-ranging admixture, likely at a low rate. The synthesis of these data gives us new insight into the mechanisms that have generated the complex pattern of structure seen among populations of this highly mobile species.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
       "id": "342a8c1369573f023a11",
@@ -1501,6 +1566,15 @@
       "kind": "media"
     },
     {
+      "id": "b5274517b2af8720336e",
+      "title": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNTR6RjlMUnR4NjFaaDJrbmFxdHNSQ1VSQVVzZFRiWGtZUHVFR1hWY0t0R0F4eWFBWDVxWTc5M2hfSU9GTWQ3bGpCZ05LN3llSEJJNTVleFpLcG03UzlpNm90Y3RJRC1zNmlHQlNNckRNZ3RBZktYYUNzS19rNTliT1d5XzJqZU5WWlZBOUtLUnBOMFo5TTRJSGRjQUd0NXNSQXBkWTM4VUNRUmZhNG1jemZETnVJRHczRE84REVobHJZaG5KS1dIejliVVltc3lqUm5EeV9TUnRYTDNITzJtX1ViWndwQQ?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "summary": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "331b80cbd95a9e661143",
       "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
       "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
@@ -1534,15 +1608,6 @@
       "date": "2026-12-17T04:30:00Z",
       "summary": "Kirchentür auf für den Artenschutz: Gaggenau unter ersten Pilotgemeinden Badische Neueste Nachrichten",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "b5274517b2af8720336e",
-      "title": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking - The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNTR6RjlMUnR4NjFaaDJrbmFxdHNSQ1VSQVVzZFRiWGtZUHVFR1hWY0t0R0F4eWFBWDVxWTc5M2hfSU9GTWQ3bGpCZ05LN3llSEJJNTVleFpLcG03UzlpNm90Y3RJRC1zNmlHQlNNckRNZ3RBZktYYUNzS19rNTliT1d5XzJqZU5WWlZBOUtLUnBOMFo5TTRJSGRjQUd0NXNSQXBkWTM4VUNRUmZhNG1jemZETnVJRHczRE84REVobHJZaG5KS1dIejliVVltc3lqUm5EeV9TUnRYTDNITzJtX1ViWndwQQ?oc=5",
-      "date": "2026-12-17T03:53:00Z",
-      "summary": "Over 100 animals recovered in S’pore as part of Interpol efforts to tackle wildlife trafficking The Straits Times",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6143,76 +6208,22 @@
       "kind": "media"
     },
     {
-      "id": "1af7f2382229a35675ed",
-      "title": "Stopping wildlife trafficking through Ethiopia’s busiest airport - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSk9Hd0U1TkF6bUg3NUR2MDFhcXhZNzVKNm9yb09xVGZyT0FXeTFhNGE5UDZsZHctOGlPYU5RbUM1V3Fzc1pUX0d2SnFFQjJRQ0cwa3FpcC1RMlh2R3ZoZTB4MU8xc3A4Tll2c3VqS0RnaUVDSU9reTVOVXdhbWJYaWJkOXN4TXNuTEwxYTNFbi02MkdfZ0Jr?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Stopping wildlife trafficking through Ethiopia’s busiest airport International Fund for Animal Welfare | IFAW",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "824aab51f27cb0fc101f",
-      "title": "How investigators dismantled a major Africa-Asia wildlife trafficking network - Mail & Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmxaYmZGSTJtSndSVHVBLW9mRmcyMTBsN0ViRlBCeUdrUV9xbzdGekdDXzhjMGNkZ3Y4NnFiWWdocUk2Rnp3d0pFWjAwUEYtNHpQR2NPSkJ5OHhXY09xcHZHUGQxV29vek5mdlhabjc3cE9pYkdMMHZQZmJtZkhCSGZyV0s3UEZZd2RQaGtaS1dvSDAxR1NJbTAwZmhMZ2hHbi1GWkYzcGlWQWh4enRDV2xjRXh6VjZ4NDRzanI2a1lSRmc?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "How investigators dismantled a major Africa-Asia wildlife trafficking network Mail & Guardian",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "df6c469bee955a3c3f21",
-      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - Tallahassee Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHU4X1lyU0FQRDBheXh1aU1aY0c5UXVEMWpSOFB4NU9aWVkzZ1NULTkzZWY4Y0g0NWI1Uk1zQkdBYVJ1aHI3VkhYbEtrOFg5dE9oN1RpcHJZeWh2Yl9ZbDNJX002OExBVUlJQmZQWlBDbkhMY1gwSmJpRHBNaUs1NzN2SXBsWGJsbTg5MzhqN2VmOGl6NkRZUDV5emw2VUV2OTBfYlpERXFmUWN5U2RDSVFxSEJyU2hCcmhVU0ZaWk5KUGhCeGU4LU1acl9hT2pPb3BpNmxaUERYdHA2SUkxZg?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Tallahassee Democrat",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "600fd87655dc33739158",
-      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - Star-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbE80OHhXRl9jSVQwbDdlbWdfSlVFdHVBSXFZeWtoRVBqXzZoMlYzc283RHRqbFE1M3dGcmFvbXloUWdhS1h3X09sRlVuMDR1NjQxMmZLbzJtZDRmVE5OVFR3S2EzdW53cWtNWVVJMEU1elQ5cmJsczI1b0t5NGEwWjdrWG9nUzBSWDVqQmhCSWtoNUtoUjJGdnc0dmJCNnR0RmIybnpzQVF6V1UySVZ2M29NY0xCcm1QSWlrVEpIenU3TGxZNlloZ0pZUUt0OFVSNjl3R2czX3d4VlJ6MV9CMA?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network Star-Gazette",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "ab1d91c9b09c63755c7d",
-      "title": "Campaigners urge Albanese government to reject ‘climate bomb’ coalmine expansion after Cop31",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/24/campaigners-urge-albanese-government-to-reject-climate-bomb-coalmine-expansion-after-cop31",
-      "date": "2026-11-24T07:42:57Z",
-      "summary": "Hunter Valley Operations expansion in New South Wales would allow additional 430m tonnes of coal to be extracted and burned Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Climate campaigners are urging the…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "c088402998844d619898",
-      "title": "Lion cubs sold for up to $10,000 as illegal wildlife trade spreads online in Türkiye - Türkiye Today",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRWNZS0c4ZGd5UWpPX2NYN1RfMU9aMzlHZGR1NlBDUlY1azNUcXdQTzRLWXZSN0lMSEhvVTcyN0JhSXNvekVYODdCWUl1ZERYMGEyTlgzZVgwOFBqMEdyUjg5WW51bm9BNWplV2NjX0dOb3VCWTFqSEhQTlNvU0xvaW5pR3JaQUhNd3REZm9yT2RKaHNUUHRUY1ZDMWlEWFdDSWJ5SFNaY1JIU2RWMTQ0NDY5aXZrZ0J3cFFJSVhHbWFvbHUx?oc=5",
-      "date": "2026-11-24T07:35:37Z",
-      "summary": "Lion cubs sold for up to $10,000 as illegal wildlife trade spreads online in Türkiye Türkiye Today",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "10bae59e4f41f6461c0f",
-      "title": "A year of deadly floods and fires – and yet Cop31 still collapsed. When will our leaders grasp the scale of this crisis? | Bill McGuire",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/24/deadly-floods-fires-cop31-collapsed-climate-crisis",
-      "date": "2026-11-24T06:00:08Z",
-      "summary": "Fossil fuel producers are choking off progress while we reap the whirlwind of our inaction. This is what sleepwalking to disaster looks like It’s sometimes said that we are sleepwalking into climate catastrophe. But the reality is that we are…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "e40a6c393887b818af52",
-      "title": "Timor-Leste issues guidelines for whale-watching, but malpractice is rife as industry booms",
-      "url": "https://news.mongabay.com/2026/11/timor-leste-issues-guidelines-for-whale-watching-but-malpractice-is-rife-as-industry-booms/",
-      "date": "2026-11-24T04:56:04Z",
-      "summary": "DILI, Timor-Leste — As the annual whale migration gets into full swing in Timor-Leste, conservationists are raising concerns about increasingly aggressive tourist encounters with the world’s largest animals, despite new guidelines designed to…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
+      "id": "23ec1f9ef732107e9abf",
+      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
+      "date": "2026-10-29T00:00:00Z",
+      "url": "https://doi.org/10.1111/cobi.70388",
+      "source": "Conservation Biology",
+      "kind": "study",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
+        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
+        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
+      ],
+      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6243,7 +6254,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 6,
+      "count": 5,
       "ok": true
     },
     {
@@ -6255,7 +6266,7 @@
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 22,
+      "count": 21,
       "ok": true
     },
     {
@@ -6267,13 +6278,13 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 12,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 30,
+      "count": 43,
       "ok": true
     },
     {

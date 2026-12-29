@@ -1,7 +1,70 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:47:54.676458Z",
+  "generated_at": "2026-12-29T18:45:36.952045Z",
   "articles": [
+    {
+      "id": "7bf1cddbbdad1b91fbc7",
+      "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+      "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+      "date": "2026-12-29T17:25:59Z",
+      "summary": "For much of 2026, conservationists warned that a sweeping political realignment could leave up to 95% of the Amazon under governments favoring mining, agribusiness and deregulation over forest protection. In October, Brazilian voters blunted the…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "d212da79e2a46d91bdfb",
+      "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+      "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+      "date": "2026-12-29T16:44:17Z",
+      "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "e6ee79193a85ffb30539",
+      "title": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet - Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlFDbHhWaDNxRmtWbTVXM3RGQVdsVVVjRWtZanhEMGpZcVJ1ZTJONm93Z2VzY0pnR3Q2MzdCN2RaaC1TYzd0X3dKeFRWeHZwZ1VmMXNiaDUzNDE1SkwtbEkyanZWWnZab1dnNHRQZmRvUVVYXzVISFF3VzY3WVJkc1dldXNYa1NnLVUtTjZWTVdvaU82MGVOZDlIeWcyZ2VnRmR1VXRUX096MTRudW9odTVtbzBrMnlfYUpnOXEzc2g0enhFRHFXc21oZzlDbmptR3d0aVJmWQ?oc=5",
+      "date": "2026-12-29T16:23:41Z",
+      "summary": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet Deutschlandfunk",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "4bb71598e32494de9a3f",
+      "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+      "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+      "date": "2026-12-29T14:27:34Z",
+      "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "f1a5673a3340f6dc4c07",
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "date": "2026-12-29T11:00:51Z",
+      "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a2b2735fc38460c1c918",
+      "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+      "date": "2026-12-29T11:00:51Z",
+      "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "b337daf144d1cf5f00d9",
+      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+      "date": "2026-12-29T10:58:53Z",
+      "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years,…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "e790b3ff6f82da9c1525",
       "title": "Mongabay’s most-read Southeast Asia stories of 2026",
@@ -39,15 +102,6 @@
       "kind": "media"
     },
     {
-      "id": "5bb7791e1a6a86d895b7",
-      "title": "Husemann: „Bildung führt zu Artenschutz“ - MV Online",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxU0NCNWZhcjRDLXM2T0VMTUdzUGRDN3k0MGVaSk9oZXA0SUdveVRNeHRzQkhyZGZTXzNyNTdxbGVhY1M4dXpOMmQyUjZheWJQcVE?oc=5",
-      "date": "2026-12-29T06:01:43Z",
-      "summary": "Husemann: „Bildung führt zu Artenschutz“ MV Online",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "7f7b43092a8973f1e468",
       "title": "Climate change amplified most extreme weather events studied in 2026",
       "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
@@ -72,6 +126,15 @@
       "date": "2026-12-29T01:41:18Z",
       "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5bb7791e1a6a86d895b7",
+      "title": "Husemann: „Bildung führt zu Artenschutz“ - MV Online",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxU0NCNWZhcjRDLXM2T0VMTUdzUGRDN3k0MGVaSk9oZXA0SUdveVRNeHRzQkhyZGZTXzNyNTdxbGVhY1M4dXpOMmQyUjZheWJQcVE?oc=5",
+      "date": "2026-12-28T21:00:00Z",
+      "summary": "Husemann: „Bildung führt zu Artenschutz“ MV Online",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -312,6 +375,15 @@
       "date": "2026-12-27T15:00:00Z",
       "summary": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis MOZ.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "b1c64be185232883cb9d",
+      "title": "Only the tip of the iceberg | Global crackdown exposes illegal wildlife trade - novanews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeHRpdkVCSjRHQUlQbUtpN3dXMUp3SzRhanJfMkRCM3JFUVZyenNSS3dZa0R4MGpmM3cxNVhhaThHWW1XUERaMFNmVHk1MWdwbE5uV3hvaVZPc1JrQVRDNWQ0b3Z3RlVUU3JKSzhORUNneHh6VExUQ3JyUllxSXBNc0FMZXZYbnRBYnNIMUhqN0F2TTByUUFyVWZ5OE9VTGVM?oc=5",
+      "date": "2026-12-27T14:35:00Z",
+      "summary": "Only the tip of the iceberg | Global crackdown exposes illegal wildlife trade novanews.co.za",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6136,78 +6208,6 @@
       "kind": "media"
     },
     {
-      "id": "75d8183f20676c29cdfc",
-      "title": "Kiwi return to Wellington hills after 150 years in Māori-led conservation milestone",
-      "url": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/",
-      "date": "2026-11-24T11:19:50Z",
-      "summary": "For the first time in more than 150 years, wild kiwi are roaming the hills surrounding Aotearoa New Zealand’s capital city, Wellington. The milestone follows the reintroduction of more than 250 kiwi to the landscape, an effort led by Indigenous iwi…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "e62d65fc0f7ff0c59d0c",
-      "title": "Delia Smith joins opponents of £1.2bn data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c678200xklgzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-24T11:04:36Z",
-      "summary": "The TV cook and author is worried about the environmental impact of the proposed Keswick facility.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "20596b79de03f6a2b4ec",
-      "title": "'Urgent action' needed to protect lake",
-      "url": "https://www.bbc.co.uk/news/articles/cr78271e5j91o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-24T09:10:43Z",
-      "summary": "Tourism and outdated septic tanks are said to be adding to the ecological decline of Buttermere.",
-      "source": "BBC – Wissenschaft & Umwelt",
-      "kind": "media"
-    },
-    {
-      "id": "86821170b61cfc3e49db",
-      "title": "Coexistence and Resilience: IFAW and \"All Access hosted by Andy Garcia\" Detail the Future of Habitat Protection - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQd21WQ2xtdDY0elUtNzhEZUFxSl9BblBLSW5ZN0pHSFZwNzhIWE5LWkE4ODZuZW91OWRTNnhhT3NQS0prSFRreWdnMWZkeDhLVldJNVhFSnljNTh6RUhpTzBSX1JuQWI0UXZteTVQUEZwcktPdWUtNFFlYWlWbVVNQmdyOVFnOWJwOE14WHAzck5aU3BzeFFySlN6ZnppbHBEb1N1ZERjUlJNZzNEdHg1aURSVHlQVElUeW9aNHdVMW91YXpUc0MxN1RNN0VkVmZMWVM3Tkt0djZIT2E3a0xMZDAyTGhubzBQT2xQcFBCLTdTM2dmR3FKTEZraVV1UU9MamNNSWYxcWs3eFVEcl81bWJ1T3NVMHNJ?oc=5",
-      "date": "2026-11-24T08:22:04Z",
-      "summary": "Coexistence and Resilience: IFAW and \"All Access hosted by Andy Garcia\" Detail the Future of Habitat Protection StreetInsider",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "bcfb4f66de61dd4c5dba",
-      "title": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2FhcGY1dFNSMUZDU2dpb3VOTGNNWTNPV0FFNlJ2TE9MUFJ3ek5jQmU0aGhVcGdLYm55cWFVUGlidTNEVUNFSDVJbTd3bVFtQ3lGQ18wSTRRdnFMRi1JQ19QRFlfMzF2aW5BVEZLaVNKSHIyX0NoUmpDMGROeDc1VjBqS0dSMC1kd0ZYN3pxUGR1M0hPZy1KcnNzX0pUR0U2QkRnLVFRU2luM2IxSlhxYjFLT0FFZlRmN3dQZzNDa3gxeGdJZU9yVjhLSERaR3Z3Q0xIYkJuUFM4cjNTamJ6Yw?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Wildlife Justice Commission Report Exposes Major Transnational Wildlife Trafficking Network The Detroit News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "f7884314f4856028c2d2",
-      "title": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist - Wildtierschutz Deutschland e.V.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzN4aUpYRUpKQkMtNTFrOS1JWHB3b1VYc2xacHdGRW9iWlFCbHllQmhrMy1DTDRRUWcxNU80S2ZxLTlfYUVCaExmeGRVc1pUMUUyYzFLTWlMOTEzOGUzeHhwSEttNGo2aUV5cFA5SWRiT2hxMkJyNTJzUk9XSmZRb1I2a1pGaXl2eUE?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Jagd als Naturschutz: Warum die Gleichsetzung ein Affront ist Wildtierschutz Deutschland e.V.",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "369e4c9f4a1f82a21f04",
-      "title": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation - cbs8.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRW9HbmZfd3hQQ2dLQnZocjNjWUQ0VTZZbEJST2ctNFNTMVU5Mk9lVks2cHRnM3BGTWpoSFFsRmJYbU1WVjVSZDFvVVRvZGg4S184RWdjNWt3RXp0RExMWFZYcGVtTVZCUURCbTc5VUlHejlpMU1ZY1ZEWW1kNmVZVVpTSmRNZGJZTkR1MzEzNjdDQ25BcU9yZ0s3Vk1rY1plQlMyVXEyVGRGUk1ZR2RUbURnMWdvQmRjNmpsSFV5U0lZNzFDX3pGLWtwbEFvVFFRRWJFWlFmbmtmZ2llUWkydTB3YWJfM2xNUGsxNVVwVk1sQ2FWeUNQazBVaFo1Rk53RTMtbHFjUE8?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "White tiger cub finds home in Alpine after being rescued from illegal wildlife trafficking operation cbs8.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "c4dbce87fe3639bee44f",
-      "title": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins - World Animal News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWdqS0h0NnJzbzZFNklpN1NkRmlwd1Z3Z2ZSODdISnZDY0dGRUJ0UjFRVjFQN3R3WGR6cHV1WEp3VkRqSFlyV0tDTW0zQVNVXzl3OFlxTjFtdjJxOW1pVHZqSFVBX3hQbXV5LVZDNjg1SWVMcFVJVXNQektiVW9sb19OclRDUlJGYk1UNEJvZmR0czV6Wl9xbF92UURnQzFzQkREMXYzVWlXUVo3RS1MLWgyLUFRRE00WGFxYzV5Yjd6MkFsUmhQVDdrVlVHVk5nWHEtMg?oc=5",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "New Report Exposes Wildlife Trafficking Network Linked To Scales From Up To 77,000 Pangolins World Animal News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "23ec1f9ef732107e9abf",
       "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
       "date": "2026-10-29T00:00:00Z",
@@ -6260,13 +6260,13 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 16,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 21,
+      "count": 19,
       "ok": true
     },
     {
@@ -6278,7 +6278,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 12,
+      "count": 8,
       "ok": true
     },
     {
@@ -6290,7 +6290,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 46,
+      "count": 43,
       "ok": true
     },
     {

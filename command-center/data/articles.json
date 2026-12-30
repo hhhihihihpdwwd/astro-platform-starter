@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T18:45:36.952045Z",
+  "generated_at": "2026-12-30T00:28:54.991422Z",
   "articles": [
+    {
+      "id": "e6ee79193a85ffb30539",
+      "title": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet - Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlFDbHhWaDNxRmtWbTVXM3RGQVdsVVVjRWtZanhEMGpZcVJ1ZTJONm93Z2VzY0pnR3Q2MzdCN2RaaC1TYzd0X3dKeFRWeHZwZ1VmMXNiaDUzNDE1SkwtbEkyanZWWnZab1dnNHRQZmRvUVVYXzVISFF3VzY3WVJkc1dldXNYa1NnLVUtTjZWTVdvaU82MGVOZDlIeWcyZ2VnRmR1VXRUX096MTRudW9odTVtbzBrMnlfYUpnOXEzc2g0enhFRHFXc21oZzlDbmptR3d0aVJmWQ?oc=5",
+      "date": "2026-12-29T19:51:32Z",
+      "summary": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet Deutschlandfunk",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
     {
       "id": "7bf1cddbbdad1b91fbc7",
       "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
@@ -18,15 +27,6 @@
       "date": "2026-12-29T16:44:17Z",
       "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "e6ee79193a85ffb30539",
-      "title": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet - Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlFDbHhWaDNxRmtWbTVXM3RGQVdsVVVjRWtZanhEMGpZcVJ1ZTJONm93Z2VzY0pnR3Q2MzdCN2RaaC1TYzd0X3dKeFRWeHZwZ1VmMXNiaDUzNDE1SkwtbEkyanZWWnZab1dnNHRQZmRvUVVYXzVISFF3VzY3WVJkc1dldXNYa1NnLVUtTjZWTVdvaU82MGVOZDlIeWcyZ2VnRmR1VXRUX096MTRudW9odTVtbzBrMnlfYUpnOXEzc2g0enhFRHFXc21oZzlDbmptR3d0aVJmWQ?oc=5",
-      "date": "2026-12-29T16:23:41Z",
-      "summary": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet Deutschlandfunk",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -349,6 +349,21 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations exhibit pronounced phenotypic distinctiveness, suggesting separate alpha taxonomic status. Yet, genomic evidence reveals admixture between lineages and signatures of long-range dispersal, complicating our interpretation of population divergence. Overall diversity is relatively low, suggesting the possibility of a dynamic demographic history. We include two pairs of long-term male associates and show that while in each case they likely share the same mother, their fathers are from different distant geographical populations. This indicates some level of male-biased long-distance gene flow. At the same time, data from autosomal sequences group samples by geography and suggest wide-ranging admixture, likely at a low rate. The synthesis of these data gives us new insight into the mechanisms that have generated the complex pattern of structure seen among populations of this highly mobile species.",
       "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "1348a5c9786d5fb18495",
+      "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
+      "date": "2026-12-28T00:00:00Z",
+      "url": "https://doi.org/10.1080/22221751.2026.2776304",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
+      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "342a8c1369573f023a11",
@@ -2626,21 +2641,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Natural regeneration of temperate forests results from interactions of environmental conditions and disturbance events with the decisions of forest and wildlife managers. In Europe however, divergent management priorities of forest and wildlife management often result in regeneration failure, with high densities of ungulate herbivores limiting the abundance and diversity of regeneration. To understand drivers of regeneration dynamics and to address management conflicts, here we aim to quantify the relative importance and joint influence of environmental conditions, forest management, game management, and practitioners' perceptions on regeneration abundance and diversity within three regeneration stages. Data on regeneration, forest structure, wildlife densities as well as on forest and game management were collected within 18 study regions on 868 forest plots in Austria and analysed using Bayesian networks and Bayesian generalised linear regression. Regeneration showed strong spatial heterogeneity, with abundant seedling cohorts but consistently lower sapling and juvenile densities and richness. With progressing regeneration stage, the explanatory power of the models declined, as did the number of drivers detectably associated with regeneration. Wildlife density was credibly associated with reduced regeneration abundance and richness at the sapling stage, in which regeneration is most sensitive to browsing. Practitioners’ perception of the role of forest functions was itself associated with sapling richness and abundance. Forest management accounted for the larger share of the explained variation at every stage, but its credible interval was separated from that of game management in only two of six models, so neither family dominates. Together with the concentration of the game-management signal at the sapling transition, this indicates that successful regeneration in European temperate forests requires forest and wildlife management to be coordinated, and that coordination matters most at the regeneration stage where a cohort grows into the browsing layer.",
       "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "1348a5c9786d5fb18495",
-      "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
-      "date": "2026-12-11T00:00:00Z",
-      "url": "https://doi.org/10.1080/22221751.2026.2776304",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing",
-      "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
       "id": "45a1370099ee9d2e5e6b",
@@ -5057,8 +5057,8 @@
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "8506b7cebd2eae1b9142",
-      "title": "Corrigendum to \"Prevalence and molecular characterization of Strongyloides spp. in domestic and wild felids from Switzerland\" [Int. J. Parasitol.: Parasit. Wildlife, 31, (2026), 101284].",
+      "id": "d71cce49184e72172361",
+      "title": "Corrigendum to \"Prevalence and molecular characterization of <i>Strongyloides</i> spp. in domestic and wild felids from Switzerland\" [Int. J. Parasitol.: Parasit. Wildlife, 31, (2026), 101284].",
       "date": "2026-12-01T00:00:00Z",
       "url": "https://doi.org/10.1016/j.ijppaw.2026.101326",
       "source": "Europe PMC",
@@ -6260,13 +6260,13 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 15,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 19,
+      "count": 18,
       "ok": true
     },
     {
@@ -6284,13 +6284,13 @@
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 43,
+      "count": 45,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 43,
+      "count": 41,
       "ok": true
     },
     {
@@ -6340,7 +6340,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-29",
-    "id": "6e2fb7a317728a7b5cd3"
+    "date": "2026-12-30",
+    "id": "3272ff53e78e4dbc44aa"
   }
 }

@@ -1,7 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T15:36:33.950585Z",
+  "generated_at": "2026-12-30T21:39:20.993905Z",
   "articles": [
+    {
+      "id": "95c9019b8b68114e4b67",
+      "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+      "date": "2026-12-30T17:59:14Z",
+      "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "a7b84df42eba104f6143",
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+      "date": "2026-12-30T17:56:23Z",
+      "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "8afaa74f24944f31faa4",
+      "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+      "date": "2026-12-30T16:00:24Z",
+      "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the focal point of an exhibition…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "0e6eabad1e2da295a889",
       "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
@@ -42,7 +69,7 @@
       "id": "51d5abf6020070add664",
       "title": "Artenschutz-Ausblick 2027: WWF Blickt hoffnungsvoll ins neue Jahr - WWF Österreich",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3hDOWpIQ1AyZW5SaWNqczhvcGJsRV9QYUN5WUxmU0JMN2NidkdnOU1XMHZ2R1IxV1hmUHE0UVJfdXcxdmNiOGpJRzVLbkppSXNUbHc5dFh1QWdyenRPUVN6QzIyUmR2OUJqcGtLWXc3aW1sUkVTWkV3TE5mczhhWU9JVnVCX1FhcllmMw?oc=5",
-      "date": "2026-12-30T11:13:55Z",
+      "date": "2026-12-30T11:15:30Z",
       "summary": "Artenschutz-Ausblick 2027: WWF Blickt hoffnungsvoll ins neue Jahr WWF Österreich",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
@@ -93,8 +120,8 @@
       "kind": "media"
     },
     {
-      "id": "881710721fe40be0e908",
-      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+      "id": "f40e5d9fcfd621a7dbdb",
+      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
       "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
       "date": "2026-12-30T06:10:50Z",
       "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep.…",
@@ -459,6 +486,15 @@
       "kind": "media"
     },
     {
+      "id": "3fa53b0333b712afa922",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Handelsblatt",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeWtsVExvVlRxdVRwTW5RbUVveU0wU0Ixb2FzUmtLM19XR3lOd0plYVAzRkdVWXctVGFURzdQaDVJeVVFRU16Unhoam1vM1Q2M3JIOGdRbldMLXYzNDRyY2h2SW01YVhVVlJMMlNNYkNWdGUzRGJYaVhIUjFvVzNQUERQLWJ5TVNxWGktc2JzR3JEMzFMZ0tEdXpDbFJqUk0tVHBkQzcySGlaaDNIZGtyYUpZektEazRDSkdwcmR5TXFKTC0xNFNsNTFCYWd1Z2M4ZGs5YkVlVXZ3U3VESFNyZ0taa3Fxc2JKVlNSMUZn?oc=5",
+      "date": "2026-12-28T04:16:49Z",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Handelsblatt",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "4e1f61a68583247ef6bc",
       "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Westdeutsche Zeitung",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFPU3pKcnVxa3E5OEtzV19qVGh2eGhkdVNJbkYxb19BNnR2M0RJcVpNLU1GclVQYVdoRm15ZXZwdkRNV3FDY0ZxTW5JeTRqaFY4ZldIWm1zS0Z6VzRQQ241Ym8ySHUtR2ZVeTlTakJHZWM0MFRsbmtFUXg3MHQ1UmxBMWRKXzd0dFFXak11c3pGb0xybkctSlB5eVltMm42SVNLYTB2MUZGYThs?oc=5",
@@ -539,6 +575,15 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPczAxQ2FuMUdKNkl6TUNNcnB5ZVQ2V2xKbno1WTBsNC11UzdMUzVUdVA3OGpjNE42b3NwS2Y3c2VsM0JUSndsUjR0Q2IzRWhUTFR2THVvLUJpZ1JoX3M3anFNdC1Tcy1xRTZXU09WVkUya0lBcTdNM0RjNHRGX2w0aHVSa0lqNEhZQ25RdjhNbzVtY3hjdTJCc1NxbHoxaWU2LTVoMlptZTAyY0NOVHVMdVBxQ1RSMzVVZ20zc2ZVME4ySzZOYVEta0E5SnJ3MW41STdCYXRmRWhBdXJH?oc=5",
       "date": "2026-12-27T15:00:00Z",
       "summary": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis MOZ.de",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "5b2a2f616209815e2bad",
+      "title": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis - Lausitzer Rundschau",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS0hQVm5GWkRmNjRfa25RMERQazFVeUlxc3Z6T1BkSXViOXJwbE1Mc1Y3OXJmei1hT0Q0SXg5YWlWYXNKd0hMeEx3RnVlU1BHeXpxaXdqUWZJY0ktVTlOdzFwN0dQUWhIcTE1Q2JqR25CaTlEc0FrOS13dzdFaUxSRmozQU5PcnFSVklYYUtmbnNBbXlQSFJhV3BTcGtUV19zNjVuLTZjYTZUU3p6VEI2RDdtTDZPR0d2MHFDSjVMVW5YRk5HT1luckdzdFlqc3JOcFdtZmpPV0Q4RzJlTXlPcU1QQzI?oc=5",
+      "date": "2026-12-27T15:00:00Z",
+      "summary": "Kormoran in Brandenburg: Erfolgreicher Artenschutz bringt Fischer in Bedrängnis Lausitzer Rundschau",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6148,51 +6193,6 @@
       "kind": "media"
     },
     {
-      "id": "ff7bd2ede325f3e2b04c",
-      "title": "MP High Court Lets CBI Join Wildlife Trafficking Case, Grants State Leave To Appeal Against Acquittals - LawBeat",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN090WlZwT3VUMHMtSTNMSGp3ZHMtdEM2UXYwZlJxMmRwWUhDVmQ4czFDWXlTNTRTemNqX2RMNWhkdFNIMlh1cTlobWVEUHA3WUtUZ2NUV2NDY3dZSGJFS2NzUnJuRG5uS1hPcUhRYUFlT1lXb0RJdkx5WE5rbHFVeE84cHh4VFZtdEtTcGxWczBIb2NLdHUtZ0hINmVGNmlMZmVaMVdVLVJuSDhvMjNFR0FjMnhGSkNZeXJ1Tl9ZTEhvTmdSQnFDSXY0eDB4LV9HLXlqSVBFcknSAd4BQVVfeXFMUEdCbWVoSmJHanB2R2Y3VFRoVGV1ZzNwNkxTWHY3eDJjeXI1NnpUdEpWUGNHWm9MTTlsa3h5TFU2di1OdmdSeFd5c0VzRVRHYnZyT0pyVnJscFRVdzI0MGtCN21Wb3YxZEpKZXFjbDlUZ29pLUI3RkJLTk5CUVplMlJXQmNFZGpDdkN2SVRTMVVEUEJpNVBGYXZMQThSWVRTMDA2eHlkZjdjVnE0TTVsOHJqNi1tbkZwVDhuNE5UcmF1YkZFUVYyNzU1OTR6Ti1peWJ6ZDRrNWRkNUxlZVpn?oc=5",
-      "date": "2026-11-25T07:03:29Z",
-      "summary": "MP High Court Lets CBI Join Wildlife Trafficking Case, Grants State Leave To Appeal Against Acquittals LawBeat",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "a5ebe6179a7a05c3836b",
-      "title": "What’s the most sustainable way to eat fish? Forget it. There isn’t one | George Monbiot",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
-      "date": "2026-11-25T07:00:09Z",
-      "summary": "Don’t take the bait offered up by ‘conservation’ charities. Fishing is about as good for our ecosystems as tobacco is for our health Drumroll please. I am about to unveil the species of fish that’s best to eat if you want to protect the living seas.…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "792512c4167fd92b46b5",
-      "title": "White tiger cub rescued from illegal wildlife trafficking calls San Diego home - NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUG81U3p1SE9VMmluY3phRDhMSG9VZ3U0SWNkd0xHd3N5R01NaGhGN2J4ZTRZRGZua2luSFpwZm80SHZSZmpJX0Q4bGtEMENlV3VPeTIxeDVZeUtxTWFacVRGRGgtbl9iVHpPckZjcE13dzdvMVFtdVlldnhSRmlaTlIzR1RkQi1vMkpHUkV3bTZDUHpZUFlvTnhUaFJXVWxUczlQci1mUVdfWmFzMHBSU08tWGhIMlJLemdkWlpENHQ5Q1dDaUZDS09Nbw?oc=5",
-      "date": "2026-11-25T03:33:15Z",
-      "summary": "White tiger cub rescued from illegal wildlife trafficking calls San Diego home NewsBreak: Local News & Alerts",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "705953bfe9fda6179a24",
-      "title": "White tiger cub rescued from illegal wildlife trafficking calls San Diego home - cbs8.com",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNzdZZnA4TzRnUlB5NmFtVnAzRXZvZEFQMDRWRFpMYVZGWS1uU0ZzR1E2MVhDYUc2QTUweEc1dTJHNENlLWVIZjg4aGpZcFJoSHkxRFFseGMxa2FFbVE1SE1rZGxVNG9FUHU5WGxyWThEVGRTSFBENmJvVTVwWEdlcWREbjRLeEJQVEVCT2dBSHVueDc2ZEE1emRUUWlXc3FIb29GTExRc1A0QWVSOG05enpRQy0wSm5CZjZCcncyR3VRLTVOSmdQWDNUbnZ1dzhfMDR3ZUFMOE5seWQxWk43cE16dGVRUVBrYlZPUmlR?oc=5",
-      "date": "2026-11-25T03:33:00Z",
-      "summary": "White tiger cub rescued from illegal wildlife trafficking calls San Diego home cbs8.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "aef49cde83dafa689aad",
-      "title": "Species down to the last 50 animals can recover, but rarely without help",
-      "url": "https://news.mongabay.com/short-article/2026/11/species-down-to-the-last-50-animals-can-recover-but-rarely-without-help/",
-      "date": "2026-11-25T00:17:59Z",
-      "summary": "In 1974, the Mauritius kestrel was down to four birds in the wild. In 1979, Norman Myers, a prominent environmentalist, argued that the money might be better spent protecting birds with better prospects. Nevertheless, conservationists pursued…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
       "id": "20069f096ece4b12a143",
       "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
       "date": "2026-11-25T00:00:00Z",
@@ -6204,22 +6204,25 @@
       "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
       "abstract_excerpt": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
-      "abstract_origin": "Europe PMC abstract excerpt"
+      "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across developmental stages, participants emphasised feed quality, stress, cannibalism, sanitation, and spawning behaviour. Production-system challenges included water quality, stocking density, predator exposure, and facilities supporting natural behaviours. Participants also highlighted limited veterinary capacity and inadequate behavioural assessment tools. Transport and slaughter priorities included capacity building, protocol standardisation, and reducing stress and suffering. Species-specific concerns focused on nutrition, behaviour, and disease diagnosis. Overall, stakeholders recognised substantial gaps in theoretical knowledge and practical capacity. Priorities included nutrition, stress reduction, water management, environmental-impact mitigation, husbandry, personnel training, and comprehensive guidance to strengthen welfare assessment and implementation across species, life stages, and aquaculture production contexts throughout the LAC aquaculture sector.",
+      "abstract_origin": "OpenAlex DOI abstract"
     },
     {
-      "id": "4bd3a391f91c694dd114",
-      "title": "Development of a sensitive and rapid on-site detection method for avian influenza virus in wildlife using reverse transcription loop-mediated isothermal amplification.",
-      "date": "2026-11-25T00:00:00Z",
-      "url": "https://doi.org/10.1292/jvms.26-0403",
-      "source": "Europe PMC",
+      "id": "23ec1f9ef732107e9abf",
+      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
+      "date": "2026-10-29T00:00:00Z",
+      "url": "https://doi.org/10.1111/cobi.70388",
+      "source": "Conservation Biology",
       "kind": "study",
-      "study_source": "Europe PMC",
+      "study_source": "Kuratiertes Fachliteraturarchiv",
       "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The global spread of H5 high pathogenicity avian influenza virus (HPAIV) severely threatens wildlife, posing a critical challenge for conservation medicine. Although immunochromatographic (IC) kits are commonly used for on-site diagnosis of wildlife samples, their low sensitivity often results in false negatives. Highly sensitive molecular methods, such as reverse transcription quantitative polymerase chain reaction (RT-qPCR), are often impractical for field use because of the need for sophisticated equipment. Therefore, a sensitive and affordable on-site diagnostic tool is essential for early detection of HPAIV in wildlif",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The global spread of H5 high pathogenicity avian influenza virus (HPAIV) severely threatens wildlife, posing a critical challenge for conservation medicine. Although immunochromatographic (IC) kits are commonly used for on-site diagnosis of wildlife samples, their low sensitivity often results in false negatives. Highly sensitive molecular methods, such as reverse transcription quantitative polymerase chain reaction (RT-qPCR), are often impractical for field use because of the need for sophisticated equipment. Therefore, a sensitive and affordable on-site diagnostic tool is essential for early detection of HPAIV in wildlife samples collected in the field. In this study, a reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay targeting M gene for the on-site detection of avian influenza virus (AIV) was developed and evaluated. Initially, the assay using liquid reagents was validated in terms of specificity and sensitivity to confirm the appropriateness of the reaction mixture composition. This assay exhibited high specificity and exclusively detected AIVs without cross-reactivity. Sensitivity analysis using swabs from HPAIV-infected ducks demonstrated that the assay was comparable to RT-qPCR but substantially superior to IC kits. The reaction reagents were lyophilized to minimize the testing procedure for practical field use. This simplified protocol using lyophilized reagents and a portable incubator yielded results that were highly concordant with those of RT-qPCR. These findings indicate that the RT-LAMP assay serves as a robust diagnostic resource, supporting wildlife conservation strategies by enabling rapid, sensitive, and early detection of AIV infection in the field.",
+      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
+      "extended_summary": [
+        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
+        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
+        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
+      ],
+      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6257,13 +6260,13 @@
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 16,
+      "count": 18,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 18,
+      "count": 17,
       "ok": true
     },
     {
@@ -6275,19 +6278,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 7,
+      "count": 8,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 32,
+      "count": 31,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 51,
+      "count": 45,
       "ok": true
     },
     {
@@ -6323,7 +6326,7 @@
     {
       "name": "Crossref: illegal wildlife trade",
       "kind": "study",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {

@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T15:37:04.381844Z",
-  "last_successful_at": "2026-12-30T15:37:04.381844Z",
+  "checked_at": "2026-12-30T21:39:41.739584Z",
+  "last_successful_at": "2026-12-30T21:39:41.739584Z",
   "articles": [
+    {
+      "id": "945c1c1fbaf40655bb75",
+      "title": "Sharing knowledge to protect Asian elephants in China - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWs0Nk5uQ1QwUWhnbFJOTXREMnhVcktrOWlVZlBoektKUXdsbXRhT05venA3aUhmODk1NHBOUFp1dEFLMUp3c2M1d0MwWThjR1VHT1g0bmFuVGR3aEFNdDhYTmR3NW16SHlHY0hyd2Myd0RRZmdMdmJ5RVBfZTNyZ3F0cDJCODZRdGloR185V0c?oc=5",
+      "date": "2026-12-30T08:46:12Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
+    {
+      "id": "e91f1553b81087663d2a",
+      "title": "Patricio Ndadzela - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4QS1RUnpraG9paWtUX2lqdVQ5bFpvVEFKV2xObVozN2cxTXhuWTcxa0NaT3JDQ3ZuUEx6WEFnTEFMcDdZdWJYeG5uTklxTlNHSl93ZmNiWTd6SUIwMGg5UG9LU1ZqNFVFbHVaNDRMNktJd2FBNEwwWUdB?oc=5",
+      "date": "2026-12-30T07:39:29Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "ca5cf7e1d7628dade392",
       "title": "Protecting wildlife rangers in Zambia - International Fund for Animal Welfare | IFAW",
@@ -1764,13 +1802,13 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 22
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
@@ -1788,11 +1826,6 @@
       "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

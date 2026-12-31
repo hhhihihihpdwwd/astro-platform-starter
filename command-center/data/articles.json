@@ -1,7 +1,25 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T21:39:20.993905Z",
+  "generated_at": "2026-12-31T01:56:09.573226Z",
   "articles": [
+    {
+      "id": "e5ac4bdd45c7ea72bc15",
+      "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+      "date": "2026-12-31T01:30:52Z",
+      "summary": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "a3ba44b647ea82202d8d",
+      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+      "date": "2026-12-30T22:00:18Z",
+      "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "95c9019b8b68114e4b67",
       "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
@@ -165,12 +183,21 @@
       "kind": "media"
     },
     {
-      "id": "e6ee79193a85ffb30539",
+      "id": "a68edd0b561eec5f0612",
       "title": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet - Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlFDbHhWaDNxRmtWbTVXM3RGQVdsVVVjRWtZanhEMGpZcVJ1ZTJONm93Z2VzY0pnR3Q2MzdCN2RaaC1TYzd0X3dKeFRWeHZwZ1VmMXNiaDUzNDE1SkwtbEkyanZWWnZab1dnNHRQZmRvUVVYXzVISFF3VzY3WVJkc1dldXNYa1NnLVUtTjZWTVdvaU82MGVOZDlIeWcyZ2VnRmR1VXRUX096MTRudW9odTVtbzBrMnlfYUpnOXEzc2g0enhFRHFXc21oZzlDbmptR3d0aVJmWQ?oc=5",
-      "date": "2026-12-29T19:51:32Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSE5vVEJTLWQwOTl5M0J5elZkNDlDX25rdXAwaHpYRkZnSXJHNmdOWGVZYlByV3o0N1lpQkE5WnZNMGRsMGg1blJpVWlwTFo0VFJCQl9vS05zRzJVSmNKbzVobDBvM0dnSW1LU0xLMXFEQzVBUHZUWW51UUJSRmc1TUtqZDAzTGpKV1JKUXBVSFc4Qk5DdFJGOVVRN0RuN3pqU2lqaG1ESVlLWXhhM29wZTBCNV9lOVJyeHZTWEFCOS1FeTJDQkVPVVBOcEFINmJFTnhWcnB4MA?oc=5",
+      "date": "2026-12-29T22:34:40Z",
       "summary": "Artenschutz - WWF-Liste: Luchse in Deutschland zählen zu Artenschutz-Gewinnern - Europäische Süßwasserfische und Tiefsee-Weichtiere gefährdet Deutschlandfunk",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "e790b3ff6f82da9c1525",
+      "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+      "date": "2026-12-29T21:00:42Z",
+      "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore…",
+      "source": "Mongabay – Conservation News",
       "kind": "media"
     },
     {
@@ -224,15 +251,6 @@
       "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
       "date": "2026-12-29T10:58:53Z",
       "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years,…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "e790b3ff6f82da9c1525",
-      "title": "Mongabay’s most-read Southeast Asia stories of 2026",
-      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
-      "date": "2026-12-29T09:12:42Z",
-      "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore…",
       "source": "Mongabay – Conservation News",
       "kind": "media"
     },
@@ -597,9 +615,9 @@
       "kind": "media"
     },
     {
-      "id": "9f990cb8047a47695914",
+      "id": "2835b9ed92120eae883c",
       "title": "France steps up efforts to tackle illegal wildlife trade fuelled by social media - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6QTdGNzlSQ29qSFJFeWRMekNCbzFJTGVUdTJ3eXNrUy1Dd0poSExGbXJfYnpUVnU4SHY4b01QWXdrVERxb2lSbDRVd3VPNktPRllzM25UcjcwNTdwVUxSZ29VRkF2ZlXSAVxBVV95cUxQMlVyWVdmdEZMSGRWcVktaTRaZWstMm1GTXpSZWJhRW1lNUwydFFDVElBa2wzNWFhd0FXb3VlVVJjT0VxU29ZZmVnWEx4Snl3YlVTSVFEY051cTFlMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHR0EzdDJLZGExV0NkQzRTTHBBcTVkYU5OTXJwM2RTcjdLSkhIaGNmbTJyV0VUUTRhZ2FKMUdzdkxDUV9xbEFPby1qNjFMc3VYQnJZTWFuS1RlcnctUTJsTGs2anFJN0nSAVxBVV95cUxQMlVyWVdmdEZMSGRWcVktaTRaZWstMm1GTXpSZWJhRW1lNUwydFFDVElBa2wzNWFhd0FXb3VlVVJjT0VxU29ZZmVnWEx4Snl3YlVTSVFEY051cTFlMA?oc=5",
       "date": "2026-12-27T13:40:00Z",
       "summary": "France steps up efforts to tackle illegal wildlife trade fuelled by social media Modern Ghana",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
@@ -6184,15 +6202,6 @@
       "kind": "media"
     },
     {
-      "id": "7e40a0ae9ceeed6d77bd",
-      "title": "Young Zimbabwean innovators reimagine the future of human-wildlife coexistence - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTNVWUF4cDNFMXprSzdWUXlsMXdhSUIxWENPSGg1RHlvb2J1dGU0TzY0N0pPZDdVZ2haa1MyRC1SOGg1dUZqSWlJR051dHlWa2pKZU5STG01VmJwd1hYTkhZUGtrUTI0dEdIX0xyYXJKVGJGd3ZSZmRwUWlKQWlVaHVERldpTjdFM1RpLWtYTzlYdGxNTnBVYXZRZThMOHYwOGlxdWVIQkM0RU0?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "summary": "Young Zimbabwean innovators reimagine the future of human-wildlife coexistence International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "20069f096ece4b12a143",
       "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
       "date": "2026-11-25T00:00:00Z",
@@ -6205,24 +6214,6 @@
       "abstract_excerpt": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across developmental stages, participants emphasised feed quality, stress, cannibalism, sanitation, and spawning behaviour. Production-system challenges included water quality, stocking density, predator exposure, and facilities supporting natural behaviours. Participants also highlighted limited veterinary capacity and inadequate behavioural assessment tools. Transport and slaughter priorities included capacity building, protocol standardisation, and reducing stress and suffering. Species-specific concerns focused on nutrition, behaviour, and disease diagnosis. Overall, stakeholders recognised substantial gaps in theoretical knowledge and practical capacity. Priorities included nutrition, stress reduction, water management, environmental-impact mitigation, husbandry, personnel training, and comprehensive guidance to strengthen welfare assessment and implementation across species, life stages, and aquaculture production contexts throughout the LAC aquaculture sector.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "23ec1f9ef732107e9abf",
-      "title": "Reducing whale-vessel strikes through multiobjective vessel traffic routing",
-      "date": "2026-10-29T00:00:00Z",
-      "url": "https://doi.org/10.1111/cobi.70388",
-      "source": "Conservation Biology",
-      "kind": "study",
-      "study_source": "Kuratiertes Fachliteraturarchiv",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung untersucht, wie sich Schifffahrtsrouten unter mehreren Zielgrößen so planen lassen, dass Kollisionen mit Walen reduziert werden können. Zur wissenschaftlichen Bewertung bitte die Originalveröffentlichung heranziehen.",
-      "extended_summary": [
-        "Forschungsfrage: Wie können Schifffahrtsrouten so angepasst werden, dass das Risiko von Schiffskollisionen mit Walen sinkt, ohne andere Navigationsziele außer Acht zu lassen?",
-        "Vorgehen: Die Arbeit betrachtet die Streckenplanung als Optimierungsproblem mit mehreren Zielen. Dabei wird berücksichtigt, wo Wale vorkommen und wo Schiffe voraussichtlich fahren.",
-        "Einordnung: Die Resultate können bei der Bewertung von Schifffahrtskorridoren helfen. Ob sich ein vorgeschlagener Verlauf praktisch umsetzen lässt, muss mit den zuständigen Behörden und der Schifffahrt geprüft werden."
-      ],
-      "abstract_source_text": "Vessel strikes threaten many large whale species. Managers employ several mitigation measures to reduce vessel strike risk, including establishing or modifying vessel routing measures, such as shipping lanes. However, most studies utilized to inform the configuration of shipping lanes only consider a limited number of potential lanes, and in many cases, the criteria used to generate the lanes are unclear. We developed an approach to design, modify, or evaluate shipping lanes that involves clearly defining the objectives of the lanes and using the k least-cost path (KLCP) algorithm, which identifies the KLCPs between two points on a cost surface, to identify all lanes that meet the objectives. We applied our approach to evaluate recommended shipping lanes in Cape Cod Bay, Massachusetts (United States), and off the Atlantic Coast of the southeastern United States with respect to the risk of vessel strikes to North Atlantic right whales (Eubalaena glacialis) and the time it takes vessels to travel the lanes. We identified all lanes with a risk of right whale strikes and a travel time less than or equal to that of the recommended lanes using the KLCP algorithm. In most cases, the lanes identified had similar spatial configurations to the recommended lanes and reduced the risk of strikes by <15%, which indicates that the existing recommended lanes are adequately, but not optimally, designed to reduce strike risk and travel time relative to potential alternative lanes. Our approach applying the KLCP algorithm provides a thorough, objective, and transparent way to identify vessel routing configurations that minimize whale-vessel strikes and meet other objectives.",
       "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
@@ -6254,7 +6245,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -6278,7 +6269,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 8,
+      "count": 11,
       "ok": true
     },
     {
@@ -6340,7 +6331,7 @@
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-30",
-    "id": "3272ff53e78e4dbc44aa"
+    "date": "2026-12-31",
+    "id": "1348a5c9786d5fb18495"
   }
 }

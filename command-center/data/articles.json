@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:29:35.630648Z",
+  "generated_at": "2026-12-31T22:50:01.034686Z",
   "articles": [
     {
       "id": "dc09f2b49532c742b468",
@@ -30,12 +30,39 @@
       "kind": "media"
     },
     {
+      "id": "a8d03eb166cc636a3d09",
+      "title": "Mumbai: Photographer among three held with leopard skin in Meghwadi; wildlife trafficking link under investigation - Mid-Day",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTTZYM3ZlXzh4d1JBbFROWUZWWjI5OGlyU19ZZU1GMUR3dXJOVDUzaGZSdHdvMlF6TndMVHhLS3lOOUZ2VWUzVktEekhGOWkzZDdCRVBZTXo2Y29FWERzSW9mdXF0RWNmUnpXaTkzYkFqRWQ1dTJaU2o4UUdhcW9SM2VwQTNmMGI4dkEwbXl5MjJzdEI3cm9EaXlhYm1CcXE5c0E4dlBHUlJPdU4xT3lMYW1oZWJDQk13QmtvbGJWLV9nMndFSGJmbEo2TC1JMWZyaks0MkNXMlMydTdXZTl1SEVJS1plUjVlS3h6akpFYnJmMEM2cEZRdDZCLTZjRG03ZjY0?oc=5",
+      "date": "2026-12-31T14:06:00Z",
+      "summary": "Mumbai: Photographer among three held with leopard skin in Meghwadi; wildlife trafficking link under investigation Mid-Day",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "b8863d675e756ea3e946",
+      "title": "Three held with leopard skin in Meghwadi; wildlife trafficking link under probe - Mid-Day",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZG9rRWs2cGFTb3hhZkFIT3VUYU9lTnUwUnQ5bnVTa1AxaUdpc0tOSGFYY0VlaG5qR2EtUFh6dzhzLW10QTlDMUxBei1xa2NoQjg2cWt5aFN6YTlIWUVHU1R4SFZLUXJ4bG9meWJ4Ny12NmYyY01DVnBjX2ZzVVE5TE14cXpTS1ZxTGhLUjQyamxjaTN1UkJaNW5PWDc5VnBFNFE0QWxhZXJ0SnNYRDloczhzWEJSclVJOGU4dGozbTRrbXBtNFZNNGVwWEo2MlNlZ1BvRXp4YldGME5FbWdSR2phVVF5UQ?oc=5",
+      "date": "2026-12-31T13:48:33Z",
+      "summary": "Three held with leopard skin in Meghwadi; wildlife trafficking link under probe Mid-Day",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "kind": "media"
+    },
+    {
       "id": "ec4c9f2d28c877627763",
       "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
       "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
       "date": "2026-12-31T12:28:31Z",
       "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b27c992fa1f75fd27baa",
+      "title": "Tierischer Artenschutz – Wird diese Großkatze im nächsten Jahr aufatmen? - Heute",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONy1QdEh1NGR3LVMzR3FjcG85a0NBNzd6RXptZTA3cWlrWnFwMlBNVk9KQjZ2Q3cxdnEtaExfNXowSHdZN2ljWUZJT1VlamFZS2hFUWlXT3Z0ZDd1Y2dWRmpNU0oyTEZQTGxzUk5rdXE5aTVRYWcyWVVxcVkwZ3hfTVZHQQ?oc=5",
+      "date": "2026-12-31T11:57:00Z",
+      "summary": "Tierischer Artenschutz – Wird diese Großkatze im nächsten Jahr aufatmen? Heute",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -576,11 +603,11 @@
       "kind": "media"
     },
     {
-      "id": "fd20606dbdd73113a451",
-      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Der Tagesspiegel",
+      "id": "d2bcd9ee9b1d83840970",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Tagesspiegel",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEVrOTVVbWJEbjRlNU5jbWtxTW5sY1RHMmRGMmtLVGYwUkpScldTdFpOelE3YzYzV0tzSGNmZnVrMDh2akFXUVVaOXlTQWZzR3NTOGo3d2lUR3I1Z05NNldleDlSYjN4MEZmNmU0NjhtZGpjamkxc2JVUHpuZlpId09lS29IVE5ua1VNQUozSFNoUEdFNVNSdnlXbFg3MV90V1dBamFQUWVRaHZ2ZlJOank5Vk5RZFVJMy1jMTQwUlp1eHRKNHpOTTMxdGZxR2IxOGc?oc=5",
       "date": "2026-12-28T07:20:09Z",
-      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Der Tagesspiegel",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Tagesspiegel",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -705,9 +732,9 @@
       "kind": "media"
     },
     {
-      "id": "2835b9ed92120eae883c",
+      "id": "41c66bb9b3145945d876",
       "title": "France steps up efforts to tackle illegal wildlife trade fuelled by social media - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHR0EzdDJLZGExV0NkQzRTTHBBcTVkYU5OTXJwM2RTcjdLSkhIaGNmbTJyV0VUUTRhZ2FKMUdzdkxDUV9xbEFPby1qNjFMc3VYQnJZTWFuS1RlcnctUTJsTGs2anFJN0nSAVxBVV95cUxQMlVyWVdmdEZMSGRWcVktaTRaZWstMm1GTXpSZWJhRW1lNUwydFFDVElBa2wzNWFhd0FXb3VlVVJjT0VxU29ZZmVnWEx4Snl3YlVTSVFEY051cTFlMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GYjhaTHNIRUstVXZiVVJtbkNqTzRTYUtrQ1hVQjdXaDFJWGxtZ0NWUDREUDJGQ0lubTk3eV9PRGxCU1JlbkN1WVoyT3QtQVVwZHU4dmM1ZlVtYno2eEtYUEVqVEJ2WmfSAVxBVV95cUxQMlVyWVdmdEZMSGRWcVktaTRaZWstMm1GTXpSZWJhRW1lNUwydFFDVElBa2wzNWFhd0FXb3VlVVJjT0VxU29ZZmVnWEx4Snl3YlVTSVFEY051cTFlMA?oc=5",
       "date": "2026-12-27T13:40:00Z",
       "summary": "France steps up efforts to tackle illegal wildlife trade fuelled by social media Modern Ghana",
       "source": "Wildtierhandel – Medien (News-Aggregation)",
@@ -1159,10 +1186,10 @@
     },
     {
       "id": "35b85ce418f3a946a7e6",
-      "title": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden - GEO.de",
+      "title": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden - geo.de",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGtxUm1MbDJkd0Zxb1I3ekNOcGVVek5GV3ptSEZ2QWVMdnZ1cHlhMWhqeVlqYlAzTHRiUV9Ud0pMYkxPR3RWX3Vrdjc1QVUtVkVrVlZRdTZDc0lIWWppbmFNVEwyS0dDZjdEeklHZU14S0llamEwcWFOeS1wNXYtWmNxT1FsSnoyZU51cTVpNHUtaXhwNGJCb3RDMFFJN0tzMVh5VklZblcyVEVVNFVyTg?oc=5",
       "date": "2026-12-23T12:40:12Z",
-      "summary": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden GEO.de",
+      "summary": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden geo.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -1251,15 +1278,6 @@
       "date": "2026-12-22T22:56:18Z",
       "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "5af9d564cf3a33413baf",
-      "title": "environmental crime - Interpol",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa05DdjkyNk1MTkhCWWxNb051Qmo2WFltVEg0Z2lIanJoamZPODJJVk1tQ3NDSHczQUF6dmFFVWVRRmVNcjFjNnF4NTdSd0VzbzN1NlljRUYxYmh6NmZmcE02UVhLMHBibk4wdm1vaGVUM1V3WUNndXQ4aHlJRjV0cjRtUXV3bjlreFNZWTUwSm52bmFxVERSTUNXbEhXZEtWQk1MZUptTjJJYzVWWGNsaDJ2Z3BQaWVMY2Q3dU41NHV0Zjd3dXVNVTVjU2xOYjg?oc=5",
-      "date": "2026-12-22T21:31:48Z",
-      "summary": "environmental crime Interpol",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -1866,15 +1884,6 @@
       "kind": "media"
     },
     {
-      "id": "9d1684f8fe7ed95935f2",
-      "title": "Brazil introduces prison sentences of up to eight years for wildlife trafficking - The Animal Reader",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
-      "date": "2026-12-17T21:02:24Z",
-      "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "24c157b18416efe538d5",
       "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
       "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
@@ -1944,6 +1953,15 @@
       "date": "2026-12-17T14:00:41Z",
       "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "9d1684f8fe7ed95935f2",
+      "title": "Brazil introduces prison sentences of up to eight years for wildlife trafficking - The Animal Reader",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU01ma2VCV0Y1X0tVT1dKTEJmMkhvN1JGdWk4cTQ3WWdNbFl0dnRVMTlPTGpKekhyZEFtQUxxckpwZ1diMGRJd3l3ZEpfaFFhQ24wR0pzTnlpQzhtLTk2bmV0dEtjV3BQSVRpUmtvZ1JFZS12OW1weExUUHlVWUxSbkNHR1p4Ul95S0FJWTR0QTk2Q1pWRmtkRXNIbENCVGxZZEtOUnNBZ3hHYUtwWE5rOGVmajlmQUtCZUdlNG92dlRYQQ?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "summary": "Brazil introduces prison sentences of up to eight years for wildlife trafficking The Animal Reader",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2154,6 +2172,15 @@
       "date": "2026-12-16T10:31:53Z",
       "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "bc37944d263c5c5ef3e0",
+      "title": "environmental crime - Interpol",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWtDV3JNTnNaM2NNdlZOU05kTFQzbzZlelZXNnZzVXVOSmVZTkRsSmlTcHhPU294ekVLdUk3c1EybGlTWXdVUG1SeW40YUNWSnRVTG1UckJqNDd3b0owbWp1VUFrczBmbVQ4dXRYSEtZWnBSMWdodmtJOGRoV0dmWEZKc1gycU13bjR4LUVqbHhmTEdJbHdqOU9VSWkzRUR5YU1QSUk3VkJtY21icmFwSXUyZUstNXpwR0lPZGNtVnlRRHJPeWlLWHFHMkk3ZVEwRTZfdlZfOUhUeUl3dXVnZ1l3?oc=5",
+      "date": "2026-12-16T08:00:00Z",
+      "summary": "environmental crime Interpol",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -3914,21 +3941,21 @@
       "kind": "media"
     },
     {
-      "id": "58fe00a671681fc8a374",
-      "title": "Kirchentür auf für den Artenschutz - NABU Baden-Württemberg",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1JwRG9nNHY2bTNNTVF0alNNTGRUeGx2Wmt1TW5jdWRJdE9rSHBjQnM4RFl1a2tTRDlfVk5hMGFtOUhxTHEzQ2FxYi0zWkZXWGwwekdyRmtnMGVDbjNSSVA5U0liNGZnYURqWTNRbzc4UG45NVRGeWtCTzB1MGVNaTJsVkpWNU9CZUxLdG1kV3MtNkFORHljYnlKRmlqQQ?oc=5",
-      "date": "2026-12-07T08:32:43Z",
-      "summary": "Kirchentür auf für den Artenschutz NABU Baden-Württemberg",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "7d32d05f444987a55d8d",
       "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
       "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
       "date": "2026-12-07T08:01:07Z",
       "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The…",
       "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "58fe00a671681fc8a374",
+      "title": "Kirchentür auf für den Artenschutz - NABU Baden-Württemberg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1JwRG9nNHY2bTNNTVF0alNNTGRUeGx2Wmt1TW5jdWRJdE9rSHBjQnM4RFl1a2tTRDlfVk5hMGFtOUhxTHEzQ2FxYi0zWkZXWGwwekdyRmtnMGVDbjNSSVA5U0liNGZnYURqWTNRbzc4UG45NVRGeWtCTzB1MGVNaTJsVkpWNU9CZUxLdG1kV3MtNkFORHljYnlKRmlqQQ?oc=5",
+      "date": "2026-12-07T08:00:00Z",
+      "summary": "Kirchentür auf für den Artenschutz NABU Baden-Württemberg",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6175,40 +6202,19 @@
       "abstract_origin": "Europe PMC abstract excerpt"
     },
     {
-      "id": "b0f284de649364f37f00",
-      "title": "Wildlife Trafficking Persists Across West and Central Africa - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTh3UFVrdmE3RW5Talp0MUo3NjNjV0RrVmpvdktuUUJUb0oxVElKejZKcUZ2R1ZMbTFOTGh4eDM4MTRRZC1fcEtuM3RZbVgtVXVGTWFYeUQzSmsweURNVmNsblg5X21kWElqem13Z2pDODI5VEFReVEtakxNVExSUDg2Q3BDay14N1UtWDdUSXo3dw?oc=5",
-      "date": "2026-11-25T23:53:18Z",
-      "summary": "Wildlife Trafficking Persists Across West and Central Africa Wisevoter",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "a3696bf31cd70982d093",
-      "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa – video",
-      "url": "https://www.theguardian.com/us-news/video/2026/nov/25/cloud-of-smoke-seen-after-us-army-detonates-bomb-making-chemicals-in-iowa-video",
-      "date": "2026-11-25T18:30:56Z",
-      "summary": "A large cloud of smoke was seen in Middleton, Iowa, after the army detonated the nation’s entire stockpile of lead azide used for making bombs on Wednesday morning, despite an outpouring of public concern about potential health and environmental…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "f8e057d473a5a2e3f146",
-      "title": "Nations hail new shark finning rules in the Atlantic. Conservationists say Japan blocked better ones",
-      "url": "https://news.mongabay.com/2026/11/nations-hail-new-shark-finning-rules-in-the-atlantic-conservationists-say-japan-blocked-better-ones/",
-      "date": "2026-11-25T17:52:18Z",
-      "summary": "VILAMOURA, Portugal — Shark finning entails slashing fins off sharks and dumping the bodies into the sea, often while they’re still alive. In the Atlantic Ocean, the practice has been banned on paper since 2004, yet some Japanese and Chinese vessels…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "f7e1779312283d046bdf",
-      "title": "10 unglaubliche Zahlen aus Natur und Artenschutz - Verbandsbüro",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiNklNX2Z3XzhvVWVYU2JDVkl3eDhtT0wwMUNVZFl3bTc1TEpNMkllVzJXM251WjVKSkJNMHRUYnZ3VEhTUDZYemhZT2lxa0VhUE82a3NrVzlURUg3d3FJa3dmUE8?oc=5",
-      "date": "2026-11-25T17:30:00Z",
-      "summary": "10 unglaubliche Zahlen aus Natur und Artenschutz Verbandsbüro",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
+      "id": "20069f096ece4b12a143",
+      "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
+      "date": "2026-11-25T00:00:00Z",
+      "url": "https://doi.org/10.1080/10888705.2026.2760878",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across developmental stages, participants emphasised feed quality, stress, cannibalism, sanitation, and spawning behaviour. Production-system challenges included water quality, stocking density, predator exposure, and facilities supporting natural behaviours. Participants also highlighted limited veterinary capacity and inadequate behavioural assessment tools. Transport and slaughter priorities included capacity building, protocol standardisation, and reducing stress and suffering. Species-specific concerns focused on nutrition, behaviour, and disease diagnosis. Overall, stakeholders recognised substantial gaps in theoretical knowledge and practical capacity. Priorities included nutrition, stress reduction, water management, environmental-impact mitigation, husbandry, personnel training, and comprehensive guidance to strengthen welfare assessment and implementation across species, life stages, and aquaculture production contexts throughout the LAC aquaculture sector.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6257,26 +6263,26 @@
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 0,
-      "ok": false
+      "count": 2,
+      "ok": true
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 10,
+      "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 32,
+      "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 0,
-      "ok": false
+      "count": 45,
+      "ok": true
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6321,24 +6327,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

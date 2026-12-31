@@ -1,7 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T01:56:09.573226Z",
+  "generated_at": "2026-12-31T09:18:36.970841Z",
   "articles": [
+    {
+      "id": "ebc5bff14791b5806c71",
+      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+      "date": "2026-12-31T07:46:24Z",
+      "summary": "Across the world, species are disappearing. Some may have been long gone. However, it takes decades of surveys and detailed assessments before researchers can officially label a species “extinct” on the IUCN Red List, considered the global authority…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "b692f525d611eb11abfe",
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "date": "2026-12-31T07:00:45Z",
+      "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "061d374aa977787f6585",
+      "title": "The year in insects: New species described and emerging conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+      "date": "2026-12-31T04:29:16Z",
+      "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "35238192b3fd80efe80a",
+      "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "date": "2026-12-31T03:00:21Z",
+      "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
     {
       "id": "e5ac4bdd45c7ea72bc15",
       "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
@@ -1069,10 +1105,10 @@
     },
     {
       "id": "35b85ce418f3a946a7e6",
-      "title": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden - Geo.de",
+      "title": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden - GEO.de",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGtxUm1MbDJkd0Zxb1I3ekNOcGVVek5GV3ptSEZ2QWVMdnZ1cHlhMWhqeVlqYlAzTHRiUV9Ud0pMYkxPR3RWX3Vrdjc1QVUtVkVrVlZRdTZDc0lIWWppbmFNVEwyS0dDZjdEeklHZU14S0llamEwcWFOeS1wNXYtWmNxT1FsSnoyZU51cTVpNHUtaXhwNGJCb3RDMFFJN0tzMVh5VklZblcyVEVVNFVyTg?oc=5",
       "date": "2026-12-23T12:40:12Z",
-      "summary": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden Geo.de",
+      "summary": "Sri Lanka: Verstoß gegen Artenschutz kann teuer werden GEO.de",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -1161,6 +1197,15 @@
       "date": "2026-12-22T22:56:18Z",
       "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "5af9d564cf3a33413baf",
+      "title": "environmental crime - Interpol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa05DdjkyNk1MTkhCWWxNb051Qmo2WFltVEg0Z2lIanJoamZPODJJVk1tQ3NDSHczQUF6dmFFVWVRRmVNcjFjNnF4NTdSd0VzbzN1NlljRUYxYmh6NmZmcE02UVhLMHBibk4wdm1vaGVUM1V3WUNndXQ4aHlJRjV0cjRtUXV3bjlreFNZWTUwSm52bmFxVERSTUNXbEhXZEtWQk1MZUptTjJJYzVWWGNsaDJ2Z3BQaWVMY2Q3dU41NHV0Zjd3dXVNVTVjU2xOYjg?oc=5",
+      "date": "2026-12-22T21:31:48Z",
+      "summary": "environmental crime Interpol",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2058,15 +2103,6 @@
       "kind": "media"
     },
     {
-      "id": "bc37944d263c5c5ef3e0",
-      "title": "environmental crime - Interpol",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWtDV3JNTnNaM2NNdlZOU05kTFQzbzZlelZXNnZzVXVOSmVZTkRsSmlTcHhPU294ekVLdUk3c1EybGlTWXdVUG1SeW40YUNWSnRVTG1UckJqNDd3b0owbWp1VUFrczBmbVQ4dXRYSEtZWnBSMWdodmtJOGRoV0dmWEZKc1gycU13bjR4LUVqbHhmTEdJbHdqOU9VSWkzRUR5YU1QSUk3VkJtY21icmFwSXUyZUstNXpwR0lPZGNtVnlRRHJPeWlLWHFHMkk3ZVEwRTZfdlZfOUhUeUl3dXVnZ1l3?oc=5",
-      "date": "2026-12-16T08:00:00Z",
-      "summary": "environmental crime Interpol",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "880d4c9449dafa7dcfa4",
       "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
       "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
@@ -2169,15 +2205,6 @@
       "date": "2026-12-15T18:21:37Z",
       "summary": "Brazil’s Mato Grosso state has created two new refuges for jaguars in the Pantanal wetlands. They fill the last gap in a 3.5-million-hectare (8.6-million-acre) protected corridor that crosses the border into Bolivia. The protected areas, decreed by…",
       "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "c0ab9ca7bdf9549d6a7f",
-      "title": "Born Free joins calls for stronger EU action to tackle wildlife trafficking - Born Free Foundation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE9laU05c2VFOVMzSWJWNzM2NDQ5UkhCdU1CMmtlT21hdXFvVFlraV9EYU5oMnZzQ05DeFRITTl5UElfWm9NSnNyQlBIUGkxb3B3SktSWDZ5LV8yamVQc1RpanhsVU5zVUFSaG5UTTI0QnZMdDF3cGprbnRCUFNDSGdRTFhCMTFtSlFZSnZOWTNmNTZMMGNmc2F2WUt4WW9FbVowX0N1aW5fdFQzMXc?oc=5",
-      "date": "2026-12-15T18:21:26Z",
-      "summary": "Born Free joins calls for stronger EU action to tackle wildlife trafficking Born Free Foundation",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -2295,6 +2322,15 @@
       "date": "2026-12-15T08:25:48Z",
       "summary": "Artenschutz bei Minusgraden: LBV pflegt Lebensraum des Großen Brachvogels Augsburger Allgemeine",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "c0ab9ca7bdf9549d6a7f",
+      "title": "Born Free joins calls for stronger EU action to tackle wildlife trafficking - Born Free Foundation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRE9laU05c2VFOVMzSWJWNzM2NDQ5UkhCdU1CMmtlT21hdXFvVFlraV9EYU5oMnZzQ05DeFRITTl5UElfWm9NSnNyQlBIUGkxb3B3SktSWDZ5LV8yamVQc1RpanhsVU5zVUFSaG5UTTI0QnZMdDF3cGprbnRCUFNDSGdRTFhCMTFtSlFZSnZOWTNmNTZMMGNmc2F2WUt4WW9FbVowX0N1aW5fdFQzMXc?oc=5",
+      "date": "2026-12-15T08:00:00Z",
+      "summary": "Born Free joins calls for stronger EU action to tackle wildlife trafficking Born Free Foundation",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -6166,42 +6202,6 @@
       "kind": "media"
     },
     {
-      "id": "0d916afd85a46eb56ef1",
-      "title": "Otters raise hope for Kuala Lumpur’s river",
-      "url": "https://news.mongabay.com/short-article/2026/11/otters-raise-hope-for-kuala-lumpurs-river/",
-      "date": "2026-11-25T09:03:10Z",
-      "summary": "Smooth-coated otters are increasingly being spotted along Kuala Lumpur’s Klang River, raising hopes that years of clean-up efforts are improving water quality and restoring urban wildlife habitats. However, their growing presence is not without…",
-      "source": "Mongabay – Conservation News",
-      "kind": "media"
-    },
-    {
-      "id": "6066ec1564ced2163bdc",
-      "title": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins - Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWgxcVlVaWp3MDBGT191QzE0LXdXNEZnR3JYS1Y1YWhHcnZFZ1IxSVAza0MyTFAwVk1FQlNXMU42cnVCcl9YbWMyNVBzcEdHQXd5TFZyZ012RjZ5eGtQaXZkdU5HMGlsQUNlc0o3QzNrNXdMYS1vQUtubzJBZFVzM1JIWmMwdF9rQmNYLXJ5Sm5JeGxlTWt0d0xkME5INkZCdGc3eUo4LUNOaGVHLVZoaXBkLTBQSlBOdjljbWdFU0h3TmM?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "summary": "Report Traces a Wildlife Trafficking Network Linked to Up to 77,000 Pangolins Nature World News",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "4781272e552f0a1bc7d9",
-      "title": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz - WWF Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFNTSENBRFQyOTNNbzN0eXl2a0RsTjRjTk9aS2VtSVV2SFN1aUtmY3YzX1o1Zk5GRU01NFkwdWhCMzBYOV9Fejg0ejlTQldzYTEtR2poeDlwS0xWYXl6Ym1UbDl0eHZfRDhuMm5QR21VZFpZZnVha29adTlFTWV0ZFJTOWF2bXNHUFBRMzNXSmJtSmc?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "summary": "EU-Parlament feuert Breitseite auf Natur- und Artenschutz WWF Deutschland",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "e5381851e64119ca2965",
-      "title": "Pangolins & other wildlife reveal wider toll of Indonesia’s fires - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDA5S0pDaTQ5Q0RNTDBvVmpHbF9jLXJzdm1jYnk0QmtDZ0JwTnBlOHp0Z0dHR1FuMGtJMHhkYTRHLWZHdHpMX3hpUUJCeHVVWngxLTZWSTZ6MmZBUjhZUTFFVnVyM191OHJSZGFKdEthM3BqWERjajd6MEplNGxzLQ?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "summary": "Pangolins & other wildlife reveal wider toll of Indonesia’s fires International Fund for Animal Welfare | IFAW",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "20069f096ece4b12a143",
       "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
       "date": "2026-11-25T00:00:00Z",
@@ -6245,19 +6245,19 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 18,
+      "count": 19,
       "ok": true
     },
     {
       "name": "Mongabay – Conservation News",
       "kind": "media",
-      "count": 17,
+      "count": 16,
       "ok": true
     },
     {
@@ -6269,7 +6269,7 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 11,
+      "count": 10,
       "ok": true
     },
     {
@@ -6281,7 +6281,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 45,
+      "count": 44,
       "ok": true
     },
     {

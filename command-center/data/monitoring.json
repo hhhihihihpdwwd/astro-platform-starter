@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T12:41:05.413113Z",
-  "last_successful_at": "2027-01-01T12:41:05.413113Z",
+  "checked_at": "2027-01-01T20:30:33.638829Z",
+  "last_successful_at": "2027-01-01T20:30:33.638829Z",
   "articles": [
+    {
+      "id": "805f057f7577b30506aa",
+      "title": "IFAW and the moratorium on commercial whaling - International Fund for Animal Welfare | IFAW",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmlsS3J1RENYSUN5cDRzLURibHRqa1F2SVY2ZUN6YjFiS0N3R2hYN3NYWndwNW9HeUNfNkhrekd5VHFrckpOZzYzOXhBY1g3LUl0VlF3X0hvUVMxMlNlWHRORVF0OHJVZ0dpTW5CYmRLNFFLQllLWHdKd1E3WWFjWlBLOWExUQ?oc=5",
+      "date": "2026-12-31T14:47:08Z",
+      "date_type": "aggregator",
+      "source": "International Fund for Animal Welfare | IFAW",
+      "kind": "monitor",
+      "profiles": [
+        "ifaw",
+        "full"
+      ],
+      "origin": "IFAW-eigene Meldung",
+      "market": "International · IFAW",
+      "match_type": "Schlagzeilen-Nennung",
+      "publisher_url": "https://www.ifaw.org",
+      "summary": "",
+      "collected_via": "Google News RSS"
+    },
     {
       "id": "945c1c1fbaf40655bb75",
       "title": "Sharing knowledge to protect Asian elephants in China - International Fund for Animal Welfare | IFAW",
@@ -160,25 +179,6 @@
       "title": "2027 North Atlantic right whale calving season - International Fund for Animal Welfare | IFAW",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40dGRIbG93YmZvY1ljZGhWWXdNRGoyRkFFeThhbXJTeTAzTnRlaC1oMUd6d3NsZ1djaG1hVTZvUF9BSDQ3QllqTWhqWlozUUxTY21Xbk1WZGhqN1NyUEU3Y2o5MXFfT01nZjB4Q0JxWW5zQ3dBdnFUUHdRVW8?oc=5",
       "date": "2026-12-20T08:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
-      "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "7eb803d590391c24ab75",
-      "title": "IFAW and the moratorium on commercial whaling - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yMkJHR2JhVEdoZnNiUEh5QmhHLVZtX2FsT0xIM2hvRmhsNGlzclZjbXlvVmMwR1ZURUJ2UEd6UzkzVTE2Y0NydjdXMmJiUFhvcHcxTjlQYkx1LWpQOTJqR2o5T2pVZVJwZ1dxdEJfMmlOUDhfNzRn?oc=5",
-      "date": "2026-12-20T06:19:08Z",
       "date_type": "aggregator",
       "source": "International Fund for Animal Welfare | IFAW",
       "kind": "monitor",
@@ -1711,24 +1711,6 @@
       "origin": "IFAW-eigene Meldung",
       "market": "International · IFAW",
       "match_type": "Schlagzeilen-Nennung",
-      "publisher_url": "https://www.ifaw.org",
-      "summary": "",
-      "collected_via": "Google News RSS"
-    },
-    {
-      "id": "de10ecb69eb693ee6b77",
-      "title": "North Atlantic right whale population dips lower - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU19ZcFlVZmdURjROZGp2SGlaOTdsMFFUUm9nVVFEZWM2OU93aTV3TU5rMHN2aUlkQ2puZjVDZXNXWjhSRWZNaDFwNmpfN0lLTmtDUnNBWjZxNEJuSGJKQlVnVTl0R0NIY3RPa2E2aUdxUE5vbTNBcjRKMkhTaWt0S0dNblhjRWVJTXhhZWxiLTQyc2l3ajlJ?oc=5",
-      "date": "2026-11-16T18:40:16Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "market": "International · IFAW",
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"

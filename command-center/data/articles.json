@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T12:40:45.064041Z",
+  "generated_at": "2027-01-01T20:30:18.707788Z",
   "articles": [
     {
       "id": "c80c733fcd5b26499f4b",
@@ -6221,7 +6221,7 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 4,
+      "count": 3,
       "ok": true
     },
     {
@@ -6245,19 +6245,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
+      "count": 12,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 33,
+      "count": 47,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 44,
+      "count": 46,
       "ok": true
     },
     {

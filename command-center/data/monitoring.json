@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T03:45:37.224681Z",
-  "last_successful_at": "2026-12-31T22:50:16.176516Z",
+  "checked_at": "2027-01-01T12:41:05.413113Z",
+  "last_successful_at": "2027-01-01T12:41:05.413113Z",
   "articles": [
     {
       "id": "945c1c1fbaf40655bb75",
@@ -1732,23 +1732,6 @@
       "publisher_url": "https://www.ifaw.org",
       "summary": "",
       "collected_via": "Google News RSS"
-    },
-    {
-      "id": "ac95d73c0c7fb1f6c0c5",
-      "title": "North Atlantic right whale population dips slightly as conservation efforts remain critical - International Fund for Animal Welfare | IFAW",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzg2ZzB1bEdJTTVsWTlLTVIxaGZXNmk3S2pYMWp3aDMtT1AySmc2ZDRLU3RuRDVpVlozNllzbGZIdWlEUlEzcTE0Q3ZwelczcENnYjY2WEcxT1hNdUdxWTJnb25oMTNxYjFHajlieWpWajYzUWt0Wm1BclU4V2RCbWpvVng?oc=5",
-      "date": "2026-11-16T08:00:00Z",
-      "date_type": "aggregator",
-      "source": "International Fund for Animal Welfare | IFAW",
-      "kind": "monitor",
-      "profiles": [
-        "ifaw",
-        "full"
-      ],
-      "origin": "IFAW-eigene Meldung",
-      "summary": "",
-      "collected_via": "Google News RSS",
-      "market": "International · IFAW"
     }
   ],
   "profiles": [
@@ -1821,51 +1804,30 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 26
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
-      "ok": false,
+      "ok": true,
       "count": 0
     }
   ],
-  "failures": [
-    {
-      "source": "IFAW · internationale offizielle Pressemitteilungen",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · deutscher Medienmarkt",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · deutsches Team in deutschen Medien",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "IFAW · internationales Team in deutschen Medien",
-      "error": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "failures": [],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

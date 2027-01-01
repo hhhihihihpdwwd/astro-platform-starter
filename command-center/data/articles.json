@@ -1,7 +1,64 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T22:50:01.034686Z",
+  "generated_at": "2027-01-01T03:45:00.819072Z",
   "articles": [
+    {
+      "id": "295ed42a65f9e068c516",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "date": "2027-01-01T03:03:51Z",
+      "summary": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "d92ee2d75d1e71edc4b3",
+      "title": "Mongabay’s most-read Australia stories of 2026",
+      "url": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+      "date": "2027-01-01T00:30:06Z",
+      "summary": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First Nations…",
+      "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "ba25fa822ce3ff595e56",
+      "title": "Evenness and Taylor's Law Scaling Shape Biodiversity-Stability Relationships in Subtropical Estuarine Communities.",
+      "date": "2027-01-01T00:00:00Z",
+      "url": "https://doi.org/10.1002/ecy.70677",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Understanding the mechanisms that link biodiversity to ecological stability is crucial for predicting ecosystem responses to global change. Using three decades of standardized fish and invertebrate monitoring data from eight subtropical estuaries in Texas, we analyze diversity components (richness, evenness, dissimilarity, and variance-mean scaling) and interpret stability patterns through synchrony or portfolio mechanisms. Regional diversity (γ-diversity) increased steadily over time, reflecting sustained gains in estuarine assemblages. Community stability, defined here as community invariability, was strongly and consist",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Understanding the mechanisms that link biodiversity to ecological stability is crucial for predicting ecosystem responses to global change. Using three decades of standardized fish and invertebrate monitoring data from eight subtropical estuaries in Texas, we analyze diversity components (richness, evenness, dissimilarity, and variance-mean scaling) and interpret stability patterns through synchrony or portfolio mechanisms. Regional diversity (γ-diversity) increased steadily over time, reflecting sustained gains in estuarine assemblages. Community stability, defined here as community invariability, was strongly and consistently predicted by Shannon diversity index but not by species richness, consistent with the stabilizing role of evenness. Portfolio effects were consistently strong, with community stability averaging approximately threefold higher than mean population stability, and the strength of this effect more than doubled with each unit increase in Shannon diversity. Structural equation models paired with a null model showed that Shannon diversity reduced species synchrony less than expected from statistical averaging alone, consistent with shared environmental forcing, yet its direct effect on community stability exceeded the null expectation. Taylor's law scaling showed that abundant, persistent taxa such as blue crab (Callinectes sapidus), brown shrimp (Farfantepenaeus aztecus), and pinfish (Lagodon rhomboides) exhibited higher baseline invariability, contributing to community buffering, while rarer, more variable taxa introduced volatility. In contrast, compositional turnover strongly eroded stability, with high Bray-Curtis dissimilarity predicting reductions in community stability. Together, these results show that long-term estuarine community stability emerges from the combined effects of portfolio averaging, demographic variance scaling of dominant species, and the persistence of community composition, suggesting the central role of evenness-weighted diversity in biodiversity-stability relationships.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "e9aa0ac72ebece0bd2c3",
+      "title": "Cranial Nerve Passageways of the African (Loxodonta africana) and Asian (Elephas maximus) Elephant in Comparison to the Dog, Horse, Cow and Pig.",
+      "date": "2027-01-01T00:00:00Z",
+      "url": "https://doi.org/10.1111/ahe.70201",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "This study provides a detailed, comparative anatomical analysis of the cranial nerve passageways in African (Loxodonta africana) and Asian (Elephas maximus) elephants, addressing a gap left by sparse historical literature. Using a combination of macroscopic photography and high-resolution, 128-slice helical computed tomography (CT) scans of adult and juvenile specimens, we mapped the internal anatomy of the floor of the cranium. Following the nomenclature of the Nomina Anatomica Veterinaria (NAV), we compared these findings with standard domestic veterinary models, including the dog, horse, cow and pig. Our comparative ana",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "This study provides a detailed, comparative anatomical analysis of the cranial nerve passageways in African (Loxodonta africana) and Asian (Elephas maximus) elephants, addressing a gap left by sparse historical literature. Using a combination of macroscopic photography and high-resolution, 128-slice helical computed tomography (CT) scans of adult and juvenile specimens, we mapped the internal anatomy of the floor of the cranium. Following the nomenclature of the Nomina Anatomica Veterinaria (NAV), we compared these findings with standard domestic veterinary models, including the dog, horse, cow and pig. Our comparative analysis illustrates that elephants possess distinct orbital fissures and round foramina, rather than the combined foramen orbitorotundum typical of swine and ruminants and establishes that elephants possess distinct oval foramina and carotid canals, rather than the foramen lacerum typical of swine and equines. Most notably, we demonstrate a definitive alar canal perforating the pterygoid process, a feature shared with canines and equines but omitted in previous proboscidean literature. We resolve ambiguities in the literature by illustrating a short canal connecting the internal jugular foramen and the external tympanooccipital fissure, an anatomical feature shared with our standard veterinary models. Additionally, CT imaging confirmed that the perpendicular plate of the ethmoid bone accommodates a paranasal sinus that communicates with the sphenoid complex. By resolving historical ambiguities and providing the first photographically and CT-illustrated mapping of the cranial nerve pathways, this research establishes an updated, precise reference for elephant cranial anatomy and cranial nerve topography.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "bb7420ab4272f85f14dc",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "date": "2026-12-31T22:48:10Z",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
     {
       "id": "dc09f2b49532c742b468",
       "title": "Wildcats breed in England for first time in a century",
@@ -6140,81 +6197,6 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "Forest monocultures have contributed substantially to timber production and simplified forest management, but their ecological limitations may become increasingly important under accelerating environmental change. This review examines how ecological simplification associated with forest monocultures can influence biodiversity, ecosystem functioning, and forest resilience, with particular emphasis on the interacting effects of climate change and disturbance. Homogeneous stands may support a narrower range of species, functional traits, and ecological responses than more diverse and structurally heterogeneous forests, potent",
       "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "75f02f24dacc3a10fd81",
-      "title": "Integrating established and emerging tools to assess wildlife condition from the ground, up.",
-      "date": "2026-11-26T00:00:00Z",
-      "url": "https://doi.org/10.1126/science.aed3374",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Metabolic energy links individual physiology to population-level dynamics, making wildlife body condition a cornerstone of conservation science. Emerging technologies, including unoccupied aircraft systems, make remote assessment of animal condition possible at unprecedented scales, and physiologically grounded validation is essential for strong inference. Here we examine the strengths and challenges of traditional and remote methods, using a comparative perspective that emphasizes both lipid and lean mass dynamics in evaluating wildlife health. We provide a framework that integrates complementary approaches to assess wild",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Metabolic energy links individual physiology to population-level dynamics, making wildlife body condition a cornerstone of conservation science. Emerging technologies, including unoccupied aircraft systems, make remote assessment of animal condition possible at unprecedented scales, and physiologically grounded validation is essential for strong inference. Here we examine the strengths and challenges of traditional and remote methods, using a comparative perspective that emphasizes both lipid and lean mass dynamics in evaluating wildlife health. We provide a framework that integrates complementary approaches to assess wildlife condition across diverse systems, matching emerging methods with the required physiological resolution, species characteristics, and temporal and spatial scales, while enhancing research ethics. Expanding capacity to track wildlife energetics from individuals to populations requires novel approaches and is vital for conservation in a changing world.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "f96b5617d75ab0456273",
-      "title": "Harvest height of BRS Capiaçu elephant grass determines silage quality, feed efficiency, and growth performance of replacement dairy heifers.",
-      "date": "2026-11-26T00:00:00Z",
-      "url": "https://doi.org/10.1007/s11250-026-05479-8",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Harvest maturity is a key driver of tropical grass silage quality, but few studies connect harvest management directly with animal performance. This study evaluated whether harvest height of BRS Capiaçu elephant grass could optimize silage conservation, nutritive value, and the biological performance of replacement dairy heifers. In Trial 1, forage was harvested at 1, 2, 3, or 4 m and ensiled for 60 d. Increasing harvest height reduced total dry matter losses from 6.41 to 2.48% (P = 0.008) and increased dry matter recovery from 93.59 to 97.52% (P = 0.008). Greater harvest height increased neutral detergent fiber from 593.8",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Harvest maturity is a key driver of tropical grass silage quality, but few studies connect harvest management directly with animal performance. This study evaluated whether harvest height of BRS Capiaçu elephant grass could optimize silage conservation, nutritive value, and the biological performance of replacement dairy heifers. In Trial 1, forage was harvested at 1, 2, 3, or 4 m and ensiled for 60 d. Increasing harvest height reduced total dry matter losses from 6.41 to 2.48% (P = 0.008) and increased dry matter recovery from 93.59 to 97.52% (P = 0.008). Greater harvest height increased neutral detergent fiber from 593.8 to 679.2 g/kg DM, acid detergent fiber from 338.0 to 464.6 g/kg DM, and lignin from 55.3 to 123.0 g/kg DM (all P < 0.001), while reducing total digestible nutrients from 502.4 to 341.7 g/kg DM and NDF digestibility at 48 h from 682.0 to 406.2 g/kg NDF (both P < 0.001). Fermentation was most favorable at intermediate heights, with lactic acid showing a quadratic response (P < 0.001) and reaching 6.05-6.16% DM at 2-3 m. Regression analyses indicated an optimum harvest height of approximately 2.75-2.90 m. In Trial 2, heifers receiving the optimized silage achieved greater final body weight than pasture-based heifers (361.0 vs. 343.9 kg) and showed greater average daily gain (P = 0.001), improved feed conversion (P = 0.002) and gain-to-feed ratio (P < 0.001), and lower residual feed intake (P < 0.001), despite similar dry matter intake (P = 0.421). Blood metabolites were largely unaffected, except for glucose, which showed a production system × time interaction (P = 0.013). These findings show that harvest height is a practical management tool linking plant maturity, silage quality, feed efficiency, and heifer growth in tropical dairy systems.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "624297a0720d06b19a83",
-      "title": "As Canada Fast-Tracks Approvals on Landmark \"Nation-Building Projects,\" Consider How Current Regulations Have Failed Canadian Wildlife and Indigenous Communities.",
-      "date": "2026-11-26T00:00:00Z",
-      "url": "https://doi.org/10.1002/ece3.74823",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Biodiversität und Lebensraumschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Shifting global economic forces have led Canada-the world's 2nd-largest country and 11th-biggest economy-to expedite development of natural resources and lessen dependence on the USA. This seismic shift in policy comes with new legislation that eases current regulations to allow faster development. We briefly highlight a body of research showing that current policies do not adequately protect biodiversity, thus fail to meet legal mandates for biodiversity conservation and legal treaty with Indigenous peoples. Diluting safeguards against environmental damage that are already demonstrably insufficient is likely to produce po",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Shifting global economic forces have led Canada-the world's 2nd-largest country and 11th-biggest economy-to expedite development of natural resources and lessen dependence on the USA. This seismic shift in policy comes with new legislation that eases current regulations to allow faster development. We briefly highlight a body of research showing that current policies do not adequately protect biodiversity, thus fail to meet legal mandates for biodiversity conservation and legal treaty with Indigenous peoples. Diluting safeguards against environmental damage that are already demonstrably insufficient is likely to produce poor outcomes for wildlife. Instead of sidestepping regulations, investment in development can be accompanied by investment in nature and people. Planning informed by science and by Indigenous knowledge can strengthen Canada not only economically but also conserve its biotic communities while improving aspects of cultural life for Indigenous communities.",
-      "abstract_origin": "OpenAlex DOI abstract"
-    },
-    {
-      "id": "8420e4a03c98bd6b6fd1",
-      "title": "Toxoplasma gondii and Neospora caninum in wild boars: evaluating diagnostic tools for parasitic wildlife surveillance.",
-      "date": "2026-11-26T00:00:00Z",
-      "url": "https://doi.org/10.1016/j.parint.2026.103417",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
-      "abstract_origin": "Europe PMC abstract excerpt"
-    },
-    {
-      "id": "20069f096ece4b12a143",
-      "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
-      "date": "2026-11-25T00:00:00Z",
-      "url": "https://doi.org/10.1080/10888705.2026.2760878",
-      "source": "Europe PMC",
-      "kind": "study",
-      "study_source": "Europe PMC",
-      "abstract_available": true,
-      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
-      "abstract_excerpt": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
-      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
-      "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across developmental stages, participants emphasised feed quality, stress, cannibalism, sanitation, and spawning behaviour. Production-system challenges included water quality, stocking density, predator exposure, and facilities supporting natural behaviours. Participants also highlighted limited veterinary capacity and inadequate behavioural assessment tools. Transport and slaughter priorities included capacity building, protocol standardisation, and reducing stress and suffering. Species-specific concerns focused on nutrition, behaviour, and disease diagnosis. Overall, stakeholders recognised substantial gaps in theoretical knowledge and practical capacity. Priorities included nutrition, stress reduction, water management, environmental-impact mitigation, husbandry, personnel training, and comprehensive guidance to strengthen welfare assessment and implementation across species, life stages, and aquaculture production contexts throughout the LAC aquaculture sector.",
-      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6263,26 +6245,26 @@
     {
       "name": "IFAW – öffentliche Meldungen (News-Aggregation)",
       "kind": "ifaw",
-      "count": 2,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 10,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 32,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 45,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: wildlife trafficking",
@@ -6327,11 +6309,28 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW – öffentliche Meldungen (News-Aggregation)",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "IFAW – Berichterstattung (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "id": "1348a5c9786d5fb18495"
   }
 }

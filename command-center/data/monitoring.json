@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T22:50:16.176516Z",
+  "checked_at": "2027-01-01T03:45:37.224681Z",
   "last_successful_at": "2026-12-31T22:50:16.176516Z",
   "articles": [
     {
@@ -1821,30 +1821,51 @@
   "sources": [
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
-      "ok": true,
-      "count": 24
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · deutscher Medienmarkt",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0
     },
     {
       "name": "IFAW · deutsches Team in deutschen Medien",
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     {
       "name": "IFAW · internationales Team in deutschen Medien",
-      "ok": true,
+      "ok": false,
       "count": 0
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "IFAW · internationale offizielle Pressemitteilungen",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "IFAW · deutscher Medienmarkt",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "IFAW · Elfenbein/Artenschutz im deutschen Medienmarkt",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "IFAW · deutsches Team in deutschen Medien",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "IFAW · internationales Team in deutschen Medien",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "notice": "Deutsche Medienberichte zu IFAW und öffentlich zuordenbare internationale IFAW-Eigenmeldungen. Marktzuordnung über bekannte deutsche Medienhäuser / Publisher-URLs; Treffer können fehlen. Nur Google-News-Zeitstempel, kein Volltext, keine vollständige Medienabdeckung."
 }

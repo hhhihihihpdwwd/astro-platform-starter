@@ -1,7 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T01:36:51.038676Z",
+  "generated_at": "2027-01-02T08:28:11.165655Z",
   "articles": [
+    {
+      "id": "5df09a08a0f345c21906",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "date": "2027-01-02T08:00:45Z",
+      "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over…",
+      "source": "The Guardian – Environment",
+      "kind": "media"
+    },
+    {
+      "id": "58589d61e5089c95c696",
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T07:25:34Z",
+      "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
+    {
+      "id": "832eaa31a999decdb8b3",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T06:50:25Z",
+      "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "source": "BBC – Wissenschaft & Umwelt",
+      "kind": "media"
+    },
     {
       "id": "c80c733fcd5b26499f4b",
       "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
@@ -765,11 +792,11 @@
       "kind": "media"
     },
     {
-      "id": "fd20606dbdd73113a451",
-      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Der Tagesspiegel",
+      "id": "d2bcd9ee9b1d83840970",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Tagesspiegel",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEVrOTVVbWJEbjRlNU5jbWtxTW5sY1RHMmRGMmtLVGYwUkpScldTdFpOelE3YzYzV0tzSGNmZnVrMDh2akFXUVVaOXlTQWZzR3NTOGo3d2lUR3I1Z05NNldleDlSYjN4MEZmNmU0NjhtZGpjamkxc2JVUHpuZlpId09lS29IVE5ua1VNQUozSFNoUEdFNVNSdnlXbFg3MV90V1dBamFQUWVRaHZ2ZlJOank5Vk5RZFVJMy1jMTQwUlp1eHRKNHpOTTMxdGZxR2IxOGc?oc=5",
       "date": "2026-12-28T07:20:09Z",
-      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Der Tagesspiegel",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Tagesspiegel",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -5018,15 +5045,6 @@
       "kind": "media"
     },
     {
-      "id": "ccf950c1bbb5cb5e666c",
-      "title": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen - verbaende.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWJ0T3hpN2xoN3ZmWUJENmh1UGF4VEx0bnc1dzRtQVg4UWdzRHhBZTgwOHJoQmljU2R5cUZkRUo0emJWMFlXdTFBMUNQS0c3TmNyX2QzREUxMTlhcmE3NndKNTItUzN4Tk5WUWhXRGVqdHo4a2NDR1BOM2VxRGNyeVNrd0UtampiejFDREYxdVg1dy1WM3ljbzZvNHk4UEE3ZUNDMDNYUzhIWUt0OHdFNlRZclZSU3FPQmIzODVmQ1VnWGM0Q2l0SVdOei05VE0xYkpSWU8xcHNSLVl3cFUtcFdKOTdYNXVy?oc=5",
-      "date": "2026-12-02T10:41:00Z",
-      "summary": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen verbaende.com",
-      "source": "Deutschland – Wildtiere (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "a725c4bba4aca3c62f0a",
       "title": "Verstoß gegen Artenschutz: Istanbul: Polizei findet Hunderte exotische Tiere bei Durchsuchungen - News.de",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQc2FHMGtLdERETUY4ejdGU3ZabWJLaVBRZlh5bUlSS0g2SVd5WGhHdHR4NzRhWE5MWEwyWUc2V2lpSWlxTnRGcjlJZ2dQZndobEJpQTZSRVpBbWxZelo0a1E1QnI0YXpqSHVjUnljZVlUMWVOMC01blJUdXVYUjU4OFhsYkV1SjJNenpYQjRQaHBqb3hSOTZzbGVEMkEyaUhROThLNE8xTVNMbm4zeVpTWEdoSWlac3U3Sk1kWEpVQ3dHRTUzUlY3dzZCbl9OSDVvWnRGY3p2cERnMkFDQXdRNVR1UUEtdmJvdnZSY0V0THZCNVB1LUZTM21ESQ?oc=5",
@@ -5059,6 +5077,15 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHFtOVBMWlJweGgxMUt1eW5XNU9QcUhYVl9BMElzdlJHRC12cm9MaHZ3c01xQ3F6bXQ2ZWpGY2dPUlVVYXFkVUNULURQT2dfZHQ1cEExNzY0Y2lHc2FHdElaSldvN2w3QjFYTkhyOWc2S0g5ZFNtZl8xeTVXa0N1UHlGdnAwTGpvR2NuSll3YTRNdUhzMktnT0lpbEZHTGtGcWZZa1NpV0l1RzlRYndZN3BuMnlqdlZqRFNxSnhyN0lXRWQxdDRRS1pmaXFKbFI1RTh3VHJxWXBjbHNISEQtZE84bFhXZw?oc=5",
       "date": "2026-12-02T08:15:02Z",
       "summary": "Humboldt-Pinguine im Luisenpark: Fütterungen und Einblicke in den Artenschutz Wochenblatt Reporter",
+      "source": "Deutschland – Wildtiere (News-Aggregation)",
+      "kind": "media"
+    },
+    {
+      "id": "ccf950c1bbb5cb5e666c",
+      "title": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen - verbaende.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQWJ0T3hpN2xoN3ZmWUJENmh1UGF4VEx0bnc1dzRtQVg4UWdzRHhBZTgwOHJoQmljU2R5cUZkRUo0emJWMFlXdTFBMUNQS0c3TmNyX2QzREUxMTlhcmE3NndKNTItUzN4Tk5WUWhXRGVqdHo4a2NDR1BOM2VxRGNyeVNrd0UtampiejFDREYxdVg1dy1WM3ljbzZvNHk4UEE3ZUNDMDNYUzhIWUt0OHdFNlRZclZSU3FPQmIzODVmQ1VnWGM0Q2l0SVdOei05VE0xYkpSWU8xcHNSLVl3cFUtcFdKOTdYNXVy?oc=5",
+      "date": "2026-12-02T08:00:00Z",
+      "summary": "Bauen und Artenschutz in Einklang bringen: BAUINDUSTRIE und ZIA fordern praxistaugliche Regelungen verbaende.com",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6148,42 +6175,6 @@
       "kind": "media"
     },
     {
-      "id": "3290c18452bf0813fab7",
-      "title": "Manipur forest department, WTI hold inter-agency meeting to combat wildlife trafficking along Indo-Myanmar border - India Today NE",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbHFiNVQ5Q0gtTGlSSFBrYVgxcFBxQkkzSkFDc1R3Z180LU5zNjI3Q1NEdHNiVjhLVWo0M1ZjakllSFdLM25taXNwTm9rbG9kNG5ZT195dDBCbXFJdTVtR0ZtdUtfcDNvcWUzTklUZjNXN083ZUlRZnVkQWloT0N5TTMtWFBwaUxWc0RGakVMTkN0M3RqTEVWbTFIQzVQN0tZQkRNRHJ0SFpIWGxwX2JPajA5RkFKdzg1MzN0bWtaU2h6MTcwUnBBblluTFlLd2FQQ1BtaFRJUUhqdkFuRDFPUi1lanVqZFFDdkI0WXhpWWNSb0RaZVdpSXFBR0xUNy1QLWlj0gGIAkFVX3lxTE9hT2xaOWxmMEFWTzJPVHJvTjV3bTkzWkN5YUQ4aXd2ZTF6dU5jcGxONmE0QUZ2TWpJRU8tUERrSkQxNFBqSG9hT0h6Y3dNVkxoZ3BCOHRkSUtDMnZNX096U2NLSmc5UVFhQ0hGYmNSaC1vbC15U3lCRFVPNWZWbkUxSFU3UEN1MVhQaERxRXpLMHR3czFRSC1pb0FRTGtaLVUwSi0xbVBYMlJHWmh5VVRzZVR4RE0wMGFENWJGam43QnNYLU5MVzlCYXZJZF9oQVFlQ0VlWlp6czdzOHgtTjhBN0ZEb1VaMW42Wk53bTJJQW94WFl4dGlvUWswcGdIR1BEdlJBcW96ZQ?oc=5",
-      "date": "2026-11-26T15:23:51Z",
-      "summary": "Manipur forest department, WTI hold inter-agency meeting to combat wildlife trafficking along Indo-Myanmar border India Today NE",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "7fa1c5daffd0bc793f0d",
-      "title": "I helped organise the letter from Labour MPs urging Andy Burnham to reject Rosebank. This is why | Catherine Fookes",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/26/labour-mp-letter-andy-burnham-rosebank-oil-climate-crisis",
-      "date": "2026-11-26T15:00:37Z",
-      "summary": "Approval would be celebrated by the oil giants, but it wouldn’t help our constituents who worry about the climate crisis, and their bills Catherine Fookes is Labour MP for Monmouthshire Labour split over Rosebank oilfield exposed by letter from…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
-      "id": "49b87cc57d9f1dd12369",
-      "title": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized - thepublicworld.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96bmhhcWlGaHBGU05VczQ1aWx0bGt6VU1rbExtcTE1dlNENHJFRElBeFkzNGF4UGFublIzT2lLY1p0RVRWOV8xajhiMUFNMzlTRlJkSQ?oc=5",
-      "date": "2026-11-26T14:43:13Z",
-      "summary": "DRI Busts Two Wildlife Trafficking Rings in Maharashtra: Suspected King Cobra Venom, Tiger, Leopard and Cheetah Skins Seized thepublicworld.com",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "a24c3c01f306b5efa833",
-      "title": "Ministers have ‘failed to make the case’ for Heathrow third runway, MPs says",
-      "url": "https://www.theguardian.com/environment/2026/nov/26/ministers-fail-to-make-case-for-heathrow-third-runway-mps-report-says",
-      "date": "2026-11-26T13:43:36Z",
-      "summary": "Transport committee says policy papers show expanding airport would fall short of pledges on economy and climate Ministers have “failed to make the case” for a third runway at Heathrow, according to a damning report by MPs. The Commons transport…",
-      "source": "The Guardian – Environment",
-      "kind": "media"
-    },
-    {
       "id": "8420e4a03c98bd6b6fd1",
       "title": "Toxoplasma gondii and Neospora caninum in wild boars: evaluating diagnostic tools for parasitic wildlife surveillance.",
       "date": "2026-11-26T00:00:00Z",
@@ -6197,6 +6188,21 @@
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "The invasive wild boar (Sus scrofa) is commonly hunted for human consumption and meat marketing in both native and introduced ranges worldwide. Due to its foraging behavior, potential ingestion of Toxoplasma gondii and Neospora caninum parasites is highly likely, making it an ideal sentinel species for parasitic surveillance. This study evaluated the presence and prevalence of T. gondii and N. caninum in wild boars introduced in Northern Patagonia, Argentina, using molecular and multiple serological methods. Samples were collected from 71 wild boars (69 brains, 71 liver, heart, and lung samples; 46 sera). Molecular analysi",
       "abstract_origin": "Europe PMC abstract excerpt"
+    },
+    {
+      "id": "20069f096ece4b12a143",
+      "title": "Perception of Challenges and Needs Regarding Animal Welfare in Latin American and the Caribbean Aquaculture.",
+      "date": "2026-11-25T00:00:00Z",
+      "url": "https://doi.org/10.1080/10888705.2026.2760878",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt Wildtier- und Naturschutz. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across de",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Aquatic animal welfare is increasingly recognised as essential to sustainable aquaculture in Latin America and the Caribbean (LAC). This study identified the principal welfare challenges perceived by scientists, Competent National Authority staff, and industry professionals during a three-day online workshop. Latent Dirichlet Allocation was used to analyse responses concerning nutrition, environment, health, and behaviour across developmental stages, production systems, transport, slaughter, and species-specific issues. Major concerns included animal-based assessments, feeding strategies, and sanitary conditions. Across developmental stages, participants emphasised feed quality, stress, cannibalism, sanitation, and spawning behaviour. Production-system challenges included water quality, stocking density, predator exposure, and facilities supporting natural behaviours. Participants also highlighted limited veterinary capacity and inadequate behavioural assessment tools. Transport and slaughter priorities included capacity building, protocol standardisation, and reducing stress and suffering. Species-specific concerns focused on nutrition, behaviour, and disease diagnosis. Overall, stakeholders recognised substantial gaps in theoretical knowledge and practical capacity. Priorities included nutrition, stress reduction, water management, environmental-impact mitigation, husbandry, personnel training, and comprehensive guidance to strengthen welfare assessment and implementation across species, life stages, and aquaculture production contexts throughout the LAC aquaculture sector.",
+      "abstract_origin": "OpenAlex DOI abstract"
     }
   ],
   "sources": [
@@ -6227,13 +6233,13 @@
     {
       "name": "BBC – Wissenschaft & Umwelt",
       "kind": "media",
-      "count": 3,
+      "count": 6,
       "ok": true
     },
     {
       "name": "The Guardian – Environment",
       "kind": "media",
-      "count": 19,
+      "count": 20,
       "ok": true
     },
     {
@@ -6251,19 +6257,19 @@
     {
       "name": "IFAW – Berichterstattung (News-Aggregation)",
       "kind": "media",
-      "count": 12,
+      "count": 10,
       "ok": true
     },
     {
       "name": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media",
-      "count": 47,
+      "count": 46,
       "ok": true
     },
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 47,
+      "count": 48,
       "ok": true
     },
     {
@@ -6293,8 +6299,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 0,
-      "ok": false
+      "count": 7,
+      "ok": true
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6309,12 +6315,7 @@
       "ok": true
     }
   ],
-  "failures": [
-    {
-      "source": "Crossref: wildlife rescue",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "failures": [],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {

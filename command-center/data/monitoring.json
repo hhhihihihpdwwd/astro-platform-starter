@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T20:30:33.638829Z",
-  "last_successful_at": "2027-01-01T20:30:33.638829Z",
+  "checked_at": "2027-01-02T01:37:04.323385Z",
+  "last_successful_at": "2027-01-02T01:37:04.323385Z",
   "articles": [
     {
       "id": "805f057f7577b30506aa",
@@ -1787,7 +1787,7 @@
     {
       "name": "IFAW · internationale offizielle Pressemitteilungen",
       "ok": true,
-      "count": 26
+      "count": 25
     },
     {
       "name": "IFAW · deutscher Medienmarkt",

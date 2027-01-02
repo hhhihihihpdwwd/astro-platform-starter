@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:30:18.707788Z",
+  "generated_at": "2027-01-02T01:36:51.038676Z",
   "articles": [
     {
       "id": "c80c733fcd5b26499f4b",
@@ -129,6 +129,21 @@
       "abstract_excerpt": "This study provides a detailed, comparative anatomical analysis of the cranial nerve passageways in African (Loxodonta africana) and Asian (Elephas maximus) elephants, addressing a gap left by sparse historical literature. Using a combination of macroscopic photography and high-resolution, 128-slice helical computed tomography (CT) scans of adult and juvenile specimens, we mapped the internal anatomy of the floor of the cranium. Following the nomenclature of the Nomina Anatomica Veterinaria (NAV), we compared these findings with standard domestic veterinary models, including the dog, horse, cow and pig. Our comparative ana",
       "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
       "abstract_source_text": "This study provides a detailed, comparative anatomical analysis of the cranial nerve passageways in African (Loxodonta africana) and Asian (Elephas maximus) elephants, addressing a gap left by sparse historical literature. Using a combination of macroscopic photography and high-resolution, 128-slice helical computed tomography (CT) scans of adult and juvenile specimens, we mapped the internal anatomy of the floor of the cranium. Following the nomenclature of the Nomina Anatomica Veterinaria (NAV), we compared these findings with standard domestic veterinary models, including the dog, horse, cow and pig. Our comparative analysis illustrates that elephants possess distinct orbital fissures and round foramina, rather than the combined foramen orbitorotundum typical of swine and ruminants and establishes that elephants possess distinct oval foramina and carotid canals, rather than the foramen lacerum typical of swine and equines. Most notably, we demonstrate a definitive alar canal perforating the pterygoid process, a feature shared with canines and equines but omitted in previous proboscidean literature. We resolve ambiguities in the literature by illustrating a short canal connecting the internal jugular foramen and the external tympanooccipital fissure, an anatomical feature shared with our standard veterinary models. Additionally, CT imaging confirmed that the perpendicular plate of the ethmoid bone accommodates a paranasal sinus that communicates with the sphenoid complex. By resolving historical ambiguities and providing the first photographically and CT-illustrated mapping of the cranial nerve pathways, this research establishes an updated, precise reference for elephant cranial anatomy and cranial nerve topography.",
+      "abstract_origin": "OpenAlex DOI abstract"
+    },
+    {
+      "id": "20f5fd6a9924b9c14d63",
+      "title": "Is there an elephant in the operating room? : performance monitoring and surgeon mental health.",
+      "date": "2027-01-01T00:00:00Z",
+      "url": "https://doi.org/10.1302/0301-620x.109b1.bjj-2026-1022.r1",
+      "source": "Europe PMC",
+      "kind": "study",
+      "study_source": "Europe PMC",
+      "abstract_available": true,
+      "summary": "Die Veröffentlichung behandelt bedrohte Groß- und Wildtiere. Die Einordnung basiert auf dem wissenschaftlichen Abstract. Konkrete Ergebnisse bitte in der Originalstudie prüfen.",
+      "abstract_excerpt": "Clinical registries have been used worldwide to provide evidence-based recommendations for practice to enhance patient safety, by reporting on those surgeons, units, and devices that fall outside of expected performance parameters ('outliers'). Little attention has, however, been paid to the potential personal and professional consequences of outlier notification for surgeons, who have to review and potentially change their practice to bring it back within control limits. This process may have potential negative consequences for the mental health of these surgeons. Mental health is a complex issue among medical professiona",
+      "abstract_note": "Maschinell übersetzter Abstract-Auszug; keine unabhängige Bewertung.",
+      "abstract_source_text": "Clinical registries have been used worldwide to provide evidence-based recommendations for practice to enhance patient safety, by reporting on those surgeons, units, and devices that fall outside of expected performance parameters (‘outliers’). Little attention has, however, been paid to the potential personal and professional consequences of outlier notification for surgeons, who have to review and potentially change their practice to bring it back within control limits. This process may have potential negative consequences for the mental health of these surgeons. Mental health is a complex issue among medical professionals. Orthopaedic surgeons have higher rates of burnout and suicide than other surgical specialties. The uptake of mental health support among orthopaedic surgeons is rare. This annotation discusses the areas in which outlier notification may constitute an additional stressor within an already challenging career. It also introduces the Supporting Orthopaedic Surgeons in Outlier Performance Management (SOS-OPMax) project, which aims to improve our understanding of the impact of the outlier process on surgeon practice and wellbeing, and to inform improvements to the process. Cite this article: Bone Joint J 2027;109-B(1):3–8.",
       "abstract_origin": "OpenAlex DOI abstract"
     },
     {
@@ -426,6 +441,15 @@
       "date": "2026-12-30T05:32:17Z",
       "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical…",
       "source": "Mongabay – Conservation News",
+      "kind": "media"
+    },
+    {
+      "id": "8592c34da9d4eaac1b72",
+      "title": "Strengthening Airport Defences Against Wildlife Trafficking - Traffic.org",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW1IVk9uaGhQUTRmdEcyRGRJdGxTajA2QXlRSjZna3ZJbkltVHRVbUd0ZWQ0SVRrR1ItcTBLVjh6MjJhSmxRNDdiaUZfUnJYeGVFbDUwa2JNS1dRLThqRDd3WkFsS1k2WDBiTnNieXM3cUxHNmtrRjZwbGpjdjBkUjVaMjQ1T0xFUXFncTc3SHVJVHM?oc=5",
+      "date": "2026-12-30T02:50:37Z",
+      "summary": "Strengthening Airport Defences Against Wildlife Trafficking Traffic.org",
+      "source": "Wildtierhandel – Medien (News-Aggregation)",
       "kind": "media"
     },
     {
@@ -741,11 +765,11 @@
       "kind": "media"
     },
     {
-      "id": "d2bcd9ee9b1d83840970",
-      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Tagesspiegel",
+      "id": "fd20606dbdd73113a451",
+      "title": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer - Der Tagesspiegel",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaEVrOTVVbWJEbjRlNU5jbWtxTW5sY1RHMmRGMmtLVGYwUkpScldTdFpOelE3YzYzV0tzSGNmZnVrMDh2akFXUVVaOXlTQWZzR3NTOGo3d2lUR3I1Z05NNldleDlSYjN4MEZmNmU0NjhtZGpjamkxc2JVUHpuZlpId09lS29IVE5ua1VNQUozSFNoUEdFNVNSdnlXbFg3MV90V1dBamFQUWVRaHZ2ZlJOank5Vk5RZFVJMy1jMTQwUlp1eHRKNHpOTTMxdGZxR2IxOGc?oc=5",
       "date": "2026-12-28T07:20:09Z",
-      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Tagesspiegel",
+      "summary": "Jahresbilanz für Artenschutz: WWF: Einigen Arten geht es besser - andere sind Verlierer Der Tagesspiegel",
       "source": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media"
     },
@@ -6160,24 +6184,6 @@
       "kind": "media"
     },
     {
-      "id": "3fb97a71981be0565f5d",
-      "title": "PNP arrests 7, rescues 31 animals in nationwide crackdown on illegal wildlife trade - thechronicle.com.ph",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzMxdFVSbUNXX0c3U3R1SWFxUzBLVnZiR0ozQjBINk9ZMENYUjZfN1Ffb0lBSEVTRV9uNWdKLXNVWEU5dk1NMlRCcENwdmVVaW95SUh1SXU0WnFXSmhWVHloTEJlZHVpb2hNM0JvZ2dwbHhvckNOaGJaUmtEMWNlYmpCOC1kcUpaelFSd3RtSWx0LTZLaWdaMDRtMDBteXpsXzZUQXJtSWhERWJ0ZmNERA?oc=5",
-      "date": "2026-11-26T12:53:19Z",
-      "summary": "PNP arrests 7, rescues 31 animals in nationwide crackdown on illegal wildlife trade thechronicle.com.ph",
-      "source": "Wildtierhandel – Medien (News-Aggregation)",
-      "kind": "media"
-    },
-    {
-      "id": "0652f1fb6d58974130a2",
-      "title": "Young innovators develop technology to tackle human-wildlife conflict - Herald.co.zw",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNDBJLXhhRHExYU9tRDRZTVB0QW1UR2RCZkd4QkJ0SjVvS2ZndjdmdVlLRjAwTHhtS1BMbW5iM0NvYlRBSWJZU2phVS1MVVdoTGMwMkJnaExmd3RRWmVfWHJsR08zM0ZVUG1rVlFCSkQyRkZmZEttS3FORmlWZHlyaGhXMVZ0cjgtWWxsQVV3RmJhSFVwMEJhYXNrLTFsQWl4R21J?oc=5",
-      "date": "2026-11-26T12:22:19Z",
-      "summary": "Young innovators develop technology to tackle human-wildlife conflict Herald.co.zw",
-      "source": "IFAW – Berichterstattung (News-Aggregation)",
-      "kind": "media"
-    },
-    {
       "id": "8420e4a03c98bd6b6fd1",
       "title": "Toxoplasma gondii and Neospora caninum in wild boars: evaluating diagnostic tools for parasitic wildlife surveillance.",
       "date": "2026-11-26T00:00:00Z",
@@ -6257,7 +6263,7 @@
     {
       "name": "Deutschland – Wildtiere (News-Aggregation)",
       "kind": "media",
-      "count": 46,
+      "count": 47,
       "ok": true
     },
     {
@@ -6287,8 +6293,8 @@
     {
       "name": "Crossref: wildlife rescue",
       "kind": "study",
-      "count": 7,
-      "ok": true
+      "count": 0,
+      "ok": false
     },
     {
       "name": "Crossref: illegal wildlife trade",
@@ -6303,11 +6309,16 @@
       "ok": true
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "source": "Crossref: wildlife rescue",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "events": [],
   "notice": "Automatisierte Quellensammlung. Keine Vollständigkeits- oder unabhängige Faktenprüfungs-Garantie.",
   "daily_study": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "id": "1348a5c9786d5fb18495"
   }
 }
